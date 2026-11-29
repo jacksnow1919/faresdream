@@ -53,6 +53,7 @@ export function sitemapGroups(): SitemapGroup[] {
       title: "Flight routes",
       entries: [
         { path: "/flights", label: "All flight routes" },
+        { path: "/flights/united-states-to-nigeria", label: "Flights from the US to Nigeria" },
         ...routePages.map((r) => ({
           path: `/flights/${r.slug}`,
           label: `${r.from.city} (${r.from.code}) to ${r.to.city} (${r.to.code}) flights`,

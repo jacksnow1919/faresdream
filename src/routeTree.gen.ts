@@ -38,6 +38,7 @@ import { Route as FlightPaymentRouteImport } from './routes/flight.payment'
 import { Route as FlightSearchRouteImport } from './routes/flight.search'
 import { Route as FlightsIndexRouteImport } from './routes/flights.index'
 import { Route as FlightsSlugRouteImport } from './routes/flights.$slug'
+import { Route as FlightsUnitedStatesToNigeriaRouteImport } from './routes/flights.united-states-to-nigeria'
 import { Route as GuidesIndexRouteImport } from './routes/guides.index'
 import { Route as GuidesSlugRouteImport } from './routes/guides.$slug'
 import { Route as RoutesRouteIdRouteImport } from './routes/routes.$routeId'
@@ -191,6 +192,12 @@ const FlightsSlugRoute = FlightsSlugRouteImport.update({
   path: '/flights/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FlightsUnitedStatesToNigeriaRoute =
+  FlightsUnitedStatesToNigeriaRouteImport.update({
+    id: '/flights/united-states-to-nigeria',
+    path: '/flights/united-states-to-nigeria',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const GuidesIndexRoute = GuidesIndexRouteImport.update({
   id: '/guides/',
   path: '/guides/',
@@ -257,6 +264,7 @@ export interface FileRoutesByFullPath {
   '/flight/payment': typeof FlightPaymentRoute
   '/flight/search': typeof FlightSearchRoute
   '/flights/$slug': typeof FlightsSlugRoute
+  '/flights/united-states-to-nigeria': typeof FlightsUnitedStatesToNigeriaRoute
   '/guides/$slug': typeof GuidesSlugRoute
   '/routes/$routeId': typeof RoutesRouteIdRoute
   '/sitemaps/$file': typeof SitemapsFileRoute
@@ -295,6 +303,7 @@ export interface FileRoutesByTo {
   '/flight/payment': typeof FlightPaymentRoute
   '/flight/search': typeof FlightSearchRoute
   '/flights/$slug': typeof FlightsSlugRoute
+  '/flights/united-states-to-nigeria': typeof FlightsUnitedStatesToNigeriaRoute
   '/guides/$slug': typeof GuidesSlugRoute
   '/routes/$routeId': typeof RoutesRouteIdRoute
   '/sitemaps/$file': typeof SitemapsFileRoute
@@ -335,6 +344,7 @@ export interface FileRoutesById {
   '/flight/payment': typeof FlightPaymentRoute
   '/flight/search': typeof FlightSearchRoute
   '/flights/$slug': typeof FlightsSlugRoute
+  '/flights/united-states-to-nigeria': typeof FlightsUnitedStatesToNigeriaRoute
   '/guides/$slug': typeof GuidesSlugRoute
   '/routes/$routeId': typeof RoutesRouteIdRoute
   '/sitemaps/$file': typeof SitemapsFileRoute
@@ -375,6 +385,7 @@ export interface FileRouteTypes {
     | '/flight/payment'
     | '/flight/search'
     | '/flights/$slug'
+    | '/flights/united-states-to-nigeria'
     | '/guides/$slug'
     | '/routes/$routeId'
     | '/sitemaps/$file'
@@ -413,6 +424,7 @@ export interface FileRouteTypes {
     | '/flight/payment'
     | '/flight/search'
     | '/flights/$slug'
+    | '/flights/united-states-to-nigeria'
     | '/guides/$slug'
     | '/routes/$routeId'
     | '/sitemaps/$file'
@@ -452,6 +464,7 @@ export interface FileRouteTypes {
     | '/flight/payment'
     | '/flight/search'
     | '/flights/$slug'
+    | '/flights/united-states-to-nigeria'
     | '/guides/$slug'
     | '/routes/$routeId'
     | '/sitemaps/$file'
@@ -490,6 +503,7 @@ export interface RootRouteChildren {
   FlightPaymentRoute: typeof FlightPaymentRoute
   FlightSearchRoute: typeof FlightSearchRoute
   FlightsSlugRoute: typeof FlightsSlugRoute
+  FlightsUnitedStatesToNigeriaRoute: typeof FlightsUnitedStatesToNigeriaRoute
   GuidesSlugRoute: typeof GuidesSlugRoute
   RoutesRouteIdRoute: typeof RoutesRouteIdRoute
   SitemapsFileRoute: typeof SitemapsFileRoute
@@ -709,6 +723,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FlightsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/flights/united-states-to-nigeria': {
+      id: '/flights/united-states-to-nigeria'
+      path: '/flights/united-states-to-nigeria'
+      fullPath: '/flights/united-states-to-nigeria'
+      preLoaderRoute: typeof FlightsUnitedStatesToNigeriaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/guides/': {
       id: '/guides/'
       path: '/guides'
@@ -805,6 +826,7 @@ const rootRouteChildren: RootRouteChildren = {
   FlightPaymentRoute: FlightPaymentRoute,
   FlightSearchRoute: FlightSearchRoute,
   FlightsSlugRoute: FlightsSlugRoute,
+  FlightsUnitedStatesToNigeriaRoute: FlightsUnitedStatesToNigeriaRoute,
   GuidesSlugRoute: GuidesSlugRoute,
   RoutesRouteIdRoute: RoutesRouteIdRoute,
   SitemapsFileRoute: SitemapsFileRoute,
