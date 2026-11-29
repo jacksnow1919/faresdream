@@ -15,6 +15,8 @@ export type Destination = {
   airports: DestinationAirport[];
   /** Unsplash photo id (same source as the home page cards). Without one the page shows a plain brand header. */
   photo?: string;
+  /** Alt text for the photo. */
+  photoAlt?: string;
   intro: string;
   bestTime: string;
   cheapest: string;
@@ -112,6 +114,8 @@ export const destinations: Destination[] = [
     country: "India",
     code: "DEL",
     region: "Asia",
+    photo: "pexels:13819269",
+    photoAlt: "India Gate in New Delhi",
     airports: [
       { code: "DEL", name: "Indira Gandhi International", note: "International flights use Terminal 3." },
     ],
@@ -137,6 +141,8 @@ export const destinations: Destination[] = [
     country: "India",
     code: "BOM",
     region: "Asia",
+    photo: "pexels:3454027",
+    photoAlt: "The Gateway of India in Mumbai",
     airports: [
       { code: "BOM", name: "Chhatrapati Shivaji Maharaj International", note: "International flights use Terminal 2." },
     ],
@@ -233,6 +239,8 @@ export const destinations: Destination[] = [
     country: "Nigeria",
     code: "LOS",
     region: "Africa",
+    photo: "pexels:37505507",
+    photoAlt: "Lagos skyline across the water",
     airports: [{ code: "LOS", name: "Murtala Muhammed International", note: "Nigeria's busiest international airport." }],
     intro:
       "Lagos is the main gateway for travellers flying between the US and Nigeria. There are a few nonstop flights, and many one-stop options through Europe, the Gulf, Casablanca, Addis Ababa or Istanbul.",
@@ -255,6 +263,8 @@ export const destinations: Destination[] = [
     country: "Philippines",
     code: "MNL",
     region: "Asia",
+    photo: "pexels:36626382",
+    photoAlt: "Sunset over Manila Bay",
     airports: [
       { code: "MNL", name: "Ninoy Aquino International (NAIA)", note: "Philippine Airlines uses Terminal 1; United uses Terminal 3. Terminal assignments changed in 2026, so check your ticket." },
       { code: "CRK", name: "Clark International", note: "About 80 km north of Manila; some Asian connections, but no nonstop flights from the US." },
@@ -281,6 +291,8 @@ export const destinations: Destination[] = [
     country: "Vietnam",
     code: "SGN",
     region: "Asia",
+    photo: "pexels:12741805",
+    photoAlt: "Ho Chi Minh City skyline and the Saigon River at sunset",
     airports: [
       { code: "SGN", name: "Tan Son Nhat International", note: "International flights use Terminal 2, inside the city." },
       { code: "LTH", name: "Long Thanh International (new)", note: "About 40 km east of the city. Long-haul flights are planned to move here during 2027, so check which airport your ticket shows." },
@@ -307,6 +319,8 @@ export const destinations: Destination[] = [
     country: "Ghana",
     code: "ACC",
     region: "Africa",
+    photo: "pexels:20131678",
+    photoAlt: "Independence Arch in Accra",
     airports: [
       { code: "ACC", name: "Kotoka International", note: "International flights use Terminal 3." },
     ],
@@ -332,6 +346,8 @@ export const destinations: Destination[] = [
     country: "Dominican Republic",
     code: "PUJ",
     region: "Americas",
+    photo: "pexels:29798969",
+    photoAlt: "Palm trees on a Punta Cana beach",
     airports: [
       { code: "PUJ", name: "Punta Cana International", note: "The Dominican Republic's busiest airport, close to the Bávaro resort area." },
       { code: "SDQ", name: "Santo Domingo Las Américas", note: "The capital's airport; sometimes cheaper, but a long drive to the eastern resorts." },
@@ -358,6 +374,8 @@ export const destinations: Destination[] = [
     country: "Costa Rica",
     code: "SJO",
     region: "Americas",
+    photo: "pexels:39402239",
+    photoAlt: "The National Theatre of Costa Rica in San Jose",
     airports: [
       { code: "SJO", name: "Juan Santamaría International", note: "In Alajuela, about 20 km northwest of downtown San José. Best for the Central Valley, Arenal, the central Pacific and the Caribbean coast." },
       { code: "LIR", name: "Guanacaste (Liberia)", note: "Best for Tamarindo and the Guanacaste beaches; the drive between the two airports can take over 5 hours." },
@@ -384,6 +402,8 @@ export const destinations: Destination[] = [
     country: "Italy",
     code: "FCO",
     region: "Europe",
+    photo: "pexels:532263",
+    photoAlt: "The Colosseum in Rome",
     airports: [
       { code: "FCO", name: "Fiumicino (Leonardo da Vinci)", note: "All nonstop flights from the US land here." },
       { code: "CIA", name: "Ciampino", note: "Mainly low-cost flights within Europe." },
@@ -410,6 +430,8 @@ export const destinations: Destination[] = [
     country: "Türkiye",
     code: "IST",
     region: "Europe",
+    photo: "pexels:18192823",
+    photoAlt: "Hagia Sophia in Istanbul",
     airports: [
       { code: "IST", name: "Istanbul Airport", note: "On the European side; all nonstop flights from the US land here." },
       { code: "SAW", name: "Sabiha Gökçen", note: "On the Asian side; mainly short- and medium-haul flights." },
@@ -436,6 +458,8 @@ export const destinations: Destination[] = [
     country: "Jordan",
     code: "AMM",
     region: "Middle East",
+    photo: "pexels:11618768",
+    photoAlt: "Temple of Hercules at the Amman Citadel",
     airports: [
       { code: "AMM", name: "Queen Alia International", note: "About 35 km south of central Amman; all flights from the US land here." },
     ],
@@ -461,6 +485,8 @@ export const destinations: Destination[] = [
     country: "Qatar",
     code: "DOH",
     region: "Middle East",
+    photo: "pexels:16675721",
+    photoAlt: "Doha skyline at night",
     airports: [
       { code: "DOH", name: "Hamad International", note: "Qatar Airways hub, with a Metro Red Line station." },
     ],
@@ -486,6 +512,8 @@ export const destinations: Destination[] = [
     country: "Israel",
     code: "TLV",
     region: "Middle East",
+    photo: "pexels:18837986",
+    photoAlt: "Tel Aviv skyline above the Mediterranean shore",
     airports: [
       { code: "TLV", name: "Ben Gurion International", note: "Most international flights use Terminal 3." },
     ],
@@ -511,6 +539,8 @@ export const destinations: Destination[] = [
     country: "Egypt",
     code: "CAI",
     region: "Africa",
+    photo: "pexels:6716161",
+    photoAlt: "The Pyramids of Giza near Cairo",
     airports: [
       { code: "CAI", name: "Cairo International", note: "EgyptAir hub in Heliopolis, about 15 km from downtown." },
     ],
@@ -536,6 +566,8 @@ export const destinations: Destination[] = [
     country: "Kenya",
     code: "NBO",
     region: "Africa",
+    photo: "pexels:29069329",
+    photoAlt: "Nairobi skyline at dusk",
     airports: [
       { code: "NBO", name: "Jomo Kenyatta International", note: "About 18 km southeast of the city; Kenya Airways uses Terminal 1A." },
     ],
@@ -561,6 +593,8 @@ export const destinations: Destination[] = [
     country: "Ethiopia",
     code: "ADD",
     region: "Africa",
+    photo: "pexels:36200693",
+    photoAlt: "Addis Ababa city view",
     airports: [
       { code: "ADD", name: "Bole International", note: "Ethiopian Airlines' hub and Africa's busiest connecting airport." },
     ],
@@ -586,6 +620,8 @@ export const destinations: Destination[] = [
     country: "Nigeria",
     code: "ABV",
     region: "Africa",
+    photo: "pexels:34282546",
+    photoAlt: "Abuja National Mosque",
     airports: [
       { code: "ABV", name: "Nnamdi Azikiwe International", note: "About 20 km from the city, with separate international and domestic terminals." },
     ],
@@ -611,6 +647,8 @@ export const destinations: Destination[] = [
     country: "Mexico",
     code: "MEX",
     region: "Americas",
+    photo: "pexels:18515602",
+    photoAlt: "Palacio de Bellas Artes in Mexico City",
     airports: [
       { code: "MEX", name: "Benito Juárez International", note: "Terminal 1: American, United, Volaris, Viva. Terminal 2: Aeroméxico and Delta." },
       { code: "NLU", name: "Felipe Ángeles International (AIFA)", note: "About 45 km north; no US passenger routes in late 2026." },
@@ -637,6 +675,8 @@ export const destinations: Destination[] = [
     country: "Guatemala",
     code: "GUA",
     region: "Americas",
+    photo: "pexels:11818244",
+    photoAlt: "Guatemala City from the air at sunset",
     airports: [
       { code: "GUA", name: "La Aurora International", note: "In Zona 13, close to the city centre and about an hour from Antigua." },
     ],
@@ -662,6 +702,8 @@ export const destinations: Destination[] = [
     country: "Jamaica",
     code: "MBJ",
     region: "Americas",
+    photo: "pexels:27222664.png",
+    photoAlt: "A palm tree on a Montego Bay beach",
     airports: [
       { code: "MBJ", name: "Sangster International", note: "Jamaica's busiest airport, close to the Montego Bay hotel strip." },
     ],
@@ -687,6 +729,8 @@ export const destinations: Destination[] = [
     country: "Portugal",
     code: "LIS",
     region: "Europe",
+    photo: "pexels:16335878",
+    photoAlt: "Belem Tower on the Tagus River in Lisbon",
     airports: [
       { code: "LIS", name: "Humberto Delgado (Lisbon Airport)", note: "About 7 km from the centre, connected to the Metro red line." },
     ],
@@ -712,6 +756,8 @@ export const destinations: Destination[] = [
     country: "Greece",
     code: "ATH",
     region: "Europe",
+    photo: "pexels:20139253",
+    photoAlt: "The Parthenon on the Acropolis in Athens",
     airports: [
       { code: "ATH", name: "Athens International (Eleftherios Venizelos)", note: "Connected to the city by Metro Line 3 and 24-hour buses." },
     ],
@@ -732,3 +778,17 @@ export const destinations: Destination[] = [
     ],
   },
 ];
+
+/**
+ * Image URL for a destination photo. Values are an Unsplash photo id, or
+ * "pexels:<id>" (".png" suffix when Pexels serves it as PNG). Both are free-licence sources.
+ */
+export function destinationPhotoUrl(photo: string, w: number, h: number): string {
+  if (photo.startsWith("pexels:")) {
+    const raw = photo.slice(7);
+    const ext = raw.endsWith(".png") ? "png" : "jpeg";
+    const id = raw.replace(/\.png$/, "");
+    return `https://images.pexels.com/photos/${id}/pexels-photo-${id}.${ext}?auto=compress&cs=tinysrgb&w=${w}&h=${h}&fit=crop`;
+  }
+  return `https://images.unsplash.com/photo-${photo}?auto=format&fit=crop&w=${w}&h=${h}&q=65`;
+}

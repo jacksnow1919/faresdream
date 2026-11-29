@@ -1,11 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { destinations } from "@/lib/travel-data";
+import { destinationPhotoUrl } from "@/lib/destinations";
 import { PageShell } from "@/components/site/ui";
 import { breadcrumbLd, jsonLdScript } from "@/lib/structured-data";
 
-const photoUrl = (id: string) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=640&h=360&q=65`;
+const photoUrl = (id: string) => destinationPhotoUrl(id, 640, 360);
 
 export const Route = createFileRoute("/destinations/")({
   head: () => ({
@@ -46,7 +46,7 @@ function DestinationsIndex() {
               {d.photo ? (
                 <img
                   src={photoUrl(d.photo)}
-                  alt={`${d.city}, ${d.country}`}
+                  alt={d.photoAlt ?? `${d.city}, ${d.country}`}
                   loading="lazy"
                   width={640}
                   height={360}

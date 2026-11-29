@@ -11,6 +11,7 @@ import {
   TrendingDown,
 } from "lucide-react";
 import { destinations, routes, type Destination } from "@/lib/travel-data";
+import { destinationPhotoUrl } from "@/lib/destinations";
 import { AirlineQuoteForm } from "@/components/site/AirlineQuoteForm";
 import { BottomSearchCta } from "@/components/site/BottomSearchCta";
 import { FlightSearchBar } from "@/components/site/FlightSearchBar";
@@ -23,8 +24,7 @@ import { destinationFares, type DestinationFares } from "@/lib/destination-fares
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-const photoUrl = (id: string, w: number) =>
-  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${Math.round(w * 0.4)}&q=65`;
+const photoUrl = (id: string, w: number) => destinationPhotoUrl(id, w, Math.round(w * 0.4));
 
 /** Questions answered from this page's own content, so the FAQ never says more than the page. */
 function destinationFaqs(d: Destination) {
