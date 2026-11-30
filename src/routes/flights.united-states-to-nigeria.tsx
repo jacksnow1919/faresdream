@@ -332,12 +332,13 @@ function UsToNigeriaPage() {
 
           <section>
             <h2 className="mb-3 font-display text-xl font-semibold text-navy">US to Nigeria flights: common questions</h2>
-            <FaqAccordion items={faqs} />
+            <FaqAccordion items={faqs} initialCount={faqs.length} />
           </section>
         </article>
 
-        <aside className="space-y-4">
-          <Card className="lg:sticky lg:top-24">
+        <aside>
+          <div className="space-y-4 lg:sticky lg:top-24">
+          <Card>
             <p className="font-display text-lg font-bold text-navy">Family or group trip to Nigeria?</p>
             <p className="mt-2 text-sm text-foreground/80">
               Our agents compare connections and fares not shown online, 24/7.
@@ -360,6 +361,7 @@ function UsToNigeriaPage() {
               <li><Link to="/flights" className="text-primary hover:underline">All flight routes</Link></li>
             </ul>
           </Card>
+          </div>
         </aside>
       </div>
       <BottomSearchCta title="Find cheap flights to Nigeria" to="LOS" />
