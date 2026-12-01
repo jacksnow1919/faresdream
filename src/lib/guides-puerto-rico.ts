@@ -28,7 +28,7 @@ export const puertoRicoGuide: Guide = {
   updated: "2026-11-26",
   author: "FaresDream Travel Desk",
   answer:
-    "January and February are the cheapest time to fly to Puerto Rico from most US cities. In KAYAK's 12-month data the cheapest month to fly to San Juan (SJU) was January or February on 5 of the 8 routes we checked, from $284 round trip out of New York. December and July are the most expensive months. Orlando is the cheapest place to fly from, with fares as low as $202 in October.",
+    "January and February are the cheapest time to fly to Puerto Rico from most US cities. In 12-month fare data the cheapest month to fly to San Juan (SJU) was January or February on 5 of the 8 routes we checked, from $284 round trip out of New York. December and July are the most expensive months. Orlando is the cheapest place to fly from, with fares as low as $202 in October.",
   keyFacts: [
     "Cheapest month: January or February from New York, Boston, Washington, Atlanta and Dallas; October from Orlando, August from Chicago and September from Los Angeles.",
     "Most expensive month: December on 5 of the 8 routes; July from Boston and Atlanta.",
@@ -114,14 +114,14 @@ export const puertoRicoGuide: Guide = {
       },
     ],
     note:
-      "Monthly figures are KAYAK's published median round-trip economy fares for the last 12 months, by month of departure, read November 26, 2026. Typical fare is the range KAYAK publishes for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (our calculation from KAYAK's chart). Fares change daily; check live prices before you book.",
+      "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 26, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (our calculation). Fares change daily; check live prices before you book.",
   },
   sections: [
     {
       id: "cheapest-month",
       heading: "What is the cheapest month to fly to Puerto Rico?",
       paragraphs: [
-        "January or February is the cheapest month to fly to San Juan, Puerto Rico from New York ($284 round trip in January), Boston ($325 in January), Dallas–Fort Worth ($309 in January), Atlanta ($297 in February) and Washington, DC ($363 in February), according to KAYAK's 12-month fare data.",
+        "January or February is the cheapest month to fly to San Juan, Puerto Rico from New York ($284 round trip in January), Boston ($325 in January), Dallas–Fort Worth ($309 in January), Atlanta ($297 in February) and Washington, DC ($363 in February), according to 12-month fare data.",
         "Three cities break the pattern. Orlando–San Juan was cheapest in October ($202), only $4 below February ($206). Chicago was cheapest in August ($334) and Los Angeles in September ($406).",
         "Picking the right month matters. On Orlando–San Juan the most expensive month cost 76% more than the cheapest, and on Dallas–San Juan 72% more. Washington, DC was the steadiest route, with a 39% gap.",
       ],
@@ -147,7 +147,7 @@ export const puertoRicoGuide: Guide = {
       id: "cheapest-day",
       heading: "What is the cheapest day to fly to Puerto Rico?",
       paragraphs: [
-        "Monday or Tuesday was the cheapest day of the week to fly to San Juan on 7 of the 8 routes, based on deals KAYAK users found in the last 12 months. Tuesday was cheapest from Boston, Chicago, Atlanta, Orlando and Los Angeles, and Monday from New York and Washington, DC.",
+        "Monday or Tuesday was the cheapest day of the week to fly to San Juan on 7 of the 8 routes, based on fares travelers found in the last 12 months. Tuesday was cheapest from Boston, Chicago, Atlanta, Orlando and Los Angeles, and Monday from New York and Washington, DC.",
         "Dallas–Fort Worth is the exception, with Sunday the cheapest day ($400 against $468 on a Friday). Thursday and Friday were among the two most expensive days on 6 of the 8 routes.",
       ],
     },
@@ -155,7 +155,7 @@ export const puertoRicoGuide: Guide = {
       id: "book-ahead",
       heading: "How far in advance should you book a flight to Puerto Rico?",
       paragraphs: [
-        "Book flights to Puerto Rico about 5 to 12 weeks ahead, based on KAYAK's booking-window data. In our calculation, the best booking week cost 6% to 31% less than booking in the last two weeks before departure.",
+        "Book flights to Puerto Rico about 5 to 12 weeks ahead, based on booking-window data. In our calculation, the best booking week cost 6% to 31% less than booking in the last two weeks before departure.",
         "Booking early saved the most from Los Angeles (about 31%, 10 weeks ahead), Atlanta (about 26%, 10 weeks ahead) and Dallas–Fort Worth (about 23%, 5 weeks ahead). From Chicago and Washington, DC the saving was small, about 6–7%.",
       ],
     },
@@ -163,15 +163,15 @@ export const puertoRicoGuide: Guide = {
       id: "cheapest-city",
       heading: "Which US city has the cheapest flights to Puerto Rico?",
       paragraphs: [
-        "Orlando. Its 12 monthly fares to San Juan averaged $272 round trip, the lowest of the 8 cities (our average of KAYAK's monthly figures), and it had the lowest single month, $202 in October.",
-        "Atlanta ($377 average) and New York ($378) were next. Los Angeles was the most expensive, averaging $478, and it had no regular nonstop flights in KAYAK's data, so most trips from the West Coast connect.",
+        "Orlando. Its 12 monthly fares to San Juan averaged $272 round trip, the lowest of the 8 cities (our average of the monthly figures), and it had the lowest single month, $202 in October.",
+        "Atlanta ($377 average) and New York ($378) were next. Los Angeles was the most expensive, averaging $478, and it had no regular nonstop flights in recent fare data, so most trips from the West Coast connect.",
       ],
     },
     {
       id: "nonstop",
       heading: "How long is the flight to Puerto Rico, and who flies nonstop?",
       paragraphs: [
-        "Nonstop flights to San Juan take about 2h 52m from Orlando, 3h 32m from Atlanta, 3h 52m from Washington, DC and 4h 37m from Dallas–Fort Worth, according to KAYAK.",
+        "Nonstop flights to San Juan take about 2h 52m from Orlando, 3h 32m from Atlanta, 3h 52m from Washington, DC and 4h 37m from Dallas–Fort Worth, according to current schedules.",
         "Orlando and New York have the most nonstops, with about 17 to 18 and 15 to 16 flights a day. Southwest, JetBlue and Frontier fly from Orlando; JetBlue, United, Delta and Frontier from New York. Atlanta has about 6 to 7 a day on Delta and Frontier.",
         "Budget airlines such as Frontier often show the lowest fare to San Juan, but they charge for carry-on and checked bags. Add bag fees before you compare.",
       ],
@@ -194,14 +194,14 @@ export const puertoRicoGuide: Guide = {
       id: "method",
       heading: "How we put this guide together",
       paragraphs: [
-        "We read KAYAK's published route data for flights to San Juan (SJU) from 8 large US cities on November 26, 2026 and copied the monthly fares, cheapest days, booking windows, nonstop counts and flight times as published. The savings percentages, yearly averages and month comparisons are our own arithmetic on those figures. Hurricane season dates come from NOAA's National Hurricane Center. We did not use FaresDream booking data.",
+        "We read the published route data for flights to San Juan (SJU) from 8 large US cities on November 26, 2026 and copied the monthly fares, cheapest days, booking windows, nonstop counts and flight times as published. The savings percentages, yearly averages and month comparisons are our own arithmetic on those figures. Hurricane season dates come from NOAA's National Hurricane Center. We did not use FaresDream booking data.",
       ],
     },
   ],
   faqs: [
     {
       q: "What is the cheapest month to fly to Puerto Rico?",
-      a: "Usually January or February. In KAYAK's 12-month data, January was cheapest from New York ($284 round trip), Boston ($325) and Dallas–Fort Worth ($309), and February from Atlanta ($297) and Washington, DC ($363). Orlando was cheapest in October ($202).",
+      a: "Usually January or February. In 12-month fare data, January was cheapest from New York ($284 round trip), Boston ($325) and Dallas–Fort Worth ($309), and February from Atlanta ($297) and Washington, DC ($363). Orlando was cheapest in October ($202).",
     },
     {
       q: "What is the most expensive month to fly to Puerto Rico?",

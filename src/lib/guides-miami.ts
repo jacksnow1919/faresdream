@@ -29,7 +29,7 @@ export const miamiGuide: Guide = {
   authorBio:
     "The FaresDream Travel Team is the group of travel agents and editors behind FaresDream. We write our guides from public fare data (sources listed on every page), check the numbers by hand, and update each guide when the fares change. Our agents answer calls 24/7, so the questions in our guides are the ones US travellers ask us most.",
   answer:
-    "January is the cheapest time to fly to Miami from most US cities. In KAYAK's 12-month data, the cheapest month to fly to Miami (MIA) was January on 5 of the 8 routes we checked, from $105 round trip out of Atlanta. Summer and the fall are the most expensive: June, July, October and November top the list on most routes. Friday is the most expensive day to fly on every route.",
+    "January is the cheapest time to fly to Miami from most US cities. In 12-month fare data, the cheapest month to fly to Miami (MIA) was January on 5 of the 8 routes we checked, from $105 round trip out of Atlanta. Summer and the fall are the most expensive: June, July, October and November top the list on most routes. Friday is the most expensive day to fly on every route.",
   keyFacts: [
     "Cheapest month: January from New York, Chicago, Washington, Atlanta and Denver; February from Los Angeles; March from Boston; April from Dallas.",
     "Every route was cheapest between January and April.",
@@ -115,14 +115,14 @@ export const miamiGuide: Guide = {
       },
     ],
     note:
-      "Monthly figures are KAYAK's published median round-trip economy fares for the last 12 months, by month of departure, read November 26, 2026. Typical fare is the range KAYAK publishes for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (our calculation from KAYAK's chart). Fares change daily; check live prices before you book.",
+      "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 26, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (our calculation). Fares change daily; check live prices before you book.",
   },
   sections: [
     {
       id: "cheapest-month",
       heading: "What is the cheapest month to fly to Miami?",
       paragraphs: [
-        "January is the cheapest month to fly to Miami from New York ($196 round trip), Chicago ($187), Washington, DC ($239), Atlanta ($105) and Denver ($308), according to KAYAK's 12-month fare data. February was cheapest from Los Angeles ($402), March from Boston ($267) and April from Dallas–Fort Worth ($129).",
+        "January is the cheapest month to fly to Miami from New York ($196 round trip), Chicago ($187), Washington, DC ($239), Atlanta ($105) and Denver ($308), according to 12-month fare data. February was cheapest from Los Angeles ($402), March from Boston ($267) and April from Dallas–Fort Worth ($129).",
         "That surprises many travellers, because January to March is Miami's busy winter season. Hotels are often at their most expensive then, but airfares in the last 12 months were at their lowest. This guide covers flights only; we did not check hotel prices.",
         "The month you pick matters a lot on short routes. From Atlanta the most expensive month (June, $255) cost 143% more than January, and from Dallas–Fort Worth October cost 136% more than April. From Los Angeles the gap was 38%.",
       ],
@@ -147,7 +147,7 @@ export const miamiGuide: Guide = {
       id: "cheapest-day",
       heading: "What is the cheapest day to fly to Miami?",
       paragraphs: [
-        "Tuesday was the cheapest day of the week to fly to Miami from Boston, Chicago, Atlanta and Denver, Monday from Dallas–Fort Worth, Washington, DC and Los Angeles, and Wednesday from New York, based on deals KAYAK users found in the last 12 months.",
+        "Tuesday was the cheapest day of the week to fly to Miami from Boston, Chicago, Atlanta and Denver, Monday from Dallas–Fort Worth, Washington, DC and Los Angeles, and Wednesday from New York, based on fares travelers found in the last 12 months.",
         "Friday was the most expensive day on all 8 routes. From Dallas–Fort Worth, a Monday departure averaged $173 against $271 on a Friday, and from Boston a Tuesday averaged $288 against $382 on a Friday.",
       ],
     },
@@ -155,7 +155,7 @@ export const miamiGuide: Guide = {
       id: "book-ahead",
       heading: "How far in advance should you book a flight to Miami?",
       paragraphs: [
-        "Book flights to Miami about 4 to 14 weeks ahead, based on KAYAK's booking-window data. In our calculation, the best booking week cost 25% to 40% less than booking in the last two weeks before departure, so last-minute Miami flights are expensive.",
+        "Book flights to Miami about 4 to 14 weeks ahead, based on booking-window data. In our calculation, the best booking week cost 25% to 40% less than booking in the last two weeks before departure, so last-minute Miami flights are expensive.",
         "Booking early saved the most from Dallas–Fort Worth (about 40%, 5 weeks ahead) and Boston (about 36%, 5 weeks ahead). From Washington, DC the best week was about 14 weeks ahead.",
       ],
     },
@@ -163,7 +163,7 @@ export const miamiGuide: Guide = {
       id: "cheapest-city",
       heading: "Which US city has the cheapest flights to Miami?",
       paragraphs: [
-        "Atlanta. Its 12 monthly fares to Miami averaged $167 round trip, the lowest of the 8 cities (our average of KAYAK's monthly figures), with a low of $105 in January. Dallas–Fort Worth ($238 average) was next.",
+        "Atlanta. Its 12 monthly fares to Miami averaged $167 round trip, the lowest of the 8 cities (our average of the monthly figures), with a low of $105 in January. Dallas–Fort Worth ($238 average) was next.",
         "Los Angeles was the most expensive, averaging $475. If you live near more than one airport, also check Fort Lauderdale (FLL), about 30 miles north of Miami, which budget airlines use a lot. We did not include it in this guide.",
       ],
     },
@@ -171,7 +171,7 @@ export const miamiGuide: Guide = {
       id: "nonstop",
       heading: "How long is the flight to Miami, and who flies nonstop?",
       paragraphs: [
-        "All 8 cities in this guide have nonstop flights to Miami. KAYAK lists about 3h 23m from New York, 3h 47m from Boston and 5h 01m from Los Angeles.",
+        "All 8 cities in this guide have nonstop flights to Miami. Nonstop flights take about 3h 23m from New York, 3h 47m from Boston and 5h 01m from Los Angeles.",
         "New York has the most nonstops, with about 37 to 40 flights a day on American, Delta, United and others. Atlanta has about 17 to 19 a day, Chicago 14 to 15 and Washington, DC 13 to 14.",
         "Budget airlines such as Frontier often show the lowest Miami fare, but they charge for carry-on and checked bags. Add bag fees before you compare.",
       ],
@@ -194,14 +194,14 @@ export const miamiGuide: Guide = {
       id: "method",
       heading: "How we put this guide together",
       paragraphs: [
-        "We read KAYAK's published route data for flights to Miami International (MIA) from 8 large US cities on November 26, 2026 and copied the monthly fares, cheapest days, booking windows, nonstop counts and flight times as published. The savings percentages, yearly averages and month comparisons are our own arithmetic on those figures. Hurricane season dates come from NOAA's National Hurricane Center. We did not use FaresDream booking data.",
+        "We read the published route data for flights to Miami International (MIA) from 8 large US cities on November 26, 2026 and copied the monthly fares, cheapest days, booking windows, nonstop counts and flight times as published. The savings percentages, yearly averages and month comparisons are our own arithmetic on those figures. Hurricane season dates come from NOAA's National Hurricane Center. We did not use FaresDream booking data.",
       ],
     },
   ],
   faqs: [
     {
       q: "What is the cheapest month to fly to Miami?",
-      a: "Usually January. In KAYAK's 12-month data, January was cheapest from New York ($196 round trip), Chicago ($187), Washington, DC ($239), Atlanta ($105) and Denver ($308). February was cheapest from Los Angeles, March from Boston and April from Dallas–Fort Worth.",
+      a: "Usually January. In 12-month fare data, January was cheapest from New York ($196 round trip), Chicago ($187), Washington, DC ($239), Atlanta ($105) and Denver ($308). February was cheapest from Los Angeles, March from Boston and April from Dallas–Fort Worth.",
     },
     {
       q: "What is the most expensive month to fly to Miami?",

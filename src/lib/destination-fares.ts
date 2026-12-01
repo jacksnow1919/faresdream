@@ -52,7 +52,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "What is the cheapest month to fly to Mumbai from the US?",
-        a: "February, March or April, depending on your city. In KAYAK's 12-month data the cheapest month was February from Washington, Chicago and San Francisco, March from New York and Los Angeles, and April from Atlanta and Dallas. Median round-trip fares in those months ranged from $707 to $869.",
+        a: "February, March or April, depending on your city. In 12-month fare data the cheapest month was February from Washington, Chicago and San Francisco, March from New York and Los Angeles, and April from Atlanta and Dallas. Median round-trip fares in those months ranged from $707 to $869.",
       },
       {
         q: "Is monsoon season a cheap time to fly to Mumbai?",
@@ -71,7 +71,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   singapore: {
     checked: "2026-11-26",
     summary:
-      "Late summer is the cheapest time to fly from the US to Singapore, and December is the most expensive. In KAYAK's 12-month data, August or September was the cheapest month (or within about 11% of it) on 5 of the 6 US routes we checked, with median round-trip fares from $696 (San Francisco). December cost 86–119% more than each route's cheapest month. The West Coast is much cheaper than the East: typical fares were $841–$923 from San Francisco, Seattle and Los Angeles against $1,246–$1,364 from New York, Chicago and Dallas.",
+      "Late summer is the cheapest time to fly from the US to Singapore, and December is the most expensive. In 12-month fare data, August or September was the cheapest month (or within about 11% of it) on 5 of the 6 US routes we checked, with median round-trip fares from $696 (San Francisco). December cost 86–119% more than each route's cheapest month. The West Coast is much cheaper than the East: typical fares were $841–$923 from San Francisco, Seattle and Los Angeles against $1,246–$1,364 from New York, Chicago and Dallas.",
     keyFacts: [
       "Cheapest window: August–September on most routes (lowest median $696, San Francisco)",
       "Priciest month: December on 5 of 6 routes ($1,450–$1,919 median round trip)",
@@ -90,7 +90,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "What is the cheapest month to fly to Singapore from the US?",
-        a: "It depends on your city, but August or September is the safest bet. In KAYAK's 12-month data the cheapest month was August from Los Angeles and San Francisco, September from Chicago, February from New York (September was within 1%), May from Seattle and January from Dallas. The lowest monthly median was $696 round trip from San Francisco in August and September.",
+        a: "It depends on your city, but August or September is the safest bet. In 12-month fare data the cheapest month was August from Los Angeles and San Francisco, September from Chicago, February from New York (September was within 1%), May from Seattle and January from Dallas. The lowest monthly median was $696 round trip from San Francisco in August and September.",
       },
       {
         q: "Which US city has the cheapest flights to Singapore?",
@@ -130,7 +130,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "What is the cheapest month to fly to Paris from the US?",
-        a: "February, or January from New York and Washington. In KAYAK's 12-month data, January or February was the cheapest month on all 8 US routes we checked, with median round-trip fares from $522 (New York) to $806 (Atlanta).",
+        a: "February, or January from New York and Washington. In 12-month fare data, January or February was the cheapest month on all 8 US routes we checked, with median round-trip fares from $522 (New York) to $806 (Atlanta).",
       },
       {
         q: "Is summer an expensive time to fly to Paris?",
@@ -169,7 +169,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is September or October a cheap time to fly to Delhi?",
-        a: "Fairly. On every route, the September–October average was only 2–10% above the January–February average (our calculation from KAYAK's monthly medians). Fares then climb in November and peak in December on most routes.",
+        a: "Fairly. On every route, the September–October average was only 2–10% above the January–February average (our calculation from monthly medians). Fares then climb in November and peak in December on most routes.",
       },
       {
         q: "How much more do flights to Delhi cost in December?",
@@ -194,7 +194,7 @@ export const destinationFares: Record<string, DestinationFares> = {
       "Priciest month: June on all 8 routes ($914–$1,590 median round trip)",
       "Lowest monthly median: $524, New York in February ($527 from Boston in January)",
       "The Northeast is cheapest: typical fares $747 from New York and $777 from Boston vs $1,069–$1,178 from Atlanta and Dallas",
-      "Nonstop from all 8 cities in KAYAK's data (New York about 7h 07m, Dallas about 9h 03m)",
+      "Nonstop from all 8 cities in current schedules (New York about 7h 07m, Dallas about 9h 03m)",
     ],
     rows: [
       { from: "New York (all airports)", kayak: "New-York-NYC/London-LON", monthly: [537, 524, 612, 648, 759, 914, 832, 748, 766, 797, 740, 853], cheapestMonth: "February · $524", priciestMonth: "June · $914", typical: "$747", cheapestDay: "Monday", cheapestAirlines: ["Icelandair", "Scandinavian Airlines", "TAP AIR PORTUGAL"], nonstop: "British Airways, United Airlines and others, about 7h 07m" },
@@ -209,7 +209,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is it cheaper to fly to London in winter or summer?",
-        a: "Winter, by a wide margin. June–July averaged 65% more than January–February from New York ($873 vs $530) and 94% more from Chicago ($1,289 vs $665) (our calculation from KAYAK's monthly medians).",
+        a: "Winter, by a wide margin. June–July averaged 65% more than January–February from New York ($873 vs $530) and 94% more from Chicago ($1,289 vs $665) (our calculation from monthly medians).",
       },
       {
         q: "Is fall a cheap time to fly to London?",
@@ -248,7 +248,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is summer a cheap time to fly to Dubai?",
-        a: "No. Dubai is very hot from June to August, but June–July fares from the US averaged 27–55% above each route's cheapest month (our calculation from KAYAK's monthly medians). Hotels may be cheaper then; flights are not.",
+        a: "No. Dubai is very hot from June to August, but June–July fares from the US averaged 27–55% above each route's cheapest month (our calculation from monthly medians). Hotels may be cheaper then; flights are not.",
       },
       {
         q: "How much more do flights to Dubai cost in December?",
@@ -260,7 +260,7 @@ export const destinationFares: Record<string, DestinationFares> = {
       },
       {
         q: "How long is the nonstop flight from the US to Dubai?",
-        a: "About 12h 45m from Washington and 14h 45m from Dallas on Emirates, based on KAYAK's route data.",
+        a: "About 12h 45m from Washington and 14h 45m from Dallas on Emirates, based on the route data.",
       },
     ],
   },
@@ -273,7 +273,7 @@ export const destinationFares: Record<string, DestinationFares> = {
       "Priciest month: December on all 7 routes ($1,186–$2,085 median round trip)",
       "Lowest monthly median: $738, Los Angeles in September",
       "The West Coast is cheapest: typical fares $951–$1,045 from Los Angeles, Seattle and San Francisco vs $1,343–$1,591 from New York, Chicago, Atlanta and Dallas",
-      "Nonstop from all 7 cities in KAYAK's data (Los Angeles about 12h 01m, Atlanta about 14h 29m)",
+      "Nonstop from all 7 cities in current schedules (Los Angeles about 12h 01m, Atlanta about 14h 29m)",
     ],
     rows: [
       { from: "New York (all airports)", kayak: "New-York-NYC/Tokyo-TYO", monthly: [1083, 1083, 1367, 1176, 1413, 1567, 1450, 1297, 1258, 1392, 1325, 1728], cheapestMonth: "January · $1,083", priciestMonth: "December · $1,728", typical: "$1,343", cheapestDay: "Monday", cheapestAirlines: ["Air Canada", "United Airlines", "ANA"], nonstop: "Yes (about 7 a day)" },
@@ -287,7 +287,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is cherry-blossom season an expensive time to fly to Tokyo?",
-        a: "Yes. March medians were 14–44% above the January–February average on every route we checked (our calculation from KAYAK's monthly medians).",
+        a: "Yes. March medians were 14–44% above the January–February average on every route we checked (our calculation from monthly medians).",
       },
       {
         q: "Is late summer a cheap time to fly to Tokyo?",
@@ -312,7 +312,7 @@ export const destinationFares: Record<string, DestinationFares> = {
       "Priciest month: December on all 8 routes ($1,810–$2,665 median round trip)",
       "Lowest monthly medians: $1,031 from Chicago in April and $1,076 from New York in October",
       "Atlanta was the most expensive gateway in this data (typical $1,889), despite its nonstop",
-      "Nonstop: New York (Delta, about 10h 04m), Atlanta (Delta) and Washington (United) in KAYAK's data",
+      "Nonstop: New York (Delta, about 10h 04m), Atlanta (Delta) and Washington (United) in current schedules",
     ],
     rows: [
       { from: "New York (all airports)", kayak: "New-York-NYC/Lagos-LOS", monthly: [1279, 1100, 1157, 1132, 1296, 1307, 1318, 1296, 1133, 1076, 1141, 1912], cheapestMonth: "October · $1,076", priciestMonth: "December · $1,912", typical: "$1,353", cheapestDay: "Friday", cheapestAirlines: ["Kenya Airways", "Ethiopian Air", "Turkish Airlines"], nonstop: "Delta, about 10h 04m" },
@@ -348,7 +348,7 @@ export const destinationFares: Record<string, DestinationFares> = {
       "Priciest month: October or November on 5 of 8 routes",
       "Lowest monthly medians: $329 from Dallas and $332 from Atlanta, both in February",
       "Typical round trip: $428 (Miami) to $560 (Los Angeles)",
-      "Nonstop from all 8 cities in KAYAK's data (Atlanta about 2h 48m, Los Angeles about 4h 44m)",
+      "Nonstop from all 8 cities in current schedules (Atlanta about 2h 48m, Los Angeles about 4h 44m)",
     ],
     rows: [
       { from: "New York (all airports)", kayak: "New-York-NYC/Cancun-CUN", monthly: [462, 524, 513, 518, 451, 507, 531, 595, 491, 593, 585, 593], cheapestMonth: "May · $451", priciestMonth: "August · $595", typical: "$528", cheapestDay: "Monday", cheapestAirlines: ["American Airlines", "Aeromexico", "JetBlue"], nonstop: "Yes (about 10 a day)" },
@@ -363,7 +363,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is September or October a cheap time to fly to Cancun?",
-        a: "Not for flights. September–October cost more than January–February on 7 of the 8 routes we checked; Houston was the only exception (our calculation from KAYAK's monthly medians).",
+        a: "Not for flights. September–October cost more than January–February on 7 of the 8 routes we checked; Houston was the only exception (our calculation from monthly medians).",
       },
       {
         q: "Are summer flights to Cancun expensive?",
@@ -398,7 +398,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Manila cost?",
-        a: "December's median round-trip fare was 69–86% above each route's cheapest month in KAYAK's data: $1,425 vs $790 from Los Angeles, and $1,668 vs $897 from Chicago. If you must fly in December, book early and compare one-stop fares via Seoul, Tokyo or Taipei with the nonstops.",
+        a: "December's median round-trip fare was 69–86% above each route's cheapest month in recent fare data: $1,425 vs $790 from Los Angeles, and $1,668 vs $897 from Chicago. If you must fly in December, book early and compare one-stop fares via Seoul, Tokyo or Taipei with the nonstops.",
       },
       {
         q: "Is summer a cheap time to fly to Manila?",
@@ -434,7 +434,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Are flights to Vietnam expensive around Tet?",
-        a: "In KAYAK's monthly data, February medians were within about 16% of March on every route, but a monthly median hides the peak week. Fares for the days just before Tet (February 6, 2027) usually sell out early, so book those dates as soon as you can.",
+        a: "In the monthly data, February medians were within about 16% of March on every route, but a monthly median hides the peak week. Fares for the days just before Tet (February 6, 2027) usually sell out early, so book those dates as soon as you can.",
       },
       {
         q: "Is summer a cheap time to fly to Ho Chi Minh City?",
@@ -469,7 +469,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do December flights to Accra cost?",
-        a: "December's median was 45% above February from New York ($1,685 vs $1,165) and 100% above it from Dallas ($1,988 vs $993) in KAYAK's data. For Christmas and 'Detty December' trips, book early and compare one-stop routes through Casablanca, Addis Ababa, Istanbul and Europe.",
+        a: "December's median was 45% above February from New York ($1,685 vs $1,165) and 100% above it from Dallas ($1,988 vs $993) in recent fare data. For Christmas and 'Detty December' trips, book early and compare one-stop routes through Casablanca, Addis Ababa, Istanbul and Europe.",
       },
       {
         q: "Are summer flights to Accra expensive?",
@@ -505,11 +505,11 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is hurricane season a cheap time to fly to Punta Cana?",
-        a: "Not for flights. In KAYAK's data the most expensive month fell between June and November on 7 of the 8 routes we checked, while January–February was cheapest on 5. Resort rates may drop in the low season, but airfares usually don't.",
+        a: "Not for flights. In the data the most expensive month fell between June and November on 7 of the 8 routes we checked, while January–February was cheapest on 5. Resort rates may drop in the low season, but airfares usually don't.",
       },
       {
         q: "What's the cheapest month to fly to Punta Cana from New York?",
-        a: "January and May, both $459 median round trip in KAYAK's data. August was the most expensive at $639.",
+        a: "January and May, both $459 median round trip in recent fare data. August was the most expensive at $639.",
       },
       {
         q: "Which US city has the cheapest flights to Punta Cana?",
@@ -540,7 +540,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is the green season cheaper for flights to Costa Rica?",
-        a: "Not usually. In KAYAK's data the cheapest months were January–February, in the dry season, on 6 of the 7 routes. July to October was the most expensive period on 4 routes.",
+        a: "Not usually. In the data the cheapest months were January–February, in the dry season, on 6 of the 7 routes. July to October was the most expensive period on 4 routes.",
       },
       {
         q: "Is it cheaper to fly into San José or Liberia?",
@@ -576,7 +576,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more does summer cost for flights to Rome?",
-        a: "June's median was 85–168% above the cheapest month on the 6 routes where June was priciest, for example $1,180 vs $637 from Los Angeles and $1,813 vs $676 from Dallas (KAYAK data, our calculation).",
+        a: "June's median was 85–168% above the cheapest month on the 6 routes where June was priciest, for example $1,180 vs $637 from Los Angeles and $1,813 vs $676 from Dallas (12-month fare data, our calculation).",
       },
       {
         q: "Is autumn a cheap time to fly to Rome?",
@@ -610,7 +610,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do summer flights to Istanbul cost?",
-        a: "June was the priciest month on every route we checked, 72–99% above the cheapest month: for example $1,397 vs $702 from Los Angeles (KAYAK data, our calculation).",
+        a: "June was the priciest month on every route we checked, 72–99% above the cheapest month: for example $1,397 vs $702 from Los Angeles (12-month fare data, our calculation).",
       },
       {
         q: "Is autumn a good time to fly to Istanbul?",
@@ -645,7 +645,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do summer flights to Amman cost?",
-        a: "June was the priciest month on 5 of the 7 routes we checked, 63–93% above each route's cheapest month: for example $1,539 vs $797 from Dallas (KAYAK data, our calculation).",
+        a: "June was the priciest month on 5 of the 7 routes we checked, 63–93% above each route's cheapest month: for example $1,539 vs $797 from Dallas (12-month fare data, our calculation).",
       },
       {
         q: "Which US airlines fly nonstop to Amman?",
@@ -660,7 +660,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   "doha": {
     checked: "2026-11-28",
     summary:
-      "February and March are usually the cheapest months to fly from the US to Doha. On the 4 routes with a full year of KAYAK data, the cheapest median round-trip fares were $822 (Chicago, March) to $993 (Dallas, September). December cost 75–147% more than the cheapest month on every route.",
+      "February and March are usually the cheapest months to fly from the US to Doha. On the 4 routes with a full year of 12-month fare data, the cheapest median round-trip fares were $822 (Chicago, March) to $993 (Dallas, September). December cost 75–147% more than the cheapest month on every route.",
     keyFacts: [
       "Cheapest months: February–March on 3 of 4 routes (Dallas: September)",
       "December is 75–147% above each route's cheapest month",
@@ -677,7 +677,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Doha cost?",
-        a: "On the routes we checked, December cost 75–147% more than the cheapest month: for example $2,027 vs $822 from Chicago (KAYAK data, our calculation). Book early for holiday travel.",
+        a: "On the routes we checked, December cost 75–147% more than the cheapest month: for example $2,027 vs $822 from Chicago (12-month fare data, our calculation). Book early for holiday travel.",
       },
       {
         q: "Is Doha a good stop on the way to India?",
@@ -713,7 +713,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Why are flights to Tel Aviv expensive right now?",
-        a: "US airlines suspended and restored service several times in 2025–2026, which reduced seats. In our data even the cheapest month cost $877–$1,359 round trip, depending on the US city (KAYAK medians).",
+        a: "US airlines suspended and restored service several times in 2025–2026, which reduced seats. In our data even the cheapest month cost $877–$1,359 round trip, depending on the US city (12-month fare data medians).",
       },
       {
         q: "Which airlines fly nonstop from the US to Tel Aviv?",
@@ -748,7 +748,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Cairo cost?",
-        a: "December was the priciest month on 6 of 7 routes we checked: for example $1,489 vs $776 from Dallas, and $1,219 vs $694 from Washington (KAYAK data, our calculation).",
+        a: "December was the priciest month on 6 of 7 routes we checked: for example $1,489 vs $776 from Dallas, and $1,219 vs $694 from Washington (12-month fare data, our calculation).",
       },
       {
         q: "Is there a nonstop flight from Chicago to Cairo?",
@@ -783,7 +783,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Nairobi cost?",
-        a: "December was the priciest month on 6 of 7 routes we checked: for example $1,636 vs $975 from New York and $1,661 vs $1,085 from Minneapolis (KAYAK data, our calculation).",
+        a: "December was the priciest month on 6 of 7 routes we checked: for example $1,636 vs $975 from New York and $1,661 vs $1,085 from Minneapolis (12-month fare data, our calculation).",
       },
       {
         q: "Is there a direct flight from the US to Nairobi?",
@@ -819,7 +819,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "When are flights to Addis Ababa most expensive?",
-        a: "June was the priciest month on 6 of 8 routes we checked, followed by December. From Washington, June cost $1,656 vs $1,070 in March (KAYAK data, our calculation).",
+        a: "June was the priciest month on 6 of 8 routes we checked, followed by December. From Washington, June cost $1,656 vs $1,070 in March (12-month fare data, our calculation).",
       },
       {
         q: "Does Ethiopian Airlines fly nonstop from the US?",
@@ -854,7 +854,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Abuja cost?",
-        a: "December was the priciest month on 6 of 7 routes: for example $2,077 vs $1,064 from Dallas and $1,744 vs $979 from New York (KAYAK data, our calculation).",
+        a: "December was the priciest month on 6 of 7 routes: for example $2,077 vs $1,064 from Dallas and $1,744 vs $979 from New York (12-month fare data, our calculation).",
       },
       {
         q: "Is there a direct flight from the US to Abuja?",
@@ -889,7 +889,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Mexico City cost?",
-        a: "December was the most expensive month on all 7 routes we checked, 52–100% above the cheapest month: for example $653 vs $327 from Chicago (KAYAK data, our calculation).",
+        a: "December was the most expensive month on all 7 routes we checked, 52–100% above the cheapest month: for example $653 vs $327 from Chicago (12-month fare data, our calculation).",
       },
       {
         q: "Which US city has the cheapest flights to Mexico City?",
@@ -924,7 +924,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Guatemala cost?",
-        a: "December was the priciest month on 4 of 7 routes: for example $860 vs $353 from Washington and $806 vs $354 from Dallas (KAYAK data, our calculation).",
+        a: "December was the priciest month on 4 of 7 routes: for example $860 vs $353 from Washington and $806 vs $354 from Dallas (12-month fare data, our calculation).",
       },
       {
         q: "Which US city has the cheapest flights to Guatemala City?",
@@ -960,7 +960,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is hurricane season cheaper for Jamaica?",
-        a: "Not much in our data. Across the 8 routes, the average fare for June–November was higher than for January–May. September was the priciest month from Miami ($563) and Atlanta ($585) (KAYAK data, our calculation).",
+        a: "Not much in our data. Across the 8 routes, the average fare for June–November was higher than for January–May. September was the priciest month from Miami ($563) and Atlanta ($585) (12-month fare data, our calculation).",
       },
       {
         q: "Which US city has the cheapest flights to Montego Bay?",
@@ -996,7 +996,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do summer flights to Lisbon cost?",
-        a: "June was the most expensive month on all 8 routes, 57–119% above the cheapest month: for example $1,296 vs $591 from Miami (KAYAK data, our calculation).",
+        a: "June was the most expensive month on all 8 routes, 57–119% above the cheapest month: for example $1,296 vs $591 from Miami (12-month fare data, our calculation).",
       },
       {
         q: "Which US city has the cheapest flights to Lisbon?",
@@ -1032,7 +1032,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do summer flights to Athens cost?",
-        a: "June was the most expensive month on all 8 routes, 81–163% above the cheapest month: for example $1,631 vs $621 from Dallas (KAYAK data, our calculation).",
+        a: "June was the most expensive month on all 8 routes, 81–163% above the cheapest month: for example $1,631 vs $621 from Dallas (12-month fare data, our calculation).",
       },
       {
         q: "Are there nonstop flights to Athens in winter?",

@@ -325,11 +325,11 @@ export function routeFaqs(p: RoutePage, x: RouteInsights) {
   const faqs: { q: string; a: string }[] = [
     {
       q: `What is the cheapest month to fly from ${p.from.city} to ${p.to.city}?`,
-      a: `${MONTHS_LONG[x.cheapIdx]} is the cheapest month in KAYAK's data, at about ${usd(x.cheapPrice)} round trip. ${MONTHS_LONG[x.peakIdx]} is the most expensive at about ${usd(x.peakPrice)}, so the cheapest month costs ${x.monthSavingPct}% less.`,
+      a: `${MONTHS_LONG[x.cheapIdx]} is the cheapest month in recent fare data, at about ${usd(x.cheapPrice)} round trip. ${MONTHS_LONG[x.peakIdx]} is the most expensive at about ${usd(x.peakPrice)}, so the cheapest month costs ${x.monthSavingPct}% less.`,
     },
     {
       q: `How much is a flight from ${A} to ${B}?`,
-      a: `A typical round trip costs ${usd(x.low)} to ${usd(x.high)}, with an average of about ${usd(x.avg)} (KAYAK, last 12 months). Today's fares can be higher or lower; search your dates to see live prices.`,
+      a: `A typical round trip costs ${usd(x.low)} to ${usd(x.high)}, with an average of about ${usd(x.avg)} (last 12 months). Today's fares can be higher or lower; search your dates to see live prices.`,
     },
   ];
   if (x.book) {
@@ -341,15 +341,15 @@ export function routeFaqs(p: RoutePage, x: RouteInsights) {
   if (x.day) {
     faqs.push({
       q: `What is the cheapest day to fly from ${p.from.city} to ${p.to.city}?`,
-      a: `${DAYS_LONG[x.day.cheap]} departures were cheapest in KAYAK's data, at about ${usd(p.data.weekday![x.day.cheap]!)} round trip; ${DAYS_LONG[x.day.peak]} was the most expensive day, at about ${usd(p.data.weekday![x.day.peak]!)}.`,
+      a: `${DAYS_LONG[x.day.cheap]} departures were cheapest in recent fare data, at about ${usd(p.data.weekday![x.day.cheap]!)} round trip; ${DAYS_LONG[x.day.peak]} was the most expensive day, at about ${usd(p.data.weekday![x.day.peak]!)}.`,
     });
   }
   faqs.push({
     q: `Are there nonstop flights from ${p.from.code} to ${p.to.code}?`,
     a:
       x.directPerWeek > 0
-        ? `Yes. KAYAK counts about ${x.directPerWeek} direct flights a week${p.data.direct ? `, flown by ${p.data.direct.airlines}, taking about ${p.data.direct.duration}` : ""}.`
-        : `KAYAK shows no regular direct flights on this route, so plan for at least one stop.`,
+        ? `Yes. There are about ${x.directPerWeek} direct flights a week${p.data.direct ? `, flown by ${p.data.direct.airlines}, taking about ${p.data.direct.duration}` : ""}.`
+        : `12-month fare data shows no regular direct flights on this route, so plan for at least one stop.`,
   });
   faqs.push({
     q: `How far is ${p.from.city} from ${p.to.city} and is there a time difference?`,
@@ -358,7 +358,7 @@ export function routeFaqs(p: RoutePage, x: RouteInsights) {
   if (x.cheapestAirline) {
     faqs.push({
       q: `Which airline is cheapest from ${p.from.city} to ${p.to.city}?`,
-      a: `${x.cheapestAirline.name} had the lowest typical round trip in KAYAK's data, at about ${usd(x.cheapestAirline.price)}.${x.punctual ? ` ${x.punctual.name} was the most punctual, on time about ${Math.round(x.punctual.pct)}% of the time.` : ""}`,
+      a: `${x.cheapestAirline.name} had the lowest typical round trip in recent fare data, at about ${usd(x.cheapestAirline.price)}.${x.punctual ? ` ${x.punctual.name} was the most punctual, on time about ${Math.round(x.punctual.pct)}% of the time.` : ""}`,
     });
   }
   return faqs;

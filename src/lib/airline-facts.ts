@@ -282,7 +282,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       },
       {
         title: "West Coast is cheaper",
-        text: "In KAYAK's fare data, typical round trips to Singapore were about $840–$920 from San Francisco and Los Angeles versus about $1,250 from New York. See our Singapore page for the month-by-month fares.",
+        text: "In recent fare data, typical round trips to Singapore were about $840–$920 from San Francisco and Los Angeles versus about $1,250 from New York. See our Singapore page for the month-by-month fares.",
       },
     ],
     destinations: ["singapore", "tokyo", "manila", "ho-chi-minh-city"],
