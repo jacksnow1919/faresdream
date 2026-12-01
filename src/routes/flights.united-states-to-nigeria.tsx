@@ -51,7 +51,7 @@ const abujaRows = toGuideRows("Abuja", abuja.rows);
 const allRows = [...lagosRows, ...abujaRows];
 
 const quickAnswer =
-  "January to April is usually the cheapest time to fly from the US to Nigeria (the cheapest month fell in that window on 12 of the 15 US routes to Lagos and Abuja in KAYAK's fare data). December is the most expensive: it was the priciest month on 14 of the 15 routes, at 43–119% above each route's cheapest month. Lagos has the only nonstop flights from the US (Delta from New York and Atlanta, United from Washington); Abuja always needs a connection.";
+  "January to April is usually the cheapest time to fly from the US to Nigeria (the cheapest month fell in that window on 12 of the 15 US routes to Lagos and Abuja in recent fare data). December is the most expensive: it was the priciest month on 14 of the 15 routes, at 43–119% above each route's cheapest month. Lagos has the only nonstop flights from the US (Delta from New York and Atlanta, United from Washington); Abuja always needs a connection.";
 
 const quickFacts = [
   { icon: Plane, label: "Nonstop routes", value: "New York (JFK), Atlanta and Washington (Dulles) to Lagos" },
@@ -95,15 +95,15 @@ const cities = [
 const faqs = [
   {
     q: "When is the cheapest time to fly from the US to Nigeria?",
-    a: "January to April. February was the cheapest month on 5 of 8 US routes to Lagos, and January to March on 6 of 7 routes to Abuja (KAYAK median round-trip fares). The lowest monthly medians in our data were $969 (Los Angeles to Abuja, January) and $1,031 (Chicago to Lagos, April).",
+    a: "January to April. February was the cheapest month on 5 of 8 US routes to Lagos, and January to March on 6 of 7 routes to Abuja (12-month median round-trip fares). The lowest monthly medians in our data were $969 (Los Angeles to Abuja, January) and $1,031 (Chicago to Lagos, April).",
   },
   {
     q: "How much more does it cost to fly to Nigeria at Christmas?",
-    a: "December was the most expensive month on 14 of the 15 routes we checked. For example, Houston to Lagos was $2,665 in December vs $1,218 in February, and Dallas to Abuja $2,077 vs $1,064 in March (KAYAK median round-trip fares, our calculation).",
+    a: "December was the most expensive month on 14 of the 15 routes we checked. For example, Houston to Lagos was $2,665 in December vs $1,218 in February, and Dallas to Abuja $2,077 vs $1,064 in March (12-month fare data median round-trip fares, our calculation).",
   },
   {
     q: "Are there direct flights from the US to Nigeria?",
-    a: "Yes, to Lagos only. In KAYAK's route data, Delta flies nonstop from New York JFK (about 10h 04m) and Atlanta, and United from Washington Dulles (not daily). There are no nonstop flights from the US to Abuja or Port Harcourt.",
+    a: "Yes, to Lagos only. In current schedules, Delta flies nonstop from New York JFK (about 10h 04m) and Atlanta, and United from Washington Dulles (not daily). There are no nonstop flights from the US to Abuja or Port Harcourt.",
   },
   {
     q: "Should I fly into Lagos or Abuja?",
@@ -169,7 +169,7 @@ function ArrivalCityChart() {
       </div>
       <MonthlyFareChart key={city} rows={rows} title={`Flight prices from the US to ${city} by month`} />
       <p className="text-xs text-muted-foreground">
-        KAYAK fare data, checked {city === "Lagos" ? "Nov 26, 2026" : "Nov 28, 2026"}. These are past medians to show
+        12-month median fares, checked {city === "Lagos" ? "Nov 26, 2026" : "Nov 28, 2026"}. These are past medians to show
         seasonal patterns, not live prices. Search or call for today's fares.
       </p>
     </div>
@@ -218,7 +218,7 @@ function UsToNigeriaPage() {
               ))}
             </ul>
             <p className="mt-3 text-xs text-muted-foreground">
-              Nonstop routes and flight time from KAYAK route data (Nov 2026). Airline schedules change; your search shows
+              Nonstop routes and flight time from current schedules (Nov 2026). Airline schedules change; your search shows
               what's operating on your dates.
             </p>
           </Card>
@@ -251,7 +251,7 @@ function UsToNigeriaPage() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-3 text-xs text-muted-foreground">Median round-trip economy fares, KAYAK data (Nov 2026).</p>
+            <p className="mt-3 text-xs text-muted-foreground">Median round-trip economy fares over the past 12 months (Nov 2026).</p>
           </Card>
 
           <section aria-labelledby="where-to-land" className="space-y-3">
