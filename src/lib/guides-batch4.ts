@@ -16,7 +16,7 @@ export const losAngelesGuide: Guide = {
   "updated": "2026-11-30",
   "author": "FaresDream Travel Team",
   "authorBio": "The FaresDream Travel Team is the group of travel agents and editors behind FaresDream. We write our guides from public fare data, check the numbers by hand, and update each guide when the fares change. Our agents answer calls 24/7, so the questions in our guides are the ones US travellers ask us most.",
-  "answer": "January is the cheapest month to fly to Los Angeles from 3 of the 8 US cities we checked. In KAYAK's 12-month data, the lowest monthly fare was Denver in February, $159 round trip. June was the most expensive month on 3 of 8 routes. Tuesday was the cheapest day to fly on 6 of 8 routes.",
+  "answer": "January is the cheapest month to fly to Los Angeles from 3 of the 8 US cities we checked. In 12-month fare data, the lowest monthly fare was Denver in February, $159 round trip. June was the most expensive month on 3 of 8 routes. Tuesday was the cheapest day to fly on 6 of 8 routes.",
   "keyFacts": [
     "Cheapest month: January from Dallas–Fort Worth, Boston and New York; February from Denver and Atlanta; March from Seattle; May from Chicago; September from Washington, DC.",
     "Lowest monthly fare we found: Denver–Los Angeles in February, $159 round trip.",
@@ -205,14 +205,14 @@ export const losAngelesGuide: Guide = {
         "cheapestDay": "Tuesday"
       }
     ],
-    "note": "Monthly figures are KAYAK's published median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the range KAYAK publishes for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
+    "note": "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
   },
   "sections": [
     {
       "id": "cheapest-month",
       "heading": "What is the cheapest month to fly to Los Angeles?",
       "paragraphs": [
-        "January was the cheapest month to fly to Los Angeles from Dallas–Fort Worth ($184), Boston ($283) and New York ($290), according to KAYAK's 12-month fare data. Elsewhere it was February from Denver and Atlanta; March from Seattle; May from Chicago; September from Washington, DC.",
+        "January was the cheapest month to fly to Los Angeles from Dallas–Fort Worth ($184), Boston ($283) and New York ($290), according to 12-month fare data. Elsewhere it was February from Denver and Atlanta; March from Seattle; May from Chicago; September from Washington, DC.",
         "The month you choose matters most from Dallas–Fort Worth: its priciest month (June, $368) cost 100% more than its cheapest. From Atlanta the gap was only 30%."
       ]
     },
@@ -220,7 +220,7 @@ export const losAngelesGuide: Guide = {
       "id": "most-expensive",
       "heading": "When are flights to Los Angeles most expensive?",
       "paragraphs": [
-        "June from Denver, Dallas–Fort Worth and Chicago; December from Seattle, Boston and New York; July from Atlanta; March from Washington, DC, based on KAYAK's monthly medians."
+        "June from Denver, Dallas–Fort Worth and Chicago; December from Seattle, Boston and New York; July from Atlanta; March from Washington, DC, based on monthly medians."
       ]
     },
     {
@@ -243,7 +243,7 @@ export const losAngelesGuide: Guide = {
       "id": "cheapest-day",
       "heading": "What is the cheapest day to fly to Los Angeles?",
       "paragraphs": [
-        "Tuesday from Seattle, Dallas–Fort Worth, Chicago, Atlanta, Boston and Washington, DC; Wednesday from Denver and New York, based on fares KAYAK users found in the last 12 months.",
+        "Tuesday from Seattle, Dallas–Fort Worth, Chicago, Atlanta, Boston and Washington, DC; Wednesday from Denver and New York, based on fares travelers found in the last 12 months.",
         "The biggest day-of-week gap was from Denver: Wednesday averaged $192 against $278 on Sunday."
       ]
     },
@@ -251,7 +251,7 @@ export const losAngelesGuide: Guide = {
       "id": "book-ahead",
       "heading": "How far in advance should you book a flight to Los Angeles?",
       "paragraphs": [
-        "Book about 6 to 25 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 30% to 53% less than booking in the last two weeks before departure.",
+        "Book about 6 to 25 weeks ahead, based on booking-window data. The best booking week cost 30% to 53% less than booking in the last two weeks before departure.",
         "Booking early saved the most from Seattle (about 53%, 8 weeks ahead)."
       ]
     },
@@ -259,14 +259,14 @@ export const losAngelesGuide: Guide = {
       "id": "cheapest-city",
       "heading": "Which US city has the cheapest flights to Los Angeles?",
       "paragraphs": [
-        "Denver. Its 12 monthly fares to Los Angeles averaged $223 round trip, the lowest of the 8 cities (our average of KAYAK's monthly figures). Seattle ($254) was next, and Washington, DC was the most expensive at $432."
+        "Denver. Its 12 monthly fares to Los Angeles averaged $223 round trip, the lowest of the 8 cities (our average of the monthly figures). Seattle ($254) was next, and Washington, DC was the most expensive at $432."
       ]
     },
     {
       "id": "nonstop",
       "heading": "How long is the flight to Los Angeles?",
       "paragraphs": [
-        "KAYAK lists nonstop flight times of about 2h 39m from Denver (United Airlines, Southwest and others), 3h 31m from Dallas–Fort Worth (American Airlines, Frontier and Delta), 4h 43m from Chicago (American Airlines, United Airlines and others) and 6h 22m from New York (JetBlue, American Airlines and others).",
+        "Nonstop flights take about 2h 39m from Denver (United Airlines, Southwest and others), 3h 31m from Dallas–Fort Worth (American Airlines, Frontier and Delta), 4h 43m from Chicago (American Airlines, United Airlines and others) and 6h 22m from New York (JetBlue, American Airlines and others).",
         "Budget airlines such as Frontier often show the lowest fare, but charge for carry-on and checked bags. Add bag fees before you compare."
       ]
     },
@@ -287,7 +287,7 @@ export const losAngelesGuide: Guide = {
       "id": "method",
       "heading": "How we put this guide together",
       "paragraphs": [
-        "We read KAYAK's published route data for flights to Los Angeles from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
+        "We read the published route data for flights to Los Angeles from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
       ]
     }
   ],
@@ -298,11 +298,11 @@ export const losAngelesGuide: Guide = {
     },
     {
       "q": "What is the most expensive month to fly to Los Angeles?",
-      "a": "June from Denver, Dallas–Fort Worth and Chicago; December from Seattle, Boston and New York; July from Atlanta; March from Washington, DC, based on KAYAK's monthly medians."
+      "a": "June from Denver, Dallas–Fort Worth and Chicago; December from Seattle, Boston and New York; July from Atlanta; March from Washington, DC, based on monthly medians."
     },
     {
       "q": "How far in advance should I book a flight to Los Angeles?",
-      "a": "Book about 6 to 25 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 30% to 53% less than booking in the last two weeks before departure."
+      "a": "Book about 6 to 25 weeks ahead, based on booking-window data. The best booking week cost 30% to 53% less than booking in the last two weeks before departure."
     },
     {
       "q": "What day of the week is cheapest to fly to Los Angeles?",
@@ -311,42 +311,42 @@ export const losAngelesGuide: Guide = {
   ],
   "sources": [
     {
-      "label": "KAYAK: Denver to Los Angeles flights",
+      "label": "12-month fare data: Denver to Los Angeles flights",
       "url": "https://www.kayak.com/flight-routes/Denver-DEN/Los-Angeles-LAX",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Seattle to Los Angeles flights",
+      "label": "12-month fare data: Seattle to Los Angeles flights",
       "url": "https://www.kayak.com/flight-routes/Seattle-SEA/Los-Angeles-LAX",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Dallas–Fort Worth to Los Angeles flights",
+      "label": "12-month fare data: Dallas–Fort Worth to Los Angeles flights",
       "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Los-Angeles-LAX",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Chicago to Los Angeles flights",
+      "label": "12-month fare data: Chicago to Los Angeles flights",
       "url": "https://www.kayak.com/flight-routes/Chicago-CHI/Los-Angeles-LAX",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Atlanta to Los Angeles flights",
+      "label": "12-month fare data: Atlanta to Los Angeles flights",
       "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Los-Angeles-LAX",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Boston to Los Angeles flights",
+      "label": "12-month fare data: Boston to Los Angeles flights",
       "url": "https://www.kayak.com/flight-routes/Boston-BOS/Los-Angeles-LAX",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: New York to Los Angeles flights",
+      "label": "12-month fare data: New York to Los Angeles flights",
       "url": "https://www.kayak.com/flight-routes/New-York-NYC/Los-Angeles-LAX",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Washington, DC to Los Angeles flights",
+      "label": "12-month fare data: Washington, DC to Los Angeles flights",
       "url": "https://www.kayak.com/flight-routes/Washington-WAS/Los-Angeles-LAX",
       "checked": "2026-11-30"
     }
@@ -382,7 +382,7 @@ export const chicagoGuide: Guide = {
   "updated": "2026-11-30",
   "author": "FaresDream Travel Team",
   "authorBio": "The FaresDream Travel Team is the group of travel agents and editors behind FaresDream. We write our guides from public fare data, check the numbers by hand, and update each guide when the fares change. Our agents answer calls 24/7, so the questions in our guides are the ones US travellers ask us most.",
-  "answer": "February is the cheapest month to fly to Chicago from 3 of the 8 US cities we checked. In KAYAK's 12-month data, the lowest monthly fare was Atlanta in February, $146 round trip. June was the most expensive month on 4 of 8 routes. Wednesday was the cheapest day to fly on 4 of 8 routes.",
+  "answer": "February is the cheapest month to fly to Chicago from 3 of the 8 US cities we checked. In 12-month fare data, the lowest monthly fare was Atlanta in February, $146 round trip. June was the most expensive month on 4 of 8 routes. Wednesday was the cheapest day to fly on 4 of 8 routes.",
   "keyFacts": [
     "Cheapest month: February from Atlanta, Dallas–Fort Worth and San Francisco; January from Boston, New York and Denver; April from Los Angeles; September from Washington, DC.",
     "Lowest monthly fare we found: Atlanta–Chicago in February, $146 round trip.",
@@ -571,14 +571,14 @@ export const chicagoGuide: Guide = {
         "cheapestDay": "Wednesday"
       }
     ],
-    "note": "Monthly figures are KAYAK's published median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the range KAYAK publishes for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
+    "note": "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
   },
   "sections": [
     {
       "id": "cheapest-month",
       "heading": "What is the cheapest month to fly to Chicago?",
       "paragraphs": [
-        "February was the cheapest month to fly to Chicago from Atlanta ($146), Dallas–Fort Worth ($173) and San Francisco ($352), according to KAYAK's 12-month fare data. Elsewhere it was January from Boston, New York and Denver; April from Los Angeles; September from Washington, DC.",
+        "February was the cheapest month to fly to Chicago from Atlanta ($146), Dallas–Fort Worth ($173) and San Francisco ($352), according to 12-month fare data. Elsewhere it was January from Boston, New York and Denver; April from Los Angeles; September from Washington, DC.",
         "The month you choose matters most from New York: its priciest month (October, $342) cost 101% more than its cheapest. From Washington, DC the gap was only 30%."
       ]
     },
@@ -586,7 +586,7 @@ export const chicagoGuide: Guide = {
       "id": "most-expensive",
       "heading": "When are flights to Chicago most expensive?",
       "paragraphs": [
-        "June from Atlanta, Denver, Los Angeles and San Francisco; October from Boston and New York; September from Dallas–Fort Worth; November from Washington, DC, based on KAYAK's monthly medians."
+        "June from Atlanta, Denver, Los Angeles and San Francisco; October from Boston and New York; September from Dallas–Fort Worth; November from Washington, DC, based on monthly medians."
       ]
     },
     {
@@ -609,7 +609,7 @@ export const chicagoGuide: Guide = {
       "id": "cheapest-day",
       "heading": "What is the cheapest day to fly to Chicago?",
       "paragraphs": [
-        "Wednesday from Dallas–Fort Worth, Denver, Los Angeles and San Francisco; Saturday from Boston, New York and Washington, DC; Tuesday from Atlanta, based on fares KAYAK users found in the last 12 months.",
+        "Wednesday from Dallas–Fort Worth, Denver, Los Angeles and San Francisco; Saturday from Boston, New York and Washington, DC; Tuesday from Atlanta, based on fares travelers found in the last 12 months.",
         "The biggest day-of-week gap was from Washington, DC: Saturday averaged $308 against $424 on Monday."
       ]
     },
@@ -617,7 +617,7 @@ export const chicagoGuide: Guide = {
       "id": "book-ahead",
       "heading": "How far in advance should you book a flight to Chicago?",
       "paragraphs": [
-        "Book about 5 to 24 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 23% to 49% less than booking in the last two weeks before departure.",
+        "Book about 5 to 24 weeks ahead, based on booking-window data. The best booking week cost 23% to 49% less than booking in the last two weeks before departure.",
         "Booking early saved the most from Washington, DC (about 49%, 24 weeks ahead)."
       ]
     },
@@ -625,14 +625,14 @@ export const chicagoGuide: Guide = {
       "id": "cheapest-city",
       "heading": "Which US city has the cheapest flights to Chicago?",
       "paragraphs": [
-        "Atlanta. Its 12 monthly fares to Chicago averaged $222 round trip, the lowest of the 8 cities (our average of KAYAK's monthly figures). Dallas–Fort Worth ($243) was next, and San Francisco was the most expensive at $407."
+        "Atlanta. Its 12 monthly fares to Chicago averaged $222 round trip, the lowest of the 8 cities (our average of the monthly figures). Dallas–Fort Worth ($243) was next, and San Francisco was the most expensive at $407."
       ]
     },
     {
       "id": "nonstop",
       "heading": "How long is the flight to Chicago?",
       "paragraphs": [
-        "KAYAK lists nonstop flight times of about 2h 14m from Atlanta (Delta, American Airlines and others), 4h 11m from Los Angeles (American Airlines, United Airlines and others), 2h 24m from Washington, DC (United Airlines, American Airlines and Southwest) and 4h 25m from San Francisco (United Airlines, American Airlines and others).",
+        "Nonstop flights take about 2h 14m from Atlanta (Delta, American Airlines and others), 4h 11m from Los Angeles (American Airlines, United Airlines and others), 2h 24m from Washington, DC (United Airlines, American Airlines and Southwest) and 4h 25m from San Francisco (United Airlines, American Airlines and others).",
         "Budget airlines such as Frontier often show the lowest fare, but charge for carry-on and checked bags. Add bag fees before you compare."
       ]
     },
@@ -653,7 +653,7 @@ export const chicagoGuide: Guide = {
       "id": "method",
       "heading": "How we put this guide together",
       "paragraphs": [
-        "We read KAYAK's published route data for flights to Chicago from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
+        "We read the published route data for flights to Chicago from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
       ]
     }
   ],
@@ -664,11 +664,11 @@ export const chicagoGuide: Guide = {
     },
     {
       "q": "What is the most expensive month to fly to Chicago?",
-      "a": "June from Atlanta, Denver, Los Angeles and San Francisco; October from Boston and New York; September from Dallas–Fort Worth; November from Washington, DC, based on KAYAK's monthly medians."
+      "a": "June from Atlanta, Denver, Los Angeles and San Francisco; October from Boston and New York; September from Dallas–Fort Worth; November from Washington, DC, based on monthly medians."
     },
     {
       "q": "How far in advance should I book a flight to Chicago?",
-      "a": "Book about 5 to 24 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 23% to 49% less than booking in the last two weeks before departure."
+      "a": "Book about 5 to 24 weeks ahead, based on booking-window data. The best booking week cost 23% to 49% less than booking in the last two weeks before departure."
     },
     {
       "q": "What day of the week is cheapest to fly to Chicago?",
@@ -677,42 +677,42 @@ export const chicagoGuide: Guide = {
   ],
   "sources": [
     {
-      "label": "KAYAK: Atlanta to Chicago flights",
+      "label": "12-month fare data: Atlanta to Chicago flights",
       "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Chicago-CHI",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Dallas–Fort Worth to Chicago flights",
+      "label": "12-month fare data: Dallas–Fort Worth to Chicago flights",
       "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Chicago-CHI",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Boston to Chicago flights",
+      "label": "12-month fare data: Boston to Chicago flights",
       "url": "https://www.kayak.com/flight-routes/Boston-BOS/Chicago-CHI",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: New York to Chicago flights",
+      "label": "12-month fare data: New York to Chicago flights",
       "url": "https://www.kayak.com/flight-routes/New-York-NYC/Chicago-CHI",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Denver to Chicago flights",
+      "label": "12-month fare data: Denver to Chicago flights",
       "url": "https://www.kayak.com/flight-routes/Denver-DEN/Chicago-CHI",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Los Angeles to Chicago flights",
+      "label": "12-month fare data: Los Angeles to Chicago flights",
       "url": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Chicago-CHI",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Washington, DC to Chicago flights",
+      "label": "12-month fare data: Washington, DC to Chicago flights",
       "url": "https://www.kayak.com/flight-routes/Washington-WAS/Chicago-CHI",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: San Francisco to Chicago flights",
+      "label": "12-month fare data: San Francisco to Chicago flights",
       "url": "https://www.kayak.com/flight-routes/San-Francisco-SFO/Chicago-CHI",
       "checked": "2026-11-30"
     }
@@ -748,7 +748,7 @@ export const denverGuide: Guide = {
   "updated": "2026-11-30",
   "author": "FaresDream Travel Team",
   "authorBio": "The FaresDream Travel Team is the group of travel agents and editors behind FaresDream. We write our guides from public fare data, check the numbers by hand, and update each guide when the fares change. Our agents answer calls 24/7, so the questions in our guides are the ones US travellers ask us most.",
-  "answer": "January is the cheapest month to fly to Denver from 5 of the 8 US cities we checked. In KAYAK's 12-month data, the lowest monthly fare was Dallas–Fort Worth in February, $118 round trip. June was the most expensive month on 4 of 8 routes. Wednesday was the cheapest day to fly on 5 of 8 routes.",
+  "answer": "January is the cheapest month to fly to Denver from 5 of the 8 US cities we checked. In 12-month fare data, the lowest monthly fare was Dallas–Fort Worth in February, $118 round trip. June was the most expensive month on 4 of 8 routes. Wednesday was the cheapest day to fly on 5 of 8 routes.",
   "keyFacts": [
     "Cheapest month: January from Chicago, Seattle, Atlanta, New York and Boston; February from Dallas–Fort Worth, Los Angeles and Washington, DC.",
     "Lowest monthly fare we found: Dallas–Fort Worth–Denver in February, $118 round trip.",
@@ -937,14 +937,14 @@ export const denverGuide: Guide = {
         "cheapestDay": "Wednesday"
       }
     ],
-    "note": "Monthly figures are KAYAK's published median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the range KAYAK publishes for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
+    "note": "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
   },
   "sections": [
     {
       "id": "cheapest-month",
       "heading": "What is the cheapest month to fly to Denver?",
       "paragraphs": [
-        "January was the cheapest month to fly to Denver from Chicago ($216), Seattle ($163), Atlanta ($200), New York ($280) and Boston ($313), according to KAYAK's 12-month fare data. Elsewhere it was February from Dallas–Fort Worth, Los Angeles and Washington, DC.",
+        "January was the cheapest month to fly to Denver from Chicago ($216), Seattle ($163), Atlanta ($200), New York ($280) and Boston ($313), according to 12-month fare data. Elsewhere it was February from Dallas–Fort Worth, Los Angeles and Washington, DC.",
         "The month you choose matters most from Seattle: its priciest month (June, $333) cost 104% more than its cheapest. From Chicago the gap was only 36%."
       ]
     },
@@ -952,7 +952,7 @@ export const denverGuide: Guide = {
       "id": "most-expensive",
       "heading": "When are flights to Denver most expensive?",
       "paragraphs": [
-        "June from Chicago, Seattle, Atlanta and Washington, DC; October from New York and Boston; September from Dallas–Fort Worth; July from Los Angeles, based on KAYAK's monthly medians."
+        "June from Chicago, Seattle, Atlanta and Washington, DC; October from New York and Boston; September from Dallas–Fort Worth; July from Los Angeles, based on monthly medians."
       ]
     },
     {
@@ -975,7 +975,7 @@ export const denverGuide: Guide = {
       "id": "cheapest-day",
       "heading": "What is the cheapest day to fly to Denver?",
       "paragraphs": [
-        "Wednesday from Los Angeles, Atlanta, Washington, DC, New York and Boston; Tuesday from Dallas–Fort Worth and Chicago; Friday from Seattle, based on fares KAYAK users found in the last 12 months.",
+        "Wednesday from Los Angeles, Atlanta, Washington, DC, New York and Boston; Tuesday from Dallas–Fort Worth and Chicago; Friday from Seattle, based on fares travelers found in the last 12 months.",
         "The biggest day-of-week gap was from Boston: Wednesday averaged $338 against $442 on Sunday."
       ]
     },
@@ -983,7 +983,7 @@ export const denverGuide: Guide = {
       "id": "book-ahead",
       "heading": "How far in advance should you book a flight to Denver?",
       "paragraphs": [
-        "Book about 5 to 25 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 35% to 54% less than booking in the last two weeks before departure.",
+        "Book about 5 to 25 weeks ahead, based on booking-window data. The best booking week cost 35% to 54% less than booking in the last two weeks before departure.",
         "Booking early saved the most from Dallas–Fort Worth (about 54%, 11 weeks ahead)."
       ]
     },
@@ -991,14 +991,14 @@ export const denverGuide: Guide = {
       "id": "cheapest-city",
       "heading": "Which US city has the cheapest flights to Denver?",
       "paragraphs": [
-        "Dallas–Fort Worth. Its 12 monthly fares to Denver averaged $180 round trip, the lowest of the 8 cities (our average of KAYAK's monthly figures). Los Angeles ($236) was next, and Boston was the most expensive at $376."
+        "Dallas–Fort Worth. Its 12 monthly fares to Denver averaged $180 round trip, the lowest of the 8 cities (our average of the monthly figures). Los Angeles ($236) was next, and Boston was the most expensive at $376."
       ]
     },
     {
       "id": "nonstop",
       "heading": "How long is the flight to Denver?",
       "paragraphs": [
-        "KAYAK lists nonstop flight times of about 2h 27m from Los Angeles (United Airlines, Southwest and others), 4h 38m from New York (United Airlines, Delta and others) and 4h 51m from Boston (United Airlines, Southwest and others).",
+        "Nonstop flights take about 2h 27m from Los Angeles (United Airlines, Southwest and others), 4h 38m from New York (United Airlines, Delta and others) and 4h 51m from Boston (United Airlines, Southwest and others).",
         "Budget airlines such as Frontier often show the lowest fare, but charge for carry-on and checked bags. Add bag fees before you compare."
       ]
     },
@@ -1019,7 +1019,7 @@ export const denverGuide: Guide = {
       "id": "method",
       "heading": "How we put this guide together",
       "paragraphs": [
-        "We read KAYAK's published route data for flights to Denver from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
+        "We read the published route data for flights to Denver from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
       ]
     }
   ],
@@ -1030,11 +1030,11 @@ export const denverGuide: Guide = {
     },
     {
       "q": "What is the most expensive month to fly to Denver?",
-      "a": "June from Chicago, Seattle, Atlanta and Washington, DC; October from New York and Boston; September from Dallas–Fort Worth; July from Los Angeles, based on KAYAK's monthly medians."
+      "a": "June from Chicago, Seattle, Atlanta and Washington, DC; October from New York and Boston; September from Dallas–Fort Worth; July from Los Angeles, based on monthly medians."
     },
     {
       "q": "How far in advance should I book a flight to Denver?",
-      "a": "Book about 5 to 25 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 35% to 54% less than booking in the last two weeks before departure."
+      "a": "Book about 5 to 25 weeks ahead, based on booking-window data. The best booking week cost 35% to 54% less than booking in the last two weeks before departure."
     },
     {
       "q": "What day of the week is cheapest to fly to Denver?",
@@ -1043,42 +1043,42 @@ export const denverGuide: Guide = {
   ],
   "sources": [
     {
-      "label": "KAYAK: Dallas–Fort Worth to Denver flights",
+      "label": "12-month fare data: Dallas–Fort Worth to Denver flights",
       "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Denver-DEN",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Los Angeles to Denver flights",
+      "label": "12-month fare data: Los Angeles to Denver flights",
       "url": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Denver-DEN",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Chicago to Denver flights",
+      "label": "12-month fare data: Chicago to Denver flights",
       "url": "https://www.kayak.com/flight-routes/Chicago-CHI/Denver-DEN",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Seattle to Denver flights",
+      "label": "12-month fare data: Seattle to Denver flights",
       "url": "https://www.kayak.com/flight-routes/Seattle-SEA/Denver-DEN",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Atlanta to Denver flights",
+      "label": "12-month fare data: Atlanta to Denver flights",
       "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Denver-DEN",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Washington, DC to Denver flights",
+      "label": "12-month fare data: Washington, DC to Denver flights",
       "url": "https://www.kayak.com/flight-routes/Washington-WAS/Denver-DEN",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: New York to Denver flights",
+      "label": "12-month fare data: New York to Denver flights",
       "url": "https://www.kayak.com/flight-routes/New-York-NYC/Denver-DEN",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Boston to Denver flights",
+      "label": "12-month fare data: Boston to Denver flights",
       "url": "https://www.kayak.com/flight-routes/Boston-BOS/Denver-DEN",
       "checked": "2026-11-30"
     }
@@ -1114,7 +1114,7 @@ export const seattleGuide: Guide = {
   "updated": "2026-11-30",
   "author": "FaresDream Travel Team",
   "authorBio": "The FaresDream Travel Team is the group of travel agents and editors behind FaresDream. We write our guides from public fare data, check the numbers by hand, and update each guide when the fares change. Our agents answer calls 24/7, so the questions in our guides are the ones US travellers ask us most.",
-  "answer": "February is the cheapest month to fly to Seattle from 4 of the 8 US cities we checked. In KAYAK's 12-month data, the lowest monthly fare was Denver in February, $177 round trip. July was the most expensive month on 3 of 8 routes. Wednesday was the cheapest day to fly on 7 of 8 routes.",
+  "answer": "February is the cheapest month to fly to Seattle from 4 of the 8 US cities we checked. In 12-month fare data, the lowest monthly fare was Denver in February, $177 round trip. July was the most expensive month on 3 of 8 routes. Wednesday was the cheapest day to fly on 7 of 8 routes.",
   "keyFacts": [
     "Cheapest month: February from Denver, Chicago, Atlanta and New York; March from Los Angeles and Boston; January from Dallas–Fort Worth and Washington, DC.",
     "Lowest monthly fare we found: Denver–Seattle in February, $177 round trip.",
@@ -1303,14 +1303,14 @@ export const seattleGuide: Guide = {
         "cheapestDay": "Wednesday"
       }
     ],
-    "note": "Monthly figures are KAYAK's published median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the range KAYAK publishes for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
+    "note": "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
   },
   "sections": [
     {
       "id": "cheapest-month",
       "heading": "What is the cheapest month to fly to Seattle?",
       "paragraphs": [
-        "February was the cheapest month to fly to Seattle from Denver ($177), Chicago ($230), Atlanta ($293) and New York ($341), according to KAYAK's 12-month fare data. Elsewhere it was March from Los Angeles and Boston; January from Dallas–Fort Worth and Washington, DC.",
+        "February was the cheapest month to fly to Seattle from Denver ($177), Chicago ($230), Atlanta ($293) and New York ($341), according to 12-month fare data. Elsewhere it was March from Los Angeles and Boston; January from Dallas–Fort Worth and Washington, DC.",
         "The month you choose matters most from Washington, DC: its priciest month (July, $531) cost 95% more than its cheapest. From Boston the gap was only 48%."
       ]
     },
@@ -1318,7 +1318,7 @@ export const seattleGuide: Guide = {
       "id": "most-expensive",
       "heading": "When are flights to Seattle most expensive?",
       "paragraphs": [
-        "July from Denver, Dallas–Fort Worth and Washington, DC; June from Los Angeles and Chicago; November from Atlanta and Boston; August from New York, based on KAYAK's monthly medians."
+        "July from Denver, Dallas–Fort Worth and Washington, DC; June from Los Angeles and Chicago; November from Atlanta and Boston; August from New York, based on monthly medians."
       ]
     },
     {
@@ -1341,7 +1341,7 @@ export const seattleGuide: Guide = {
       "id": "cheapest-day",
       "heading": "What is the cheapest day to fly to Seattle?",
       "paragraphs": [
-        "Wednesday from Denver, Chicago, Dallas–Fort Worth, Atlanta, Washington, DC, New York and Boston; Tuesday from Los Angeles, based on fares KAYAK users found in the last 12 months.",
+        "Wednesday from Denver, Chicago, Dallas–Fort Worth, Atlanta, Washington, DC, New York and Boston; Tuesday from Los Angeles, based on fares travelers found in the last 12 months.",
         "The biggest day-of-week gap was from Atlanta: Wednesday averaged $398 against $529 on Sunday."
       ]
     },
@@ -1349,7 +1349,7 @@ export const seattleGuide: Guide = {
       "id": "book-ahead",
       "heading": "How far in advance should you book a flight to Seattle?",
       "paragraphs": [
-        "Book about 4 to 26 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 27% to 53% less than booking in the last two weeks before departure.",
+        "Book about 4 to 26 weeks ahead, based on booking-window data. The best booking week cost 27% to 53% less than booking in the last two weeks before departure.",
         "Booking early saved the most from Los Angeles (about 53%, 8 weeks ahead)."
       ]
     },
@@ -1357,14 +1357,14 @@ export const seattleGuide: Guide = {
       "id": "cheapest-city",
       "heading": "Which US city has the cheapest flights to Seattle?",
       "paragraphs": [
-        "Los Angeles. Its 12 monthly fares to Seattle averaged $249 round trip, the lowest of the 8 cities (our average of KAYAK's monthly figures). Denver ($258) was next, and Boston was the most expensive at $451."
+        "Los Angeles. Its 12 monthly fares to Seattle averaged $249 round trip, the lowest of the 8 cities (our average of the monthly figures). Denver ($258) was next, and Boston was the most expensive at $451."
       ]
     },
     {
       "id": "nonstop",
       "heading": "How long is the flight to Seattle?",
       "paragraphs": [
-        "KAYAK lists nonstop flight times of about 4h 51m from Chicago (American Airlines, Alaska Airlines and others), 5h 41m from Atlanta (Delta and Alaska Airlines), 6h 07m from Washington, DC (Alaska Airlines, Delta and United Airlines), 6h 25m from New York (Alaska Airlines, Delta and United Airlines) and 6h 31m from Boston (Alaska Airlines and Delta).",
+        "Nonstop flights take about 4h 51m from Chicago (American Airlines, Alaska Airlines and others), 5h 41m from Atlanta (Delta and Alaska Airlines), 6h 07m from Washington, DC (Alaska Airlines, Delta and United Airlines), 6h 25m from New York (Alaska Airlines, Delta and United Airlines) and 6h 31m from Boston (Alaska Airlines and Delta).",
         "Budget airlines such as Frontier often show the lowest fare, but charge for carry-on and checked bags. Add bag fees before you compare."
       ]
     },
@@ -1385,7 +1385,7 @@ export const seattleGuide: Guide = {
       "id": "method",
       "heading": "How we put this guide together",
       "paragraphs": [
-        "We read KAYAK's published route data for flights to Seattle from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
+        "We read the published route data for flights to Seattle from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
       ]
     }
   ],
@@ -1396,11 +1396,11 @@ export const seattleGuide: Guide = {
     },
     {
       "q": "What is the most expensive month to fly to Seattle?",
-      "a": "July from Denver, Dallas–Fort Worth and Washington, DC; June from Los Angeles and Chicago; November from Atlanta and Boston; August from New York, based on KAYAK's monthly medians."
+      "a": "July from Denver, Dallas–Fort Worth and Washington, DC; June from Los Angeles and Chicago; November from Atlanta and Boston; August from New York, based on monthly medians."
     },
     {
       "q": "How far in advance should I book a flight to Seattle?",
-      "a": "Book about 4 to 26 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 27% to 53% less than booking in the last two weeks before departure."
+      "a": "Book about 4 to 26 weeks ahead, based on booking-window data. The best booking week cost 27% to 53% less than booking in the last two weeks before departure."
     },
     {
       "q": "What day of the week is cheapest to fly to Seattle?",
@@ -1409,42 +1409,42 @@ export const seattleGuide: Guide = {
   ],
   "sources": [
     {
-      "label": "KAYAK: Los Angeles to Seattle flights",
+      "label": "12-month fare data: Los Angeles to Seattle flights",
       "url": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Seattle-SEA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Denver to Seattle flights",
+      "label": "12-month fare data: Denver to Seattle flights",
       "url": "https://www.kayak.com/flight-routes/Denver-DEN/Seattle-SEA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Chicago to Seattle flights",
+      "label": "12-month fare data: Chicago to Seattle flights",
       "url": "https://www.kayak.com/flight-routes/Chicago-CHI/Seattle-SEA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Dallas–Fort Worth to Seattle flights",
+      "label": "12-month fare data: Dallas–Fort Worth to Seattle flights",
       "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Seattle-SEA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Atlanta to Seattle flights",
+      "label": "12-month fare data: Atlanta to Seattle flights",
       "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Seattle-SEA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Washington, DC to Seattle flights",
+      "label": "12-month fare data: Washington, DC to Seattle flights",
       "url": "https://www.kayak.com/flight-routes/Washington-WAS/Seattle-SEA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: New York to Seattle flights",
+      "label": "12-month fare data: New York to Seattle flights",
       "url": "https://www.kayak.com/flight-routes/New-York-NYC/Seattle-SEA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Boston to Seattle flights",
+      "label": "12-month fare data: Boston to Seattle flights",
       "url": "https://www.kayak.com/flight-routes/Boston-BOS/Seattle-SEA",
       "checked": "2026-11-30"
     }
@@ -1480,7 +1480,7 @@ export const nashvilleGuide: Guide = {
   "updated": "2026-11-30",
   "author": "FaresDream Travel Team",
   "authorBio": "The FaresDream Travel Team is the group of travel agents and editors behind FaresDream. We write our guides from public fare data, check the numbers by hand, and update each guide when the fares change. Our agents answer calls 24/7, so the questions in our guides are the ones US travellers ask us most.",
-  "answer": "January is the cheapest month to fly to Nashville from 5 of the 8 US cities we checked. In KAYAK's 12-month data, the lowest monthly fare was Dallas–Fort Worth in January, $215 round trip. June was the most expensive month on 3 of 8 routes. Saturday was the cheapest day to fly on 6 of 8 routes.",
+  "answer": "January is the cheapest month to fly to Nashville from 5 of the 8 US cities we checked. In 12-month fare data, the lowest monthly fare was Dallas–Fort Worth in January, $215 round trip. June was the most expensive month on 3 of 8 routes. Saturday was the cheapest day to fly on 6 of 8 routes.",
   "keyFacts": [
     "Cheapest month: January from Dallas–Fort Worth, New York, Denver, Boston and Washington, DC; August from Chicago; May from Atlanta; February from Los Angeles.",
     "Lowest monthly fare we found: Dallas–Fort Worth–Nashville in January, $215 round trip.",
@@ -1669,14 +1669,14 @@ export const nashvilleGuide: Guide = {
         "cheapestDay": "Saturday"
       }
     ],
-    "note": "Monthly figures are KAYAK's published median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the range KAYAK publishes for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
+    "note": "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 30, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average fare in the last two weeks before departure."
   },
   "sections": [
     {
       "id": "cheapest-month",
       "heading": "What is the cheapest month to fly to Nashville?",
       "paragraphs": [
-        "January was the cheapest month to fly to Nashville from Dallas–Fort Worth ($215), New York ($223), Denver ($229), Boston ($226) and Washington, DC ($332), according to KAYAK's 12-month fare data. Elsewhere it was August from Chicago; May from Atlanta; February from Los Angeles.",
+        "January was the cheapest month to fly to Nashville from Dallas–Fort Worth ($215), New York ($223), Denver ($229), Boston ($226) and Washington, DC ($332), according to 12-month fare data. Elsewhere it was August from Chicago; May from Atlanta; February from Los Angeles.",
         "The month you choose matters most from Boston: its priciest month (October, $435) cost 92% more than its cheapest. From Los Angeles the gap was only 18%."
       ]
     },
@@ -1684,7 +1684,7 @@ export const nashvilleGuide: Guide = {
       "id": "most-expensive",
       "heading": "When are flights to Nashville most expensive?",
       "paragraphs": [
-        "June from Dallas–Fort Worth, Denver and Los Angeles; October from New York, Boston and Washington, DC; February from Chicago; January from Atlanta, based on KAYAK's monthly medians."
+        "June from Dallas–Fort Worth, Denver and Los Angeles; October from New York, Boston and Washington, DC; February from Chicago; January from Atlanta, based on monthly medians."
       ]
     },
     {
@@ -1706,7 +1706,7 @@ export const nashvilleGuide: Guide = {
       "id": "cheapest-day",
       "heading": "What is the cheapest day to fly to Nashville?",
       "paragraphs": [
-        "Saturday from New York, Denver, Atlanta, Boston, Washington, DC and Los Angeles; Sunday from Chicago; Friday from Dallas–Fort Worth, based on fares KAYAK users found in the last 12 months.",
+        "Saturday from New York, Denver, Atlanta, Boston, Washington, DC and Los Angeles; Sunday from Chicago; Friday from Dallas–Fort Worth, based on fares travelers found in the last 12 months.",
         "The biggest day-of-week gap was from Chicago: Sunday averaged $165 against $419 on Monday."
       ]
     },
@@ -1714,7 +1714,7 @@ export const nashvilleGuide: Guide = {
       "id": "book-ahead",
       "heading": "How far in advance should you book a flight to Nashville?",
       "paragraphs": [
-        "Book about 4 to 26 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 25% to 62% less than booking in the last two weeks before departure.",
+        "Book about 4 to 26 weeks ahead, based on booking-window data. The best booking week cost 25% to 62% less than booking in the last two weeks before departure.",
         "Booking early saved the most from Atlanta (about 62%, 10 weeks ahead)."
       ]
     },
@@ -1722,14 +1722,14 @@ export const nashvilleGuide: Guide = {
       "id": "cheapest-city",
       "heading": "Which US city has the cheapest flights to Nashville?",
       "paragraphs": [
-        "Chicago. Its 12 monthly fares to Nashville averaged $288 round trip, the lowest of the 8 cities (our average of KAYAK's monthly figures). Dallas–Fort Worth ($288) was next, and Los Angeles was the most expensive at $453."
+        "Chicago. Its 12 monthly fares to Nashville averaged $288 round trip, the lowest of the 8 cities (our average of the monthly figures). Dallas–Fort Worth ($288) was next, and Los Angeles was the most expensive at $453."
       ]
     },
     {
       "id": "nonstop",
       "heading": "How long is the flight to Nashville?",
       "paragraphs": [
-        "KAYAK lists nonstop flight times of about 2h 46m from New York (Delta, American Airlines and others), 3h 02m from Boston (Southwest, Delta and JetBlue) and 4h from Los Angeles (Southwest, Delta and American Airlines).",
+        "Nonstop flights take about 2h 46m from New York (Delta, American Airlines and others), 3h 02m from Boston (Southwest, Delta and JetBlue) and 4h from Los Angeles (Southwest, Delta and American Airlines).",
         "Budget airlines such as Frontier often show the lowest fare, but charge for carry-on and checked bags. Add bag fees before you compare."
       ]
     },
@@ -1751,7 +1751,7 @@ export const nashvilleGuide: Guide = {
       "id": "method",
       "heading": "How we put this guide together",
       "paragraphs": [
-        "We read KAYAK's published route data for flights to Nashville from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
+        "We read the published route data for flights to Nashville from 8 large US cities on November 30, 2026 and copied the monthly fares, cheapest days, booking windows and nonstop times as published. Averages, percentages and comparisons are our own arithmetic on those figures. These are past medians, not live prices: search for today's fares."
       ]
     }
   ],
@@ -1762,11 +1762,11 @@ export const nashvilleGuide: Guide = {
     },
     {
       "q": "What is the most expensive month to fly to Nashville?",
-      "a": "June from Dallas–Fort Worth, Denver and Los Angeles; October from New York, Boston and Washington, DC; February from Chicago; January from Atlanta, based on KAYAK's monthly medians."
+      "a": "June from Dallas–Fort Worth, Denver and Los Angeles; October from New York, Boston and Washington, DC; February from Chicago; January from Atlanta, based on monthly medians."
     },
     {
       "q": "How far in advance should I book a flight to Nashville?",
-      "a": "Book about 4 to 26 weeks ahead, based on KAYAK's booking-window data. The best booking week cost 25% to 62% less than booking in the last two weeks before departure."
+      "a": "Book about 4 to 26 weeks ahead, based on booking-window data. The best booking week cost 25% to 62% less than booking in the last two weeks before departure."
     },
     {
       "q": "What day of the week is cheapest to fly to Nashville?",
@@ -1775,42 +1775,42 @@ export const nashvilleGuide: Guide = {
   ],
   "sources": [
     {
-      "label": "KAYAK: Chicago to Nashville flights",
+      "label": "12-month fare data: Chicago to Nashville flights",
       "url": "https://www.kayak.com/flight-routes/Chicago-CHI/Nashville-BNA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Dallas–Fort Worth to Nashville flights",
+      "label": "12-month fare data: Dallas–Fort Worth to Nashville flights",
       "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Nashville-BNA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: New York to Nashville flights",
+      "label": "12-month fare data: New York to Nashville flights",
       "url": "https://www.kayak.com/flight-routes/New-York-NYC/Nashville-BNA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Denver to Nashville flights",
+      "label": "12-month fare data: Denver to Nashville flights",
       "url": "https://www.kayak.com/flight-routes/Denver-DEN/Nashville-BNA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Atlanta to Nashville flights",
+      "label": "12-month fare data: Atlanta to Nashville flights",
       "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Nashville-BNA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Boston to Nashville flights",
+      "label": "12-month fare data: Boston to Nashville flights",
       "url": "https://www.kayak.com/flight-routes/Boston-BOS/Nashville-BNA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Washington, DC to Nashville flights",
+      "label": "12-month fare data: Washington, DC to Nashville flights",
       "url": "https://www.kayak.com/flight-routes/Washington-WAS/Nashville-BNA",
       "checked": "2026-11-30"
     },
     {
-      "label": "KAYAK: Los Angeles to Nashville flights",
+      "label": "12-month fare data: Los Angeles to Nashville flights",
       "url": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Nashville-BNA",
       "checked": "2026-11-30"
     }

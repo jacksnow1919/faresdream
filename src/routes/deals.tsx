@@ -33,7 +33,7 @@ const DEAL_FAQS = [
   },
   {
     q: "When are flights usually cheapest?",
-    a: "It depends on the route. In KAYAK's 12-month fare data for the routes we track, January and February were the cheapest months on most routes, and December, June and July were usually the most expensive. Each route and destination page below shows the cheapest month for that trip.",
+    a: "It depends on the route. In 12-month fare data for the routes we track, January and February were the cheapest months on most routes, and December, June and July were usually the most expensive. Each route and destination page below shows the cheapest month for that trip.",
   },
   {
     q: "Can I get a fare that isn't shown online?",
@@ -49,7 +49,7 @@ export const Route = createFileRoute("/deals")({
       {
         name: "description",
         content:
-          "Recently found cheap flight deals on popular routes, plus the cheapest month and typical round-trip fare for popular US and international routes, from KAYAK data.",
+          "Recently found cheap flight deals on popular routes, plus the cheapest month and typical round-trip fare for popular US and international routes, from 12-month fare data.",
       },
       { property: "og:title", content: "Cheap Flight Deals | FaresDream" },
       {
@@ -238,7 +238,7 @@ function CheapestMonths() {
       <section className="mt-12">
         <h2 className="font-display text-2xl font-bold text-navy">Cheapest month to fly on popular US routes</h2>
         <p className="mt-2 max-w-3xl text-sm text-foreground/80">
-          The best deal is often a cheaper month. These are KAYAK&apos;s median round-trip economy fares
+          The best deal is often a cheaper month. These are median round-trip economy fares
           over the past 12 months for the routes we track. Tap a route for prices by month, the
           cheapest day and when to book.
         </p>
@@ -283,7 +283,7 @@ function CheapestMonths() {
           ))}
         </ul>
         <p className="mt-3 text-xs text-muted-foreground">
-          Source: KAYAK public route pages, 12-month median round-trip fares. Prices change daily.
+          12-month median round-trip fares. Prices change daily.
         </p>
       </section>
     </>

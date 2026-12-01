@@ -70,7 +70,7 @@ const internationalGuides: Guide[] = [
     updated: "2026-11-18",
     author: "FaresDream Travel Desk",
     answer:
-      "For most US–India routes, the cheapest months to fly are February, March and April, and the most expensive are December and June. On New York–Delhi, KAYAK's 12-month average was $816 round trip in February against $1,312 in December. Booking about 10 to 12 weeks ahead usually beats booking in the last two weeks.",
+      "For most US–India routes, the cheapest months to fly are February, March and April, and the most expensive are December and June. On New York–Delhi, the 12-month average was $816 round trip in February against $1,312 in December. Booking about 10 to 12 weeks ahead usually beats booking in the last two weeks.",
     keyFacts: [
       "Cheapest month: February (New York–Delhi), March (New York–Mumbai, San Francisco–Delhi), April (Chicago–Delhi).",
       "Most expensive: December on three of the four routes we checked; June and July from San Francisco.",
@@ -118,7 +118,7 @@ const internationalGuides: Guide[] = [
           cheapestDay: "Tuesday",
         },
       ],
-      note: "Source: KAYAK route pages, which average KAYAK users' searches over the past 12 months. Checked November 17–18, 2026. Savings are against fares booked within two weeks of departure. These are averages, not quotes; today's fare for your dates can be higher or lower.",
+      note: "Based on fare searches over the past 12 months. Checked November 17–18, 2026. Savings are against fares booked within two weeks of departure. These are averages, not quotes; today's fare for your dates can be higher or lower.",
     },
     sections: [
       {
@@ -140,7 +140,7 @@ const internationalGuides: Guide[] = [
         id: "how-far-ahead",
         heading: "How far ahead should I book flights to India?",
         paragraphs: [
-          "From the East Coast and Chicago, KAYAK's data puts the best booking point at 10 to 12 weeks before departure, with savings of about 17% to 24% against last-minute fares. From San Francisco it is much earlier: about 26 weeks.",
+          "From the East Coast and Chicago, the data puts the best booking point at 10 to 12 weeks before departure, with savings of about 17% to 24% against last-minute fares. From San Francisco it is much earlier: about 26 weeks.",
           "For December, Diwali or a June family trip, start looking earlier than that. Cheaper fare classes on peak dates are limited, and once they sell out the price only moves up.",
         ],
       },
@@ -155,8 +155,8 @@ const internationalGuides: Guide[] = [
         id: "airports-and-stops",
         heading: "Nonstop or one stop: which airports are cheapest?",
         paragraphs: [
-          "From the New York area you can fly nonstop to Delhi with Air India, United or American, and Air India flies nonstop from Newark to Mumbai. KAYAK listed no nonstop between San Francisco and Delhi when we checked. Nonstops are convenient but not always cheapest.",
-          "One-stop trips through the Gulf, Europe or Africa (for example Dubai, Doha, Bahrain, Istanbul or Addis Ababa) often come in lower. In KAYAK's data, itineraries starting from LaGuardia and connecting elsewhere averaged less than other New York departures for both Delhi and Mumbai.",
+          "From the New York area you can fly nonstop to Delhi with Air India, United or American, and Air India flies nonstop from Newark to Mumbai. There was no nonstop listed between San Francisco and Delhi when we checked. Nonstops are convenient but not always cheapest.",
+          "One-stop trips through the Gulf, Europe or Africa (for example Dubai, Doha, Bahrain, Istanbul or Addis Ababa) often come in lower. In the data, itineraries starting from LaGuardia and connecting elsewhere averaged less than other New York departures for both Delhi and Mumbai.",
           "Compare more than one Indian city too. If your family is in Punjab, Gujarat or the south, flying into Delhi, Mumbai, Ahmedabad, Hyderabad or Bengaluru and taking a short domestic flight can cost less than a through ticket.",
         ],
       },
@@ -177,14 +177,14 @@ const internationalGuides: Guide[] = [
         id: "method",
         heading: "How we put this guide together",
         paragraphs: [
-          "We read KAYAK's published route data for four of the busiest US–India routes on November 17–18, 2026 and copied the figures as published. Festival dates come from published 2027 calendars. We did not use FaresDream booking data for this guide. We will update the table as new data is published.",
+          "We read the published route data for four of the busiest US–India routes on November 17–18, 2026 and copied the figures as published. Festival dates come from published 2027 calendars. We did not use FaresDream booking data for this guide. We will update the table as new data is published.",
         ],
       },
     ],
     faqs: [
       {
         q: "What is the cheapest month to fly to India from the USA?",
-        a: "February to April. In KAYAK's 12-month averages, February was cheapest from New York to Delhi ($816 round trip), March from New York to Mumbai ($750) and San Francisco to Delhi ($888), and April from Chicago to Delhi ($779).",
+        a: "February to April. In the 12-month averages, February was cheapest from New York to Delhi ($816 round trip), March from New York to Mumbai ($750) and San Francisco to Delhi ($888), and April from Chicago to Delhi ($779).",
       },
       {
         q: "What is the most expensive time to fly to India?",
@@ -192,7 +192,7 @@ const internationalGuides: Guide[] = [
       },
       {
         q: "How far in advance should I book a flight to India?",
-        a: "About 10 to 12 weeks ahead from New York and Chicago, which saved 17% to 24% against last-minute fares in KAYAK's data. From San Francisco, about 26 weeks ahead. Book earlier for December, Diwali or June.",
+        a: "About 10 to 12 weeks ahead from New York and Chicago, which saved 17% to 24% against last-minute fares in recent fare data. From San Francisco, about 26 weeks ahead. Book earlier for December, Diwali or June.",
       },
       {
         q: "When is Diwali in 2027?",
@@ -205,22 +205,22 @@ const internationalGuides: Guide[] = [
     ],
     sources: [
       {
-        label: "KAYAK: New York to New Delhi flights",
+        label: "12-month fare data: New York to New Delhi flights",
         url: "https://www.kayak.com/flight-routes/New-York-NYC/New-Delhi-Indira-Gandhi-Intl-DEL",
         checked: "2026-11-18",
       },
       {
-        label: "KAYAK: New York to Mumbai flights",
+        label: "12-month fare data: New York to Mumbai flights",
         url: "https://www.kayak.com/flight-routes/New-York-NYC/Mumbai-Chhatrapati-Shivaji-BOM",
         checked: "2026-11-18",
       },
       {
-        label: "KAYAK: Chicago O'Hare to New Delhi flights",
+        label: "12-month fare data: Chicago O'Hare to New Delhi flights",
         url: "https://www.kayak.com/flight-routes/Chicago-O-Hare-Intl-ORD/New-Delhi-Indira-Gandhi-Intl-DEL",
         checked: "2026-11-18",
       },
       {
-        label: "KAYAK: San Francisco to New Delhi flights",
+        label: "12-month fare data: San Francisco to New Delhi flights",
         url: "https://www.kayak.com/flight-routes/San-Francisco-SFO/New-Delhi-Indira-Gandhi-Intl-DEL",
         checked: "2026-11-18",
       },

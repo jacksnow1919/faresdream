@@ -28,7 +28,7 @@ export const cancunGuide: Guide = {
   updated: "2026-11-23",
   author: "FaresDream Travel Desk",
   answer:
-    "January and February are the cheapest months to fly to Cancun from most big US cities, not September and October. Dallas–Cancun averaged $329 round trip in February against $697 in November in KAYAK's 12-month data. October to December was the most expensive time on 6 of the 8 routes we checked.",
+    "January and February are the cheapest months to fly to Cancun from most big US cities, not September and October. Dallas–Cancun averaged $329 round trip in February against $697 in November in 12-month fare data. October to December was the most expensive time on 6 of the 8 routes we checked.",
   keyFacts: [
     "Cheapest month: February from Los Angeles, Dallas and Atlanta; January from Chicago.",
     "Spring is cheapest from three cities: May from New York, March and April from Houston Hobby, April from Miami. Denver is cheapest in July.",
@@ -114,14 +114,14 @@ export const cancunGuide: Guide = {
       },
     ],
     note:
-      "Monthly figures are KAYAK's published median round-trip economy fares for the last 12 months, by month of departure, read November 23, 2026. Typical fare is the range KAYAK publishes for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (our calculation from KAYAK's chart). Fares change daily; check live prices before you book.",
+      "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 23, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (our calculation). Fares change daily; check live prices before you book.",
   },
   sections: [
     {
       id: "cheapest-month",
       heading: "What is the cheapest month to fly to Cancun?",
       paragraphs: [
-        "February is the cheapest month to fly to Cancun from Los Angeles ($407 round trip), Dallas–Fort Worth ($329) and Atlanta ($332), and January is cheapest from Chicago ($374), according to KAYAK's 12-month fare data. Those four cities show the same pattern: Cancun fares are lowest right after the holidays.",
+        "February is the cheapest month to fly to Cancun from Los Angeles ($407 round trip), Dallas–Fort Worth ($329) and Atlanta ($332), and January is cheapest from Chicago ($374), according to 12-month fare data. Those four cities show the same pattern: Cancun fares are lowest right after the holidays.",
         "Spring is the cheapest time to fly to Cancun from three other cities. New York–Cancun was cheapest in May ($451), Houston Hobby–Cancun in March and April ($429) and Miami–Cancun in April ($342). Denver is the odd one out, with July ($392) the cheapest month.",
         "Cancun fares swing a lot through the year. On Dallas–Cancun the most expensive month cost 112% more than the cheapest; on New York–Cancun, the steadiest route, the gap was 32%.",
       ],
@@ -130,7 +130,7 @@ export const cancunGuide: Guide = {
       id: "september-october",
       heading: "Is September or October the cheapest time to fly to Cancun?",
       paragraphs: [
-        "For airfare, no. Many travel guides name September and October as the cheapest months for Cancun, but in KAYAK's last 12 months of data, flights in September and October cost more than flights in January and February on 7 of the 8 US routes we checked.",
+        "For airfare, no. Many travel guides name September and October as the cheapest months for Cancun, but in the last 12 months of data, flights in September and October cost more than flights in January and February on 7 of the 8 US routes we checked.",
         "The gap was biggest from Dallas–Fort Worth: September and October averaged $656 round trip against $348 in January and February, almost twice as much. Houston Hobby was the only route where September and October were cheaper than January and February.",
         "September and October are also the stormiest part of the year. The Atlantic hurricane season runs from June 1 to November 30, and NOAA's National Hurricane Center puts the peak on September 10, with most activity between mid-August and mid-October. If you travel then, choose a fare you can change.",
         "This guide covers flights only. We did not check hotel prices, which follow their own seasons.",
@@ -148,7 +148,7 @@ export const cancunGuide: Guide = {
       id: "cheapest-day",
       heading: "What is the cheapest day to fly to Cancun?",
       paragraphs: [
-        "Monday or Tuesday was the cheapest day of the week to fly to Cancun on 6 of the 8 routes, based on deals KAYAK users found in the last 12 months. Monday was cheapest from New York, Chicago and Houston Hobby, and Tuesday from Los Angeles, Denver and Miami.",
+        "Monday or Tuesday was the cheapest day of the week to fly to Cancun on 6 of the 8 routes, based on fares travelers found in the last 12 months. Monday was cheapest from New York, Chicago and Houston Hobby, and Tuesday from Los Angeles, Denver and Miami.",
         "Two cities differ: Friday was the cheapest day to fly from Dallas–Fort Worth to Cancun, and Sunday from Atlanta. On New York–Cancun, a Thursday departure averaged $601 against $493 on a Monday.",
       ],
     },
@@ -156,7 +156,7 @@ export const cancunGuide: Guide = {
       id: "book-ahead",
       heading: "How far in advance should you book a flight to Cancun?",
       paragraphs: [
-        "Book flights to Cancun 4 to 17 weeks ahead from most US cities, and about 6 months (25 weeks) ahead from New York, based on KAYAK's booking-window data. In our calculation, the best booking week cost 7% to 36% less than booking in the last two weeks.",
+        "Book flights to Cancun 4 to 17 weeks ahead from most US cities, and about 6 months (25 weeks) ahead from New York, based on booking-window data. In our calculation, the best booking week cost 7% to 36% less than booking in the last two weeks.",
         "The saving from booking early was largest from Houston Hobby (about 36%, 13 weeks ahead) and Miami (about 25%, 17 weeks ahead). Chicago–Cancun is the exception: fares were lowest in the last two weeks before departure, so early booking did not save money on that route in the last 12 months.",
       ],
     },
@@ -164,7 +164,7 @@ export const cancunGuide: Guide = {
       id: "cheapest-city",
       heading: "Which US city has the cheapest flights to Cancun?",
       paragraphs: [
-        "Dallas–Fort Worth and Atlanta had the lowest monthly fares to Cancun, at $329 and $332 round trip in February. Miami was the cheapest city across the whole year: its 12 monthly fares averaged $434, the lowest of the 8 cities (our average of KAYAK's monthly figures).",
+        "Dallas–Fort Worth and Atlanta had the lowest monthly fares to Cancun, at $329 and $332 round trip in February. Miami was the cheapest city across the whole year: its 12 monthly fares averaged $434, the lowest of the 8 cities (our average of the monthly figures).",
         "Los Angeles was the most expensive departure city on average, with monthly Cancun fares averaging $554. If you live between two airports, compare both: the cheapest month and the booking window differ by city.",
       ],
     },
@@ -172,7 +172,7 @@ export const cancunGuide: Guide = {
       id: "nonstop",
       heading: "How long is the flight to Cancun, and who flies nonstop?",
       paragraphs: [
-        "Nonstop flights to Cancun take about 2 to 5 hours from the US cities in this guide: 2h 08m from Miami, 2h 13m from Houston Hobby, 2h 48m from Atlanta, 2h 49m from Dallas–Fort Worth, 3h 59m from Denver, 4h 01m from Chicago, 4h 25m from New York and 4h 44m from Los Angeles, according to KAYAK.",
+        "Nonstop flights to Cancun take about 2 to 5 hours from the US cities in this guide: 2h 08m from Miami, 2h 13m from Houston Hobby, 2h 48m from Atlanta, 2h 49m from Dallas–Fort Worth, 3h 59m from Denver, 4h 01m from Chicago, 4h 25m from New York and 4h 44m from Los Angeles, according to current schedules.",
         "New York has the most nonstop flights to Cancun, with 9 to 10 a day, followed by Chicago (7 to 10) and Atlanta (6 to 8). United, Delta and American fly nonstop from Los Angeles; Delta, Frontier and Southwest from Atlanta.",
         "Budget airlines such as Frontier, Volaris and Viva often show the lowest Cancun fare, but they charge for carry-on and checked bags. Add bag fees before you compare.",
       ],
@@ -195,14 +195,14 @@ export const cancunGuide: Guide = {
       id: "method",
       heading: "How we put this guide together",
       paragraphs: [
-        "We read KAYAK's published route data for flights to Cancun from 8 large US cities on November 23, 2026 and copied the monthly fares, cheapest days, booking windows, nonstop counts and flight times as published. The savings percentages and the yearly averages are our own arithmetic on those figures. Hurricane season dates come from NOAA's National Hurricane Center. We did not use FaresDream booking data, and we will update this guide when new data is published.",
+        "We read the published route data for flights to Cancun from 8 large US cities on November 23, 2026 and copied the monthly fares, cheapest days, booking windows, nonstop counts and flight times as published. The savings percentages and the yearly averages are our own arithmetic on those figures. Hurricane season dates come from NOAA's National Hurricane Center. We did not use FaresDream booking data, and we will update this guide when new data is published.",
       ],
     },
   ],
   faqs: [
     {
       q: "What is the cheapest month to fly to Cancun?",
-      a: "Usually February or January. In KAYAK's 12-month data, February was cheapest from Los Angeles ($407 round trip), Dallas–Fort Worth ($329) and Atlanta ($332), and January from Chicago ($374). Spring was cheapest from New York (May), Houston Hobby (March and April) and Miami (April).",
+      a: "Usually February or January. In 12-month fare data, February was cheapest from Los Angeles ($407 round trip), Dallas–Fort Worth ($329) and Atlanta ($332), and January from Chicago ($374). Spring was cheapest from New York (May), Houston Hobby (March and April) and Miami (April).",
     },
     {
       q: "Is September the cheapest time to fly to Cancun?",

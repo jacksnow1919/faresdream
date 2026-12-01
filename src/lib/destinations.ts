@@ -72,7 +72,7 @@ export const destinations: Destination[] = [
     bestTime:
       "April to June and September to October usually mean pleasant weather. August is quieter in the city because many locals are on holiday.",
     cheapest:
-      "In KAYAK's fare data, January and February are the cheapest months from every US city we checked, and November is good value too. June is usually the most expensive month, followed by the Christmas period.",
+      "In recent fare data, January and February are the cheapest months from every US city we checked, and November is good value too. June is usually the most expensive month, followed by the Christmas period.",
     fromUs:
       "Air France, Delta, United and American fly nonstop to Charles de Gaulle from cities including New York, Atlanta, Boston, Washington, Chicago, Miami and Los Angeles. New York–Paris takes about 7 to 7.5 hours.",
     transfer:
@@ -98,9 +98,9 @@ export const destinations: Destination[] = [
     bestTime:
       "November to March is the most comfortable time to visit, with warm days and cool evenings.",
     cheapest:
-      "In KAYAK's fare data, January–February and September–October are the cheapest times to fly from the US. Summer is very hot but flights are not cheap then, and December is the most expensive month from most US cities.",
+      "In recent fare data, January–February and September–October are the cheapest times to fly from the US. Summer is very hot but flights are not cheap then, and December is the most expensive month from most US cities.",
     fromUs:
-      "In KAYAK's route data, Emirates flies nonstop to Dubai from New York, Washington Dulles, Chicago, Dallas, San Francisco and Los Angeles, among others. The flight takes about 12h 45m from Washington and 14h 45m from Dallas.",
+      "In current schedules, Emirates flies nonstop to Dubai from New York, Washington Dulles, Chicago, Dallas, San Francisco and Los Angeles, among others. The flight takes about 12h 45m from Washington and 14h 45m from Dallas.",
     transfer:
       "The Dubai Metro Red Line stops at Terminals 1 and 3 and reaches Downtown Dubai in roughly 20–30 minutes. Taxis are metered and wait outside every terminal.",
     tips: [
@@ -124,9 +124,9 @@ export const destinations: Destination[] = [
     bestTime:
       "October to March has the most comfortable weather. April to June is very hot, and July to September is monsoon season.",
     cheapest:
-      "In KAYAK's fare data, February to April is the cheapest time to fly from the US. December is the most expensive month from most US cities, and June and July (the monsoon, but also US summer holidays) are expensive too.",
+      "In recent fare data, February to April is the cheapest time to fly from the US. December is the most expensive month from most US cities, and June and July (the monsoon, but also US summer holidays) are expensive too.",
     fromUs:
-      "In KAYAK's route data, nonstop flights to Delhi leave from the New York area: Air India, United and American, about 14h 55m. From other US cities you connect, often through London, Frankfurt, Dubai, Doha or Istanbul.",
+      "In current schedules, nonstop flights to Delhi leave from the New York area: Air India, United and American, about 14h 55m. From other US cities you connect, often through London, Frankfurt, Dubai, Doha or Istanbul.",
     transfer:
       "The Airport Express metro line runs from Terminal 3 to New Delhi railway station in about 20 minutes. Prepaid taxis and app cabs are available outside arrivals.",
     tips: [
@@ -153,7 +153,7 @@ export const destinations: Destination[] = [
     cheapest:
       "February to April is cheapest from most US cities. December is the most expensive month, and June and July are also expensive because of US summer holidays.",
     fromUs:
-      "In KAYAK's route data, nonstop flights to Mumbai leave from the New York area (JFK and Newark), including Air India, at about 14h 45m. Airline schedules change, so your search shows the nonstops operating on your dates. From every other US city you connect, usually in Europe (Copenhagen, Paris, Amsterdam, Istanbul) or the Gulf (Dubai, Doha, Abu Dhabi). The cheapest fares are often on one-stop carriers such as Scandinavian Airlines, Emirates, Qatar Airways and Royal Jordanian.",
+      "In current schedules, nonstop flights to Mumbai leave from the New York area (JFK and Newark), including Air India, at about 14h 45m. Airline schedules change, so your search shows the nonstops operating on your dates. From every other US city you connect, usually in Europe (Copenhagen, Paris, Amsterdam, Istanbul) or the Gulf (Dubai, Doha, Abu Dhabi). The cheapest fares are often on one-stop carriers such as Scandinavian Airlines, Emirates, Qatar Airways and Royal Jordanian.",
     transfer:
       "Prepaid taxis and app cabs run from Terminal 2. Allow extra time at rush hour; traffic into South Mumbai can be heavy.",
     tips: [
@@ -177,7 +177,7 @@ export const destinations: Destination[] = [
     bestTime:
       "Late March to May and October to November are the most popular times, for cherry blossoms and autumn leaves.",
     cheapest:
-      "In KAYAK's fare data, January and February are the cheapest months from most US cities (late summer from Los Angeles). December is the most expensive month from every city we checked, and March (cherry-blossom season) and June are also expensive.",
+      "In recent fare data, January and February are the cheapest months from most US cities (late summer from Los Angeles). December is the most expensive month from every city we checked, and March (cherry-blossom season) and June are also expensive.",
     fromUs:
       "ANA, Japan Airlines, United, American and Delta fly nonstop to Tokyo from cities such as Los Angeles, San Francisco, Seattle, Chicago, Dallas, Houston, New York and Honolulu. West Coast flights take about 11–12 hours.",
     transfer:
@@ -200,7 +200,7 @@ export const destinations: Destination[] = [
     bestTime:
       "Singapore is warm and humid all year. February to April tends to be a little drier.",
     cheapest:
-      "In KAYAK's fare data, August and September are the cheapest months from most US cities and December is by far the most expensive. June and July are also expensive because of US summer holidays.",
+      "In recent fare data, August and September are the cheapest months from most US cities and December is by far the most expensive. June and July are also expensive because of US summer holidays.",
     fromUs:
       "Singapore Airlines flies nonstop from Newark, New York JFK, Los Angeles, San Francisco and Seattle, and United flies nonstop from San Francisco. Newark–Singapore takes about 19 hours, one of the longest flights in the world.",
     transfer:
@@ -223,7 +223,7 @@ export const destinations: Destination[] = [
     bestTime:
       "December to April is dry and sunny, which is why it's peak season.",
     cheapest:
-      "In KAYAK's fare data, January to April is the cheapest time to fly from most US cities. September to November, during hurricane season (June 1 to November 30), is usually more expensive for flights, not cheaper.",
+      "In recent fare data, January to April is the cheapest time to fly from most US cities. September to November, during hurricane season (June 1 to November 30), is usually more expensive for flights, not cheaper.",
     fromUs:
       "American, United, Delta, Southwest, JetBlue, Spirit and others fly nonstop to Cancún from many US cities. Miami–Cancún is under 1.5 hours; New York–Cancún about 4 hours.",
     transfer:
@@ -247,9 +247,9 @@ export const destinations: Destination[] = [
     bestTime:
       "November to March is the dry season; December is the busiest month, with many people travelling home for Christmas.",
     cheapest:
-      "In KAYAK's fare data, February is the cheapest month from most US cities, and December is the most expensive from every city we checked, often 70% or more above the cheapest month.",
+      "In recent fare data, February is the cheapest month from most US cities, and December is the most expensive from every city we checked, often 70% or more above the cheapest month.",
     fromUs:
-      "In KAYAK's route data, Delta flies nonstop to Lagos from New York (JFK, about 10h 04m) and Atlanta, and United from Washington Dulles, though not every day. From other US cities you connect, usually in Europe, the Gulf, Casablanca, Addis Ababa or Istanbul. Schedules change, so search for current options.",
+      "In current schedules, Delta flies nonstop to Lagos from New York (JFK, about 10h 04m) and Atlanta, and United from Washington Dulles, though not every day. From other US cities you connect, usually in Europe, the Gulf, Casablanca, Addis Ababa or Istanbul. Schedules change, so search for current options.",
     transfer:
       "Use a pre-arranged pickup or a ride-hailing app from the airport. Allow plenty of time; Lagos traffic can be very heavy.",
     tips: [
@@ -274,7 +274,7 @@ export const destinations: Destination[] = [
     bestTime:
       "December to May is the dry season (PAGASA). December to February is the coolest and most comfortable; March to May is hot and dry. June to November is the rainy season, when most typhoons hit.",
     cheapest:
-      "In KAYAK's fare data, March–April or September is the cheapest time to fly from every US city we checked. December is the most expensive month from all of them, and June is the second most expensive.",
+      "In recent fare data, March–April or September is the cheapest time to fly from every US city we checked. December is the most expensive month from all of them, and June is the second most expensive.",
     fromUs:
       "Philippine Airlines flies nonstop to Manila from Los Angeles, San Francisco, Seattle, New York JFK, Chicago O'Hare and Honolulu, and United flies nonstop from San Francisco (about 15 hours). Delta's daily Los Angeles–Manila flight is scheduled to start on March 27, 2027. From other US cities you usually connect in Seoul, Tokyo, Taipei, Hong Kong or Singapore, or on a Philippine Airlines domestic US connection to one of its gateways.",
     transfer:
@@ -302,7 +302,7 @@ export const destinations: Destination[] = [
     bestTime:
       "The dry season in southern Vietnam runs from about November to April. Tet (Lunar New Year) falls on February 6, 2027; flights around Tet sell out early and many businesses close for the holiday week.",
     cheapest:
-      "In KAYAK's fare data, March and April are the cheapest months from 6 of the 8 US cities we checked. June or December is the most expensive month from 7 of the 8.",
+      "In recent fare data, March and April are the cheapest months from 6 of the 8 US cities we checked. June or December is the most expensive month from 7 of the 8.",
     fromUs:
       "Vietnam Airlines flies nonstop from San Francisco, about 15 hours, but not every day. From other US cities you connect: EVA Air, China Airlines and Starlux via Taipei, Korean Air via Seoul, Japan Airlines and ANA via Tokyo, Cathay Pacific and United via Hong Kong, Philippine Airlines via Manila and Singapore Airlines via Singapore.",
     transfer:
@@ -329,7 +329,7 @@ export const destinations: Destination[] = [
     bestTime:
       "November to March is the main dry season, with dusty Harmattan winds from about December to February. December is the busiest month, with Christmas, New Year and 'Detty December' events drawing large crowds from the US and UK.",
     cheapest:
-      "In KAYAK's fare data, February is the cheapest month to fly to Accra from 6 of the 7 US cities we checked (Chicago was cheapest in January). December is the most expensive month from 5 of the 7, and July from the other 2.",
+      "In recent fare data, February is the cheapest month to fly to Accra from 6 of the 7 US cities we checked (Chicago was cheapest in January). December is the most expensive month from 5 of the 7, and July from the other 2.",
     fromUs:
       "Delta flies nonstop from New York JFK (about 11 hours) and United from Washington Dulles. Delta has also flown Atlanta–Accra seasonally around the holidays. From other cities you connect, often in Casablanca (Royal Air Maroc), Addis Ababa (Ethiopian), Istanbul (Turkish), Cairo (Egyptair), Doha (Qatar Airways) or a European hub.",
     transfer:
@@ -357,7 +357,7 @@ export const destinations: Destination[] = [
     bestTime:
       "November to March is the cooler, drier period. May to October is hot and humid. Atlantic hurricane season runs June 1 to November 30 (NOAA), and sargassum seaweed tends to wash up in spring and summer.",
     cheapest:
-      "In KAYAK's fare data, January or February is the cheapest month from 5 of the 8 US cities we checked. Despite lower hotel rates, summer and autumn are not cheaper for flights: the most expensive month fell between June and November from 7 of the 8 cities.",
+      "In recent fare data, January or February is the cheapest month from 5 of the 8 US cities we checked. Despite lower hotel rates, summer and autumn are not cheaper for flights: the most expensive month fell between June and November from 7 of the 8 cities.",
     fromUs:
       "Nonstops run from New York, Newark, Boston, Miami, Atlanta, Charlotte, Philadelphia, Chicago, Dallas, Houston, Washington, Orlando and many more, on American, Delta, United, JetBlue, Southwest, Frontier, Arajet and Breeze. Several routes, such as Boston, Detroit and Minneapolis, are winter-seasonal for some airlines.",
     transfer:
@@ -385,7 +385,7 @@ export const destinations: Destination[] = [
     bestTime:
       "December to April is the dry season. May to November is the 'green season', with September and October the wettest months around San José. The Caribbean side is wetter and more humid than the Pacific side.",
     cheapest:
-      "In KAYAK's fare data, January or February is the cheapest month from 6 of the 7 US cities we checked (New York was cheapest in May). The most expensive months were July to October or December.",
+      "In recent fare data, January or February is the cheapest month from 6 of the 7 US cities we checked (New York was cheapest in May). The most expensive months were July to October or December.",
     fromUs:
       "United, American, Delta, JetBlue, Southwest, Alaska, Frontier, Avianca and others fly nonstop to SJO from cities including Miami, Fort Lauderdale, Houston, Dallas, Atlanta, Charlotte, Newark, New York JFK, Los Angeles and Orlando. Many routes, including Chicago and Denver, are seasonal.",
     transfer:
@@ -413,7 +413,7 @@ export const destinations: Destination[] = [
     bestTime:
       "April–May and September–October usually bring the best weather and fewer crowds. June to August is hot and busy.",
     cheapest:
-      "In KAYAK's fare data, January or February is the cheapest month to fly to Rome from all 8 US cities we checked. June is the most expensive month from 6 of the 8.",
+      "In recent fare data, January or February is the cheapest month to fly to Rome from all 8 US cities we checked. June is the most expensive month from 6 of the 8.",
     fromUs:
       "ITA Airways flies nonstop from New York JFK, Boston, Washington Dulles, Miami, Los Angeles, San Francisco and Houston. Delta flies from Atlanta, Boston, Detroit, Minneapolis and New York JFK; United from Newark, Chicago and Washington Dulles; American from Dallas and Philadelphia. Several routes, including Charlotte, Denver and Seattle, are summer-seasonal. New York–Rome takes about 8 hours 20 minutes.",
     transfer:
@@ -441,7 +441,7 @@ export const destinations: Destination[] = [
     bestTime:
       "April–May and September–October usually bring the most pleasant weather. July and August are hot and crowded.",
     cheapest:
-      "In KAYAK's fare data, February is the cheapest month to fly to Istanbul from 5 of the 6 US cities we checked (Chicago was cheapest in March). June is the most expensive month from all 6.",
+      "In recent fare data, February is the cheapest month to fly to Istanbul from 5 of the 6 US cities we checked (Chicago was cheapest in March). June is the most expensive month from all 6.",
     fromUs:
       "Turkish Airlines flies nonstop to Istanbul Airport from about 14 US airports, including New York JFK, Newark, Boston, Washington Dulles, Chicago, Atlanta, Miami, Houston, Dallas, Denver, Detroit, Los Angeles, San Francisco and Seattle; some routes fly fewer times a week in winter. New York–Istanbul takes about 10 hours.",
     transfer:
@@ -468,7 +468,7 @@ export const destinations: Destination[] = [
     bestTime:
       "March to May and September to November bring the most comfortable weather. Summers are hot, and winters are cool with some rain.",
     cheapest:
-      "In KAYAK's fare data, January to March is the cheapest time to fly to Amman from all 7 US cities we checked. June is the most expensive month from 5 of the 7.",
+      "In recent fare data, January to March is the cheapest time to fly to Amman from all 7 US cities we checked. June is the most expensive month from 5 of the 7.",
     fromUs:
       "Royal Jordanian flies nonstop from New York JFK, Chicago O'Hare, Detroit, Washington Dulles and Dallas–Fort Worth (Dallas launched in May 2026). Detroit–Amman takes about 11h 25m and Chicago–Amman about 11h 45m. From other US cities, one-stop routes via Istanbul, Frankfurt, Doha or Abu Dhabi are common.",
     transfer:
@@ -495,7 +495,7 @@ export const destinations: Destination[] = [
     bestTime:
       "November to March is the best time to visit; summers are extremely hot.",
     cheapest:
-      "In KAYAK's fare data, February, March or September is the cheapest month to fly to Doha from the 4 US cities with complete data. December is the most expensive month from 2 of the 4.",
+      "In recent fare data, February, March or September is the cheapest month to fly to Doha from the 4 US cities with complete data. December is the most expensive month from 2 of the 4.",
     fromUs:
       "Qatar Airways flies nonstop from about a dozen US cities, including New York JFK, Washington Dulles, Chicago, Dallas–Fort Worth, Houston, Miami, Los Angeles, Atlanta, Boston, Seattle and Philadelphia (Philadelphia returned in August 2026). New York–Doha takes about 12h 10m. Qatar's airspace was closed for part of 2026 and flights now run on approved routes, so check your schedule.",
     transfer:
@@ -522,7 +522,7 @@ export const destinations: Destination[] = [
     bestTime:
       "Spring (March–May) and autumn (September–November) have the most comfortable weather. Summer is hot and humid.",
     cheapest:
-      "In KAYAK's fare data, January or February is the cheapest month to fly to Tel Aviv from 6 of the 8 US cities we checked. June is the most expensive month from 4 of the 8.",
+      "In recent fare data, January or February is the cheapest month to fly to Tel Aviv from 6 of the 8 US cities we checked. June is the most expensive month from 4 of the 8.",
     fromUs:
       "In late 2026, Delta flies daily from New York JFK and United twice daily from Newark. El Al flies from New York, Newark, Miami, Los Angeles, Boston and San Francisco, and plans more flights in summer 2027. American's JFK flights are suspended, and Delta's Atlanta and Boston flights are paused. New York–Tel Aviv takes about 10–11 hours.",
     transfer:
@@ -549,7 +549,7 @@ export const destinations: Destination[] = [
     bestTime:
       "October to April is the most comfortable time to visit. Summers are very hot.",
     cheapest:
-      "In KAYAK's fare data, the cheapest month to fly to Cairo varies by city (January, February, April or October), but December is the most expensive month from 6 of the 7 US cities we checked.",
+      "In recent fare data, the cheapest month to fly to Cairo varies by city (January, February, April or October), but December is the most expensive month from 6 of the 7 US cities we checked.",
     fromUs:
       "EgyptAir flies nonstop from New York JFK, Newark and Washington Dulles, and added Chicago (3 a week, from June 2026) and Los Angeles in 2026. New York–Cairo takes about 10h 15m and Chicago–Cairo about 11h 10m. Royal Jordanian, Turkish Airlines and Delta were among the cheapest one-stop options on many routes.",
     transfer:
@@ -576,7 +576,7 @@ export const destinations: Destination[] = [
     bestTime:
       "June to October and January to February are usually the driest months and the main safari season. The long rains fall around March to May.",
     cheapest:
-      "In KAYAK's fare data, February to April is the cheapest time to fly to Nairobi from all 7 US cities we checked. December is the most expensive month from 6 of the 7.",
+      "In recent fare data, February to April is the cheapest time to fly to Nairobi from all 7 US cities we checked. December is the most expensive month from 6 of the 7.",
     fromUs:
       "Kenya Airways flies nonstop from New York JFK, taking about 13h 30m to Nairobi. From other US cities you connect: Turkish Airlines, Qatar Airways, Etihad, Delta/Air France and Ethiopian were among the cheapest airlines on the routes we checked.",
     transfer:
@@ -603,7 +603,7 @@ export const destinations: Destination[] = [
     bestTime:
       "October to May is the main dry season. The heaviest rains fall from June to September.",
     cheapest:
-      "In KAYAK's fare data, the cheapest month to fly to Addis Ababa ranges from January to April, or October, depending on the US city. June is the most expensive month from 6 of the 8 US cities we checked.",
+      "In recent fare data, the cheapest month to fly to Addis Ababa ranges from January to April, or October, depending on the US city. June is the most expensive month from 6 of the 8 US cities we checked.",
     fromUs:
       "Ethiopian Airlines flies to Addis Ababa from Washington Dulles, Chicago, Atlanta and New York JFK. Chicago and Atlanta are nonstop to Addis, with the return via Rome; Washington flights go via Rome or Lomé, and New York flights via Abidjan or Lomé (winter 2026–27 schedule). Turkish Airlines, Qatar Airways and Etihad were also among the cheapest airlines.",
     transfer:
@@ -630,7 +630,7 @@ export const destinations: Destination[] = [
     bestTime:
       "November to March is the dry season (with Harmattan haze from December). The rainy season runs from about April to October.",
     cheapest:
-      "In KAYAK's fare data, January to March is the cheapest time to fly to Abuja from 6 of the 7 US cities we checked. December is the most expensive month from 6 of the 7.",
+      "In recent fare data, January to March is the cheapest time to fly to Abuja from 6 of the 7 US cities we checked. December is the most expensive month from 6 of the 7.",
     fromUs:
       "No airline flies nonstop from the US to Abuja. Ethiopian Airlines, Turkish Airlines, Qatar Airways, Royal Air Maroc and British Airways were the cheapest airlines on the routes we checked. You can also fly nonstop to Lagos and connect on a domestic flight.",
     transfer:
@@ -658,7 +658,7 @@ export const destinations: Destination[] = [
     bestTime:
       "November to April is the dry season. June to October brings afternoon storms. The city sits at 2,240 m (7,350 ft), so take it easy on day one.",
     cheapest:
-      "In KAYAK's fare data, January or February is the cheapest month to fly to Mexico City from 5 of the 7 US cities we checked. December is the most expensive month from all 7.",
+      "In recent fare data, January or February is the cheapest month to fly to Mexico City from 5 of the 7 US cities we checked. December is the most expensive month from all 7.",
     fromUs:
       "Nonstop flights leave from most large US cities, including Los Angeles, Chicago, Dallas, Houston, New York, Miami, Atlanta and San Francisco. Dallas–Mexico City takes about 2h 50m and Los Angeles–Mexico City about 3h 45m. Volaris, Viva and Frontier were the cheapest airlines on most routes we checked.",
     transfer:
@@ -685,7 +685,7 @@ export const destinations: Destination[] = [
     bestTime:
       "November to April is the dry season. May to October is the rainy season. Semana Santa (Easter week) is the busiest and priciest time in Antigua.",
     cheapest:
-      "In KAYAK's fare data, January or February is the cheapest month to fly to Guatemala City from 5 of the 7 US cities we checked. December is the most expensive month from 4 of the 7, and October–December are expensive from all of them.",
+      "In recent fare data, January or February is the cheapest month to fly to Guatemala City from 5 of the 7 US cities we checked. December is the most expensive month from 4 of the 7, and October–December are expensive from all of them.",
     fromUs:
       "United flies nonstop from Houston, Newark, Chicago and Los Angeles; American from Miami and Dallas; Delta from Atlanta; JetBlue from Fort Lauderdale; Avianca from New York JFK and Los Angeles; and Frontier on seasonal routes. Miami–Guatemala City takes about 3 hours.",
     transfer:
@@ -712,7 +712,7 @@ export const destinations: Destination[] = [
     bestTime:
       "December to April is the driest and busiest season. Hurricane season runs from June 1 to November 30, and October is usually the wettest month.",
     cheapest:
-      "In KAYAK's fare data, the cheapest month to fly to Montego Bay varies by US city, from January to May (or September from Philadelphia). December is the most expensive month from 5 of the 8 US cities we checked.",
+      "In recent fare data, the cheapest month to fly to Montego Bay varies by US city, from January to May (or September from Philadelphia). December is the most expensive month from 5 of the 8 US cities we checked.",
     fromUs:
       "Nonstops leave from cities including New York JFK, Newark, Boston, Philadelphia, Washington, Atlanta, Miami, Fort Lauderdale, Orlando, Charlotte, Chicago, Dallas, Houston and Denver. New York–Montego Bay takes about 4 hours.",
     transfer:
@@ -739,7 +739,7 @@ export const destinations: Destination[] = [
     bestTime:
       "April–May and September–October bring warm weather and fewer crowds. July and August are peak season.",
     cheapest:
-      "In KAYAK's fare data, January or February is the cheapest month to fly to Lisbon from all 8 US cities we checked, and June is the most expensive month from all 8.",
+      "In recent fare data, January or February is the cheapest month to fly to Lisbon from all 8 US cities we checked, and June is the most expensive month from all 8.",
     fromUs:
       "TAP Air Portugal flies nonstop from Boston, Chicago, Los Angeles, Miami, Newark, New York JFK, Orlando, San Francisco and Washington Dulles. United flies from Newark and Washington, Delta from Boston and JFK, and American from Philadelphia. New York–Lisbon takes about 6h 35m–7h.",
     transfer:
@@ -766,7 +766,7 @@ export const destinations: Destination[] = [
     bestTime:
       "April–June and September–October are the best months. August is the hottest and busiest.",
     cheapest:
-      "In KAYAK's fare data, January or February is the cheapest month to fly to Athens from all 8 US cities we checked, and June is the most expensive month from all 8.",
+      "In recent fare data, January or February is the cheapest month to fly to Athens from all 8 US cities we checked, and June is the most expensive month from all 8.",
     fromUs:
       "Emirates flies nonstop from Newark year-round. Delta (Atlanta, Boston, JFK), United (Chicago, Newark, Washington) and American (Charlotte, Chicago, Dallas, JFK, Philadelphia) fly nonstop in summer only. Alaska plans Seattle–Athens from May 2027. New York–Athens takes about 9h 20m.",
     transfer:

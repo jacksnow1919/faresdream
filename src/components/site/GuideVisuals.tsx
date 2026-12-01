@@ -198,7 +198,7 @@ export function MonthlyFareChart({ rows, title }: { rows: GuideRouteRow[]; title
       <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
         <span className="inline-flex items-center gap-1.5"><i className="size-2.5 rounded-sm bg-emerald-500" /> Cheapest month</span>
         <span className="inline-flex items-center gap-1.5"><i className="size-2.5 rounded-sm bg-rose-500" /> Most expensive month</span>
-        <span>Source: KAYAK 12-month medians. Typical, not live, prices.</span>
+        <span>12-month median fares. Typical, not live, prices.</span>
       </p>
     </section>
   );

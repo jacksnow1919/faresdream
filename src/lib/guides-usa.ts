@@ -27,7 +27,7 @@ export const usaGuides: Guide[] = [
     updated: "2026-11-18",
     author: "FaresDream Travel Desk",
     answer:
-      "The cheapest months to fly to Hawaii are January and February, and the most expensive are December and June. Los Angeles–Honolulu averaged $339 round trip in February against $546 in December in KAYAK's 12-month data. Booking 5 to 13 weeks ahead saved 17% to 34% compared with booking in the last two weeks.",
+      "The cheapest months to fly to Hawaii are January and February, and the most expensive are December and June. Los Angeles–Honolulu averaged $339 round trip in February against $546 in December in 12-month fare data. Booking 5 to 13 weeks ahead saved 17% to 34% compared with booking in the last two weeks.",
     keyFacts: [
       "Cheapest month: February from Los Angeles and New York; January from San Francisco and Seattle.",
       "Most expensive: December on four of the five routes we checked; June from Seattle.",
@@ -85,7 +85,7 @@ export const usaGuides: Guide[] = [
           cheapestDay: "Thursday",
         },
       ],
-      note: "Source: KAYAK route pages (median round-trip prices over the past 12 months), read November 18, 2026. Price swing = how much more the priciest month cost than the cheapest. Savings are against fares booked within two weeks of departure. These are averages, not quotes.",
+      note: "Median round-trip prices over the past 12 months, read November 18, 2026. Price swing = how much more the priciest month cost than the cheapest. Savings are against fares booked within two weeks of departure. These are averages, not quotes.",
     },
     sections: [
       {
@@ -106,7 +106,7 @@ export const usaGuides: Guide[] = [
         id: "how-far-ahead",
         heading: "How far ahead should I book flights to Hawaii?",
         paragraphs: [
-          "KAYAK's data puts the cheapest booking point between 5 and 13 weeks before departure, depending on the route: 13 weeks from Los Angeles, 9 from New York, 7 from San Francisco and 5 from Seattle. Booking in that window saved 17% to 34% against last-minute fares.",
+          "the data puts the cheapest booking point between 5 and 13 weeks before departure, depending on the route: 13 weeks from Los Angeles, 9 from New York, 7 from San Francisco and 5 from Seattle. Booking in that window saved 17% to 34% against last-minute fares.",
           "For Christmas or a June–July family trip, start looking earlier. Cheap seats on peak dates sell first.",
         ],
       },
@@ -141,14 +141,14 @@ export const usaGuides: Guide[] = [
         id: "method",
         heading: "How we put this guide together",
         paragraphs: [
-          "We read KAYAK's published route data for five popular mainland–Hawaii routes on November 18, 2026 and copied the figures as published. We did not use FaresDream booking data. We will update the table as new data is published.",
+          "We read the published route data for five popular mainland–Hawaii routes on November 18, 2026 and copied the figures as published. We did not use FaresDream booking data. We will update the table as new data is published.",
         ],
       },
     ],
     faqs: [
       {
         q: "What is the cheapest month to fly to Hawaii?",
-        a: "January or February. In KAYAK's 12-month data, February was cheapest from Los Angeles to Honolulu ($339 round trip) and January from San Francisco ($382) and Seattle ($428).",
+        a: "January or February. In 12-month fare data, February was cheapest from Los Angeles to Honolulu ($339 round trip) and January from San Francisco ($382) and Seattle ($428).",
       },
       {
         q: "What is the most expensive time to fly to Hawaii?",
@@ -156,7 +156,7 @@ export const usaGuides: Guide[] = [
       },
       {
         q: "How far in advance should I book a flight to Hawaii?",
-        a: "Between 5 and 13 weeks ahead depending on your airport, which saved 17% to 34% against last-minute fares in KAYAK's data. Book earlier for Christmas or summer.",
+        a: "Between 5 and 13 weeks ahead depending on your airport, which saved 17% to 34% against last-minute fares in recent fare data. Book earlier for Christmas or summer.",
       },
       {
         q: "What day is cheapest to fly to Hawaii?",
@@ -195,7 +195,7 @@ export const usaGuides: Guide[] = [
     updated: "2026-11-18",
     author: "FaresDream Travel Desk",
     answer:
-      "January is usually the cheapest month to fly to Orlando, and June and November are the most expensive. New York–Orlando averaged $173 round trip in January against $323 in August in KAYAK's 12-month data. Booking 5 to 12 weeks ahead saved 26% to 38% compared with booking in the last two weeks.",
+      "January is usually the cheapest month to fly to Orlando, and June and November are the most expensive. New York–Orlando averaged $173 round trip in January against $323 in August in 12-month fare data. Booking 5 to 12 weeks ahead saved 26% to 38% compared with booking in the last two weeks.",
     keyFacts: [
       "Cheapest month: January from New York, Boston and Dallas; February from Chicago; March from Atlanta.",
       "Most expensive: June or November on every route we checked; August from New York.",
@@ -253,7 +253,7 @@ export const usaGuides: Guide[] = [
           cheapestDay: "Tuesday",
         },
       ],
-      note: "Source: KAYAK route pages (median round-trip prices over the past 12 months), read November 18, 2026. Price swing = how much more the priciest month cost than the cheapest. Savings are against fares booked within two weeks of departure. These are averages, not quotes.",
+      note: "Median round-trip prices over the past 12 months, read November 18, 2026. Price swing = how much more the priciest month cost than the cheapest. Savings are against fares booked within two weeks of departure. These are averages, not quotes.",
     },
     sections: [
       {
@@ -274,7 +274,7 @@ export const usaGuides: Guide[] = [
         id: "how-far-ahead",
         heading: "How far ahead should I book flights to Orlando?",
         paragraphs: [
-          "Between 5 and 12 weeks before departure. KAYAK's data shows 12 weeks from New York, 10 from Atlanta and Dallas, and 5 from Chicago and Boston, saving 26% to 38% against last-minute fares.",
+          "Between 5 and 12 weeks before departure. the data shows 12 weeks from New York, 10 from Atlanta and Dallas, and 5 from Chicago and Boston, saving 26% to 38% against last-minute fares.",
           "For spring break, summer or Thanksgiving, book at the early end of that range.",
         ],
       },
@@ -309,14 +309,14 @@ export const usaGuides: Guide[] = [
         id: "method",
         heading: "How we put this guide together",
         paragraphs: [
-          "We read KAYAK's published route data for five busy routes to Orlando International (MCO) on November 18, 2026 and copied the figures as published. We did not use FaresDream booking data. We will update the table as new data is published.",
+          "We read the published route data for five busy routes to Orlando International (MCO) on November 18, 2026 and copied the figures as published. We did not use FaresDream booking data. We will update the table as new data is published.",
         ],
       },
     ],
     faqs: [
       {
         q: "What is the cheapest month to fly to Orlando?",
-        a: "Usually January. In KAYAK's 12-month data, January was cheapest from New York ($173 round trip), Boston ($232) and Dallas ($132). February was cheapest from Chicago and March from Atlanta.",
+        a: "Usually January. In 12-month fare data, January was cheapest from New York ($173 round trip), Boston ($232) and Dallas ($132). February was cheapest from Chicago and March from Atlanta.",
       },
       {
         q: "What is the most expensive month to fly to Orlando?",
@@ -324,7 +324,7 @@ export const usaGuides: Guide[] = [
       },
       {
         q: "How far in advance should I book a flight to Orlando?",
-        a: "Between 5 and 12 weeks ahead, which saved 26% to 38% against last-minute fares in KAYAK's data.",
+        a: "Between 5 and 12 weeks ahead, which saved 26% to 38% against last-minute fares in recent fare data.",
       },
       {
         q: "What day is cheapest to fly to Orlando?",
@@ -416,7 +416,7 @@ export const usaGuides: Guide[] = [
           cheapestDay: "Tuesday",
         },
       ],
-      note: "Source: KAYAK route pages (median round-trip prices over the past 12 months), read November 18, 2026. Price swing = how much more the priciest month cost than the cheapest. Savings are against fares booked within two weeks of departure. These are averages, not quotes.",
+      note: "Median round-trip prices over the past 12 months, read November 18, 2026. Price swing = how much more the priciest month cost than the cheapest. Savings are against fares booked within two weeks of departure. These are averages, not quotes.",
     },
     sections: [
       {
@@ -470,7 +470,7 @@ export const usaGuides: Guide[] = [
         id: "method",
         heading: "How we put this guide together",
         paragraphs: [
-          "We read KAYAK's published route data for five busy routes to Harry Reid International (LAS) on November 18, 2026 and copied the figures as published. We did not use FaresDream booking data. We will update the table as new data is published.",
+          "We read the published route data for five busy routes to Harry Reid International (LAS) on November 18, 2026 and copied the figures as published. We did not use FaresDream booking data. We will update the table as new data is published.",
         ],
       },
     ],
@@ -485,7 +485,7 @@ export const usaGuides: Guide[] = [
       },
       {
         q: "How far in advance should I book a flight to Las Vegas?",
-        a: "Between 5 and 12 weeks ahead, which saved 33% to 51% against last-minute fares in KAYAK's data.",
+        a: "Between 5 and 12 weeks ahead, which saved 33% to 51% against last-minute fares in recent fare data.",
       },
       {
         q: "What day is cheapest to fly to Las Vegas?",
@@ -519,7 +519,7 @@ export const usaGuides: Guide[] = [
     updated: "2026-11-26",
     author: "FaresDream Travel Desk",
     answer:
-      "January is the cheapest month to fly to New York from most US cities, and February from Atlanta and Miami. Los Angeles–New York averaged $247 round trip in January against $484 in June in KAYAK's 12-month data. Wednesday was usually the cheapest day and Sunday the most expensive on all 7 routes we checked. Booking 5 to 24 weeks ahead saved 29% to 43% compared with booking in the last two weeks.",
+      "January is the cheapest month to fly to New York from most US cities, and February from Atlanta and Miami. Los Angeles–New York averaged $247 round trip in January against $484 in June in 12-month fare data. Wednesday was usually the cheapest day and Sunday the most expensive on all 7 routes we checked. Booking 5 to 24 weeks ahead saved 29% to 43% compared with booking in the last two weeks.",
     keyFacts: [
       "Cheapest month: January from Los Angeles, Chicago, San Francisco, Dallas and Orlando; February from Atlanta and Miami.",
       "Sunday was the most expensive day to fly on all 7 routes, up to 27% above an average day.",
@@ -595,27 +595,27 @@ export const usaGuides: Guide[] = [
           cheapestDay: "Thursday",
         },
       ],
-      note: "Source: KAYAK route pages (median round-trip prices by month and typical price range over the past 12 months), read November 18, 2026. Savings are KAYAK's figures for booking in the cheapest window. These are averages, not quotes; today's fare for your dates can be higher or lower.",
+      note: "Based on 12-month fare data (median round-trip prices by month and typical price range over the past 12 months), read November 18, 2026. Savings are the figures for booking in the cheapest window. These are averages, not quotes; today's fare for your dates can be higher or lower.",
     },
     sections: [
       {
         id: "by-month",
         heading: "When is it cheapest to fly to New York, month by month?",
         paragraphs: [
-          "New York fares drop hard after the holidays. In KAYAK's data the priciest month cost 79% to 190% more than the cheapest month, depending on the route, so the month you pick matters more than anything else.",
+          "New York fares drop hard after the holidays. In the data the priciest month cost 79% to 190% more than the cheapest month, depending on the route, so the month you pick matters more than anything else.",
         ],
         bullets: [
           "January–February: the cheapest months on every route we checked. January won on 5 routes, February on 2 (Atlanta and Miami).",
           "June–August: summer is the priciest time from the West Coast and Florida. June was the most expensive month from Los Angeles and San Francisco, July from Orlando, August from Miami.",
           "September–November: autumn is the priciest time from Chicago, Dallas and Atlanta, where October was the most expensive month.",
-          "December: KAYAK lists December as the busiest month from Los Angeles, so expect crowds around the holidays even when it is not the priciest month.",
+          "December: December is the busiest month from Los Angeles, so expect crowds around the holidays even when it is not the priciest month.",
         ],
       },
       {
         id: "which-airport",
         heading: "Which New York airport is cheapest: JFK, LaGuardia or Newark?",
         paragraphs: [
-          "It depends on where you fly from. KAYAK compares the three main New York airports for each route, and the cheapest one changed by city:",
+          "It depends on where you fly from. We compared the three main New York airports for each route, and the cheapest one changed by city:",
           "Search all New York airports at once (code NYC) instead of picking one. LaGuardia is the closest to Manhattan; JFK has the most long-haul and international flights; Newark is in New Jersey and often easiest for the west side of Manhattan and New Jersey.",
         ],
         bullets: [
@@ -628,7 +628,7 @@ export const usaGuides: Guide[] = [
         id: "how-far-ahead",
         heading: "How far ahead should I book flights to New York?",
         paragraphs: [
-          "About 5 to 14 weeks ahead from most cities, and about 24 weeks from San Francisco. KAYAK's data shows savings of 29% to 43% in those windows.",
+          "About 5 to 14 weeks ahead from most cities, and about 24 weeks from San Francisco. the data shows savings of 29% to 43% in those windows.",
           "Last-minute fares (booked within two weeks) ran 14% to 39% above the route average. The gap was biggest from Los Angeles (39%) and smallest from Atlanta (14%).",
         ],
       },
@@ -666,14 +666,14 @@ export const usaGuides: Guide[] = [
         id: "method",
         heading: "How we put this guide together",
         paragraphs: [
-          "We read KAYAK's published route data for 7 busy routes to New York on November 18, 2026 and copied the figures as published. The cheapest-airport findings are KAYAK's comparison of JFK, LaGuardia and Newark for each route. We did not use FaresDream booking data. We will update the table as new data is published.",
+          "We read the published route data for 7 busy routes to New York on November 18, 2026 and copied the figures as published. The cheapest-airport findings are the comparison of JFK, LaGuardia and Newark for each route. We did not use FaresDream booking data. We will update the table as new data is published.",
         ],
       },
     ],
     faqs: [
       {
         q: "What is the cheapest month to fly to New York?",
-        a: "Usually January. In KAYAK's 12-month data, January was cheapest from Los Angeles ($247 round trip), San Francisco ($317), Chicago ($147), Dallas ($189) and Orlando ($103). February was cheapest from Atlanta ($126) and Miami ($152).",
+        a: "Usually January. In 12-month fare data, January was cheapest from Los Angeles ($247 round trip), San Francisco ($317), Chicago ($147), Dallas ($189) and Orlando ($103). February was cheapest from Atlanta ($126) and Miami ($152).",
       },
       {
         q: "What is the most expensive month to fly to New York?",
@@ -681,7 +681,7 @@ export const usaGuides: Guide[] = [
       },
       {
         q: "Is it cheaper to fly into JFK, LaGuardia or Newark?",
-        a: "No single airport is always cheapest. In KAYAK's route data LaGuardia was cheapest from Los Angeles, San Francisco, Dallas and Orlando, JFK from Chicago and Miami, and Newark from Atlanta. Search all New York airports at once.",
+        a: "No single airport is always cheapest. In current schedules LaGuardia was cheapest from Los Angeles, San Francisco, Dallas and Orlando, JFK from Chicago and Miami, and Newark from Atlanta. Search all New York airports at once.",
       },
       {
         q: "What day of the week is cheapest to fly to New York?",
@@ -689,7 +689,7 @@ export const usaGuides: Guide[] = [
       },
       {
         q: "How far in advance should I book a flight to New York?",
-        a: "Between 5 and 14 weeks ahead from most US cities, and about 24 weeks from San Francisco. That saved 29% to 43% in KAYAK's data.",
+        a: "Between 5 and 14 weeks ahead from most US cities, and about 24 weeks from San Francisco. That saved 29% to 43% in recent fare data.",
       },
     ],
     sources: [

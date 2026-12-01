@@ -313,7 +313,7 @@ function FareData({ d, fares }: { d: Destination; fares: DestinationFares }) {
           Flights to {d.city} by US city: cheapest month, day and airlines
         </SectionTitle>
         <p className="mt-2 text-sm text-foreground/80">
-          Median round-trip economy fares from KAYAK's 12-month data, checked {checked}. Fares on your dates will differ.
+          Median round-trip economy fares from the past 12 months, checked {checked}. Fares on your dates will differ.
         </p>
         <div className="mt-3 overflow-x-auto">
           <table className="w-full min-w-[640px] text-left text-sm">
