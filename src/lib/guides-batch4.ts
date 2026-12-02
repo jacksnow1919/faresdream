@@ -312,42 +312,42 @@ export const losAngelesGuide: Guide = {
   "sources": [
     {
       "label": "12-month fare data: Denver to Los Angeles flights",
-      "url": "https://www.kayak.com/flight-routes/Denver-DEN/Los-Angeles-LAX",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Seattle to Los Angeles flights",
-      "url": "https://www.kayak.com/flight-routes/Seattle-SEA/Los-Angeles-LAX",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Dallas–Fort Worth to Los Angeles flights",
-      "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Los-Angeles-LAX",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Chicago to Los Angeles flights",
-      "url": "https://www.kayak.com/flight-routes/Chicago-CHI/Los-Angeles-LAX",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Atlanta to Los Angeles flights",
-      "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Los-Angeles-LAX",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Boston to Los Angeles flights",
-      "url": "https://www.kayak.com/flight-routes/Boston-BOS/Los-Angeles-LAX",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: New York to Los Angeles flights",
-      "url": "https://www.kayak.com/flight-routes/New-York-NYC/Los-Angeles-LAX",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Washington, DC to Los Angeles flights",
-      "url": "https://www.kayak.com/flight-routes/Washington-WAS/Los-Angeles-LAX",
+      "url": "",
       "checked": "2026-11-30"
     }
   ],
@@ -678,42 +678,42 @@ export const chicagoGuide: Guide = {
   "sources": [
     {
       "label": "12-month fare data: Atlanta to Chicago flights",
-      "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Chicago-CHI",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Dallas–Fort Worth to Chicago flights",
-      "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Chicago-CHI",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Boston to Chicago flights",
-      "url": "https://www.kayak.com/flight-routes/Boston-BOS/Chicago-CHI",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: New York to Chicago flights",
-      "url": "https://www.kayak.com/flight-routes/New-York-NYC/Chicago-CHI",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Denver to Chicago flights",
-      "url": "https://www.kayak.com/flight-routes/Denver-DEN/Chicago-CHI",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Los Angeles to Chicago flights",
-      "url": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Chicago-CHI",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Washington, DC to Chicago flights",
-      "url": "https://www.kayak.com/flight-routes/Washington-WAS/Chicago-CHI",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: San Francisco to Chicago flights",
-      "url": "https://www.kayak.com/flight-routes/San-Francisco-SFO/Chicago-CHI",
+      "url": "",
       "checked": "2026-11-30"
     }
   ],
@@ -1044,42 +1044,42 @@ export const denverGuide: Guide = {
   "sources": [
     {
       "label": "12-month fare data: Dallas–Fort Worth to Denver flights",
-      "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Denver-DEN",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Los Angeles to Denver flights",
-      "url": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Denver-DEN",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Chicago to Denver flights",
-      "url": "https://www.kayak.com/flight-routes/Chicago-CHI/Denver-DEN",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Seattle to Denver flights",
-      "url": "https://www.kayak.com/flight-routes/Seattle-SEA/Denver-DEN",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Atlanta to Denver flights",
-      "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Denver-DEN",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Washington, DC to Denver flights",
-      "url": "https://www.kayak.com/flight-routes/Washington-WAS/Denver-DEN",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: New York to Denver flights",
-      "url": "https://www.kayak.com/flight-routes/New-York-NYC/Denver-DEN",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Boston to Denver flights",
-      "url": "https://www.kayak.com/flight-routes/Boston-BOS/Denver-DEN",
+      "url": "",
       "checked": "2026-11-30"
     }
   ],
@@ -1410,42 +1410,42 @@ export const seattleGuide: Guide = {
   "sources": [
     {
       "label": "12-month fare data: Los Angeles to Seattle flights",
-      "url": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Seattle-SEA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Denver to Seattle flights",
-      "url": "https://www.kayak.com/flight-routes/Denver-DEN/Seattle-SEA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Chicago to Seattle flights",
-      "url": "https://www.kayak.com/flight-routes/Chicago-CHI/Seattle-SEA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Dallas–Fort Worth to Seattle flights",
-      "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Seattle-SEA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Atlanta to Seattle flights",
-      "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Seattle-SEA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Washington, DC to Seattle flights",
-      "url": "https://www.kayak.com/flight-routes/Washington-WAS/Seattle-SEA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: New York to Seattle flights",
-      "url": "https://www.kayak.com/flight-routes/New-York-NYC/Seattle-SEA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Boston to Seattle flights",
-      "url": "https://www.kayak.com/flight-routes/Boston-BOS/Seattle-SEA",
+      "url": "",
       "checked": "2026-11-30"
     }
   ],
@@ -1776,42 +1776,42 @@ export const nashvilleGuide: Guide = {
   "sources": [
     {
       "label": "12-month fare data: Chicago to Nashville flights",
-      "url": "https://www.kayak.com/flight-routes/Chicago-CHI/Nashville-BNA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Dallas–Fort Worth to Nashville flights",
-      "url": "https://www.kayak.com/flight-routes/Dallas-DFW/Nashville-BNA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: New York to Nashville flights",
-      "url": "https://www.kayak.com/flight-routes/New-York-NYC/Nashville-BNA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Denver to Nashville flights",
-      "url": "https://www.kayak.com/flight-routes/Denver-DEN/Nashville-BNA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Atlanta to Nashville flights",
-      "url": "https://www.kayak.com/flight-routes/Atlanta-ATL/Nashville-BNA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Boston to Nashville flights",
-      "url": "https://www.kayak.com/flight-routes/Boston-BOS/Nashville-BNA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Washington, DC to Nashville flights",
-      "url": "https://www.kayak.com/flight-routes/Washington-WAS/Nashville-BNA",
+      "url": "",
       "checked": "2026-11-30"
     },
     {
       "label": "12-month fare data: Los Angeles to Nashville flights",
-      "url": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Nashville-BNA",
+      "url": "",
       "checked": "2026-11-30"
     }
   ],

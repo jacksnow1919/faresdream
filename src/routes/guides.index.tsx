@@ -23,7 +23,7 @@ function GuidesIndex() {
   return (
     <PageShell
       title="Travel guides"
-      subtitle="When to fly, when to book and how to pay less, using published fare data with sources."
+      subtitle="When to fly, when to book and how to pay less, using 12-month fare data."
     >
       {(
         [
