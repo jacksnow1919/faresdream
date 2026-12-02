@@ -179,7 +179,7 @@ function Home() {
         <div className="page-container">
           <SectionHeading
             title="Flight Guides: When to Fly and Book for Less"
-            subtitle="Month-by-month fare data for popular routes, with sources."
+            subtitle="Month-by-month fare data for popular routes."
           />
           <div className="mt-8">
             <GuidesTeaser />

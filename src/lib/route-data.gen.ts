@@ -5,7 +5,7 @@ import type { RouteFareData } from "./route-pages.ts";
 export const routeFareData: Record<string, RouteFareData> = {
  "JFK-MCO": {
   "key": "JFK-MCO",
-  "source": "https://www.kayak.com/flight-routes/New-York-John-F-Kennedy-Intl-JFK/Orlando-MCO",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    162,
@@ -131,7 +131,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "ATL-MCO": {
   "key": "ATL-MCO",
-  "source": "https://www.kayak.com/flight-routes/Atlanta-Hartsfield-Jackson-ATL/Orlando-MCO",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    135,
@@ -254,7 +254,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "BOS-MCO": {
   "key": "BOS-MCO",
-  "source": "https://www.kayak.com/flight-routes/Boston-Logan-Intl-BOS/Orlando-MCO",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    232,
@@ -384,7 +384,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "ORD-MCO": {
   "key": "ORD-MCO",
-  "source": "https://www.kayak.com/flight-routes/Chicago-O-Hare-Intl-ORD/Orlando-MCO",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    206,
@@ -511,7 +511,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "LAX-LAS": {
   "key": "LAX-LAS",
-  "source": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Las-Vegas-McCarran-LAS",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    108,
@@ -638,7 +638,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "ORD-LAS": {
   "key": "ORD-LAS",
-  "source": "https://www.kayak.com/flight-routes/Chicago-O-Hare-Intl-ORD/Las-Vegas-McCarran-LAS",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    254,
@@ -768,7 +768,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "LAX-HNL": {
   "key": "LAX-HNL",
-  "source": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Honolulu-HNL",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    353,
@@ -895,7 +895,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "SFO-HNL": {
   "key": "SFO-HNL",
-  "source": "https://www.kayak.com/flight-routes/San-Francisco-SFO/Honolulu-HNL",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    382,
@@ -1018,7 +1018,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "SEA-HNL": {
   "key": "SEA-HNL",
-  "source": "https://www.kayak.com/flight-routes/Seattle-Tacoma-Intl-SEA/Honolulu-HNL",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    428,
@@ -1144,7 +1144,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "LAX-JFK": {
   "key": "LAX-JFK",
-  "source": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/New-York-John-F-Kennedy-Intl-JFK",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    243,
@@ -1271,7 +1271,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "MIA-JFK": {
   "key": "MIA-JFK",
-  "source": "https://www.kayak.com/flight-routes/Miami-MIA/New-York-John-F-Kennedy-Intl-JFK",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    136,
@@ -1394,7 +1394,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "JFK-DEL": {
   "key": "JFK-DEL",
-  "source": "https://www.kayak.com/flight-routes/New-York-John-F-Kennedy-Intl-JFK/New-Delhi-Indira-Gandhi-Intl-DEL",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    821,
@@ -1509,7 +1509,7 @@ export const routeFareData: Record<string, RouteFareData> = {
  },
  "EWR-BOM": {
   "key": "EWR-BOM",
-  "source": "https://www.kayak.com/flight-routes/Newark-Liberty-Intl-EWR/Mumbai-BOM",
+  "source": "",
   "checked": "2026-11-18",
   "monthly": [
    872,

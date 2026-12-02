@@ -7,8 +7,8 @@ import type { Guide } from "@/lib/guides";
 
 const checked = "2026-11-18";
 const kayak = (label: string, path: string) => ({
-  label: `KAYAK: ${label}`,
-  url: `https://www.kayak.com/flight-routes/${path}`,
+  label: `Fare data: ${label}`,
+  url: "",
   checked,
 });
 

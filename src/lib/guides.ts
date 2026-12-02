@@ -206,22 +206,22 @@ const internationalGuides: Guide[] = [
     sources: [
       {
         label: "12-month fare data: New York to New Delhi flights",
-        url: "https://www.kayak.com/flight-routes/New-York-NYC/New-Delhi-Indira-Gandhi-Intl-DEL",
+        url: "",
         checked: "2026-11-18",
       },
       {
         label: "12-month fare data: New York to Mumbai flights",
-        url: "https://www.kayak.com/flight-routes/New-York-NYC/Mumbai-Chhatrapati-Shivaji-BOM",
+        url: "",
         checked: "2026-11-18",
       },
       {
         label: "12-month fare data: Chicago O'Hare to New Delhi flights",
-        url: "https://www.kayak.com/flight-routes/Chicago-O-Hare-Intl-ORD/New-Delhi-Indira-Gandhi-Intl-DEL",
+        url: "",
         checked: "2026-11-18",
       },
       {
         label: "12-month fare data: San Francisco to New Delhi flights",
-        url: "https://www.kayak.com/flight-routes/San-Francisco-SFO/New-Delhi-Indira-Gandhi-Intl-DEL",
+        url: "",
         checked: "2026-11-18",
       },
       {
