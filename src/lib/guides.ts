@@ -8,6 +8,7 @@ import { cancunGuide } from "@/lib/guides-cancun";
 import { puertoRicoGuide } from "@/lib/guides-puerto-rico";
 import { miamiGuide } from "@/lib/guides-miami";
 import { batch4Guides } from "@/lib/guides-batch4";
+import { batch5Guides } from "@/lib/guides-batch5";
 
 export type GuideSource = { label: string; url: string; checked: string };
 export type GuideRouteRow = {
@@ -239,6 +240,6 @@ const internationalGuides: Guide[] = [
 ];
 
 /** USA guides first: the US is the main market. */
-export const guides: Guide[] = [...usaGuides, miamiGuide, puertoRicoGuide, cancunGuide, ...batch4Guides, ...internationalGuides];
+export const guides: Guide[] = [...usaGuides, miamiGuide, puertoRicoGuide, cancunGuide, ...batch4Guides, ...batch5Guides, ...internationalGuides];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
