@@ -44,7 +44,7 @@ function GuidesIndex() {
                 <div className="relative aspect-[16/9] overflow-hidden bg-linear-to-br from-navy to-primary">
                   {g.photo ? (
                     <img
-                      src={g.photo.replace("w=1600", "w=640").replace("h=640", "h=360")}
+                      src={g.photo.replace("w=1600", "w=640").replace("h=640", "h=360").replace("-hero.webp", "-card.webp")}
                       alt={g.photoAlt ?? ""}
                       loading="lazy"
                       width={640}

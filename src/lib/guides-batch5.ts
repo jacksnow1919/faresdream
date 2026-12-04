@@ -7,6 +7,8 @@ import type { Guide } from "@/lib/guides";
 
 export const phoenixGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-phoenix",
+  "photo": "/hero/guides/phoenix-hero.webp",
+  "photoAlt": "High-rise buildings in downtown Phoenix, Arizona",
   "region": "USA",
   "searchTo": "PHX",
   "title": "Cheapest Time to Fly to Phoenix",
@@ -341,6 +343,8 @@ export const phoenixGuide: Guide = {
 
 export const sanDiegoGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-san-diego",
+  "photo": "/hero/guides/san-diego-hero.webp",
+  "photoAlt": "The San Diego skyline across San Diego Bay",
   "region": "USA",
   "searchTo": "SAN",
   "title": "Cheapest Time to Fly to San Diego",
@@ -667,6 +671,8 @@ export const sanDiegoGuide: Guide = {
 
 export const bostonGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-boston",
+  "photo": "/hero/guides/boston-hero.webp",
+  "photoAlt": "The Boston skyline",
   "region": "USA",
   "searchTo": "BOS",
   "title": "Cheapest Time to Fly to Boston",
@@ -993,6 +999,8 @@ export const bostonGuide: Guide = {
 
 export const atlantaGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-atlanta",
+  "photo": "/hero/guides/atlanta-hero.webp",
+  "photoAlt": "The Atlanta skyline",
   "region": "USA",
   "searchTo": "ATL",
   "title": "Cheapest Time to Fly to Atlanta",
@@ -1318,6 +1326,8 @@ export const atlantaGuide: Guide = {
 
 export const dallasGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-dallas",
+  "photo": "/hero/guides/dallas-hero.webp",
+  "photoAlt": "The Dallas skyline seen from Reunion Tower",
   "region": "USA",
   "searchTo": "DFW",
   "title": "Cheapest Time to Fly to Dallas",
