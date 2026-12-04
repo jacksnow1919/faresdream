@@ -174,7 +174,7 @@ export function ExploreLinks() {
             to="/guides"
             className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
           >
-            See all {usaGuides.length} USA travel guides <span aria-hidden>&rarr;</span>
+            See all USA travel guides <span aria-hidden>&rarr;</span>
           </Link>
         )}
       </div>
@@ -204,7 +204,7 @@ export function ExploreLinks() {
                 to="/destinations"
                 className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
               >
-                See all {list.length} destinations <span aria-hidden>&rarr;</span>
+                See all destinations <span aria-hidden>&rarr;</span>
               </Link>
             )}
           </div>
