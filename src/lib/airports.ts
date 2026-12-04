@@ -306,6 +306,13 @@ export const airports: Airport[] = [
     cityCode: "AUS",
   },
   {
+    code: "MSY",
+    name: "Louis Armstrong New Orleans Intl",
+    city: "New Orleans",
+    country: "United States",
+    cityCode: "MSY",
+  },
+  {
     code: "RDU",
     name: "Raleigh-Durham Intl",
     city: "Raleigh",
