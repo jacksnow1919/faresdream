@@ -7,6 +7,8 @@ import type { Guide } from "@/lib/guides";
 
 export const washingtonDcGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-washington-dc",
+  "photo": "/hero/guides/washington-dc-hero.webp",
+  "photoAlt": "The west front of the United States Capitol in Washington, DC",
   "region": "USA",
   "searchTo": "DCA",
   "title": "Cheapest Time to Fly to Washington, DC",
@@ -333,6 +335,8 @@ export const washingtonDcGuide: Guide = {
 
 export const sanFranciscoGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-san-francisco",
+  "photo": "/hero/guides/san-francisco-hero.webp",
+  "photoAlt": "San Francisco seen from a hilltop, with the bay behind it",
   "region": "USA",
   "searchTo": "SFO",
   "title": "Cheapest Time to Fly to San Francisco",
@@ -659,6 +663,8 @@ export const sanFranciscoGuide: Guide = {
 
 export const newOrleansGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-new-orleans",
+  "photo": "/hero/guides/new-orleans-hero.webp",
+  "photoAlt": "St. Louis Cathedral and the French Quarter seen across the Mississippi River",
   "region": "USA",
   "searchTo": "MSY",
   "title": "Cheapest Time to Fly to New Orleans",
@@ -993,6 +999,8 @@ export const newOrleansGuide: Guide = {
 
 export const austinGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-austin",
+  "photo": "/hero/guides/austin-hero.webp",
+  "photoAlt": "Downtown Austin, Texas",
   "region": "USA",
   "searchTo": "AUS",
   "title": "Cheapest Time to Fly to Austin",
@@ -1327,6 +1335,8 @@ export const austinGuide: Guide = {
 
 export const houstonGuide: Guide = {
   "slug": "cheapest-time-to-fly-to-houston",
+  "photo": "/hero/guides/houston-hero.webp",
+  "photoAlt": "Downtown Houston skyscrapers",
   "region": "USA",
   "searchTo": "IAH",
   "title": "Cheapest Time to Fly to Houston",
