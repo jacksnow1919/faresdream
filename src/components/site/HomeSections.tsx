@@ -148,6 +148,9 @@ export function GuidesTeaser() {
 }
 
 /** Plain links to every destination and guide, grouped by region: crawlable paths for indexing. */
+/** Max links per box on the home page; the rest live on the hub pages. */
+const HOME_LIMIT = 10;
+
 export function ExploreLinks() {
   const regions = ["Americas", "Europe", "Middle East", "Asia", "Africa"] as const;
   const usaGuides = guides.filter((g) => g.region === "USA");
@@ -158,7 +161,7 @@ export function ExploreLinks() {
           <MapPin className="size-4 text-gold" aria-hidden /> Flights within the USA
         </h3>
         <ul className="mt-3 space-y-2 text-sm">
-          {usaGuides.map((g) => (
+          {usaGuides.slice(0, HOME_LIMIT).map((g) => (
             <li key={g.slug}>
               <Link to="/guides/$slug" params={{ slug: g.slug }} className="text-foreground hover:text-primary hover:underline">
                 {g.title}
@@ -166,6 +169,14 @@ export function ExploreLinks() {
             </li>
           ))}
         </ul>
+        {usaGuides.length > HOME_LIMIT && (
+          <Link
+            to="/guides"
+            className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+          >
+            See all {usaGuides.length} USA travel guides <span aria-hidden>&rarr;</span>
+          </Link>
+        )}
       </div>
       {regions.map((r) => {
         const list = destinations.filter((d) => d.region === r);
@@ -176,7 +187,7 @@ export function ExploreLinks() {
               <Globe2 className="size-4 text-gold" aria-hidden /> {r}
             </h3>
             <ul className="mt-3 space-y-2 text-sm">
-              {list.map((d) => (
+              {list.slice(0, HOME_LIMIT).map((d) => (
                 <li key={d.slug}>
                   <Link
                     to="/destinations/$slug"
@@ -188,6 +199,14 @@ export function ExploreLinks() {
                 </li>
               ))}
             </ul>
+            {list.length > HOME_LIMIT && (
+              <Link
+                to="/destinations"
+                className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+              >
+                See all {list.length} destinations <span aria-hidden>&rarr;</span>
+              </Link>
+            )}
           </div>
         );
       })}
