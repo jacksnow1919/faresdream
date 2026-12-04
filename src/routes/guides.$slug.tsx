@@ -55,7 +55,7 @@ export const Route = createFileRoute("/guides/$slug")({
         { property: "og:description", content: g.description },
         { property: "article:published_time", content: g.published },
         { property: "article:modified_time", content: g.updated },
-        ...(g.photo ? [{ property: "og:image", content: g.photo }] : []),
+        ...(g.photo ? [{ property: "og:image", content: g.photo.startsWith("/") ? "https://www.faresdream.com" + g.photo : g.photo }] : []),
       ],
       scripts: [
         jsonLdScript([
