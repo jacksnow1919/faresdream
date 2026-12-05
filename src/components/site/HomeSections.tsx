@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { guides } from "@/lib/guides";
 import { destinations } from "@/lib/destinations";
+import { regionHubs } from "@/lib/regions";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/brand";
 
 /** Trust chips + phone call-out shown under the search bar in the hero. */
@@ -180,11 +181,19 @@ export function ExploreLinks() {
       </div>
       {regions.map((r) => {
         const list = destinations.filter((d) => d.region === r);
+        const hub = regionHubs.find((h) => h.region === r);
         if (!list.length) return null;
         return (
           <div key={r} className="rounded-2xl border border-border bg-card p-5">
             <h3 className="flex items-center gap-2 font-display text-base font-bold text-navy">
-              <Globe2 className="size-4 text-gold" aria-hidden /> {r}
+              <Globe2 className="size-4 text-gold" aria-hidden />{" "}
+              {hub ? (
+                <Link to={`/destinations/${hub.slug}` as "/destinations/europe"} className="hover:text-primary hover:underline">
+                  {r}
+                </Link>
+              ) : (
+                r
+              )}
             </h3>
             <ul className="mt-3 space-y-2 text-sm">
               {list.slice(0, HOME_LIMIT).map((d) => (
@@ -199,7 +208,14 @@ export function ExploreLinks() {
                 </li>
               ))}
             </ul>
-            {list.length > HOME_LIMIT && (
+            {hub ? (
+              <Link
+                to={`/destinations/${hub.slug}` as "/destinations/europe"}
+                className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+              >
+                See all {r} flights <span aria-hidden>&rarr;</span>
+              </Link>
+            ) : list.length > HOME_LIMIT && (
               <Link
                 to="/destinations"
                 className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
