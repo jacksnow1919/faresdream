@@ -165,7 +165,7 @@ function GuidePage() {
                   <thead>
                     <tr className="bg-secondary text-xs uppercase tracking-wide text-muted-foreground">
                       <th scope="col" className="rounded-l-lg px-3 py-2.5 font-semibold">Route</th>
-                      <th scope="col" className="px-3 py-2.5 font-semibold">Cheapest month (avg)</th>
+                      <th scope="col" className="px-3 py-2.5 font-semibold">Cheapest month (median)</th>
                       <th scope="col" className="px-3 py-2.5 font-semibold">Priciest months</th>
                       <th scope="col" className="px-3 py-2.5 font-semibold">{g.table.typicalLabel ?? "Typical fare"}</th>
                       <th scope="col" className="px-3 py-2.5 font-semibold">Book ahead</th>
