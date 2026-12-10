@@ -12,6 +12,8 @@ import { batch5Guides } from "@/lib/guides-batch5";
 import { batch6Guides } from "@/lib/guides-batch6";
 import { indiaGuide } from "@/lib/guides-india";
 import { philippinesGuide } from "@/lib/guides-philippines";
+import { dubaiGuide } from "@/lib/guides-dubai";
+import { parisGuide } from "@/lib/guides-paris";
 
 export type GuideSource = { label: string; url: string; checked: string };
 export type GuideRouteRow = {
@@ -59,7 +61,7 @@ export type Guide = {
   related: { label: string; href: string }[];
 };
 
-const internationalGuides: Guide[] = [indiaGuide, philippinesGuide];
+const internationalGuides: Guide[] = [indiaGuide, philippinesGuide, dubaiGuide, parisGuide];
 
 /** USA guides first: the US is the main market. */
 export const guides: Guide[] = [...usaGuides, miamiGuide, puertoRicoGuide, cancunGuide, ...batch4Guides, ...batch5Guides, ...batch6Guides, ...internationalGuides];
