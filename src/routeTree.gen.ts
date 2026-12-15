@@ -30,8 +30,11 @@ import { Route as AirlinesIndexRouteImport } from './routes/airlines.index'
 import { Route as AirlinesSlugRouteImport } from './routes/airlines.$slug'
 import { Route as DestinationsIndexRouteImport } from './routes/destinations.index'
 import { Route as DestinationsSlugRouteImport } from './routes/destinations.$slug'
+import { Route as DestinationsAfricaRouteImport } from './routes/destinations.africa'
 import { Route as DestinationsAmericasRouteImport } from './routes/destinations.americas'
+import { Route as DestinationsAsiaRouteImport } from './routes/destinations.asia'
 import { Route as DestinationsEuropeRouteImport } from './routes/destinations.europe'
+import { Route as DestinationsMiddleEastRouteImport } from './routes/destinations.middle-east'
 import { Route as FlightConfirmRouteImport } from './routes/flight.Confirm'
 import { Route as FlightBookingRouteImport } from './routes/flight.booking'
 import { Route as FlightConfirmationRouteImport } from './routes/flight.confirmation'
@@ -46,8 +49,12 @@ import { Route as GuidesSlugRouteImport } from './routes/guides.$slug'
 import { Route as RoutesRouteIdRouteImport } from './routes/routes.$routeId'
 import { Route as SitemapsFileRouteImport } from './routes/sitemaps.$file'
 import { Route as VerifyTokenRouteImport } from './routes/verify.$token'
+import { Route as ApiMetaLockRouteImport } from './routes/api/meta/lock'
+import { Route as ApiMetaPricingRuleRouteImport } from './routes/api/meta/pricing-rule'
 import { Route as ApiMetaSearchRouteImport } from './routes/api/meta/search'
 import { Route as ApiPublicFareCacheRouteImport } from './routes/api/public/fare-cache'
+import { Route as ApiPublicMetaLockRouteImport } from './routes/api/public/meta/lock'
+import { Route as ApiPublicMetaPricingRuleRouteImport } from './routes/api/public/meta/pricing-rule'
 import { Route as ApiPublicMetaSearchRouteImport } from './routes/api/public/meta/search'
 
 const IndexRoute = IndexRouteImport.update({
@@ -154,14 +161,29 @@ const DestinationsSlugRoute = DestinationsSlugRouteImport.update({
   path: '/destinations/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DestinationsAfricaRoute = DestinationsAfricaRouteImport.update({
+  id: '/destinations/africa',
+  path: '/destinations/africa',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DestinationsAmericasRoute = DestinationsAmericasRouteImport.update({
   id: '/destinations/americas',
   path: '/destinations/americas',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DestinationsAsiaRoute = DestinationsAsiaRouteImport.update({
+  id: '/destinations/asia',
+  path: '/destinations/asia',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DestinationsEuropeRoute = DestinationsEuropeRouteImport.update({
   id: '/destinations/europe',
   path: '/destinations/europe',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DestinationsMiddleEastRoute = DestinationsMiddleEastRouteImport.update({
+  id: '/destinations/middle-east',
+  path: '/destinations/middle-east',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FlightConfirmRoute = FlightConfirmRouteImport.update({
@@ -235,6 +257,16 @@ const VerifyTokenRoute = VerifyTokenRouteImport.update({
   path: '/verify/$token',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiMetaLockRoute = ApiMetaLockRouteImport.update({
+  id: '/api/meta/lock',
+  path: '/api/meta/lock',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiMetaPricingRuleRoute = ApiMetaPricingRuleRouteImport.update({
+  id: '/api/meta/pricing-rule',
+  path: '/api/meta/pricing-rule',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiMetaSearchRoute = ApiMetaSearchRouteImport.update({
   id: '/api/meta/search',
   path: '/api/meta/search',
@@ -245,6 +277,17 @@ const ApiPublicFareCacheRoute = ApiPublicFareCacheRouteImport.update({
   path: '/api/public/fare-cache',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicMetaLockRoute = ApiPublicMetaLockRouteImport.update({
+  id: '/api/public/meta/lock',
+  path: '/api/public/meta/lock',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicMetaPricingRuleRoute =
+  ApiPublicMetaPricingRuleRouteImport.update({
+    id: '/api/public/meta/pricing-rule',
+    path: '/api/public/meta/pricing-rule',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ApiPublicMetaSearchRoute = ApiPublicMetaSearchRouteImport.update({
   id: '/api/public/meta/search',
   path: '/api/public/meta/search',
@@ -269,8 +312,11 @@ export interface FileRoutesByFullPath {
   '/admin/dashboard': typeof AdminDashboardRoute
   '/airlines/$slug': typeof AirlinesSlugRoute
   '/destinations/$slug': typeof DestinationsSlugRoute
+  '/destinations/africa': typeof DestinationsAfricaRoute
   '/destinations/americas': typeof DestinationsAmericasRoute
+  '/destinations/asia': typeof DestinationsAsiaRoute
   '/destinations/europe': typeof DestinationsEuropeRoute
+  '/destinations/middle-east': typeof DestinationsMiddleEastRoute
   '/flight/Confirm': typeof FlightConfirmRoute
   '/flight/booking': typeof FlightBookingRoute
   '/flight/confirmation': typeof FlightConfirmationRoute
@@ -288,8 +334,12 @@ export interface FileRoutesByFullPath {
   '/destinations/': typeof DestinationsIndexRoute
   '/flights/': typeof FlightsIndexRoute
   '/guides/': typeof GuidesIndexRoute
+  '/api/meta/lock': typeof ApiMetaLockRoute
+  '/api/meta/pricing-rule': typeof ApiMetaPricingRuleRoute
   '/api/meta/search': typeof ApiMetaSearchRoute
   '/api/public/fare-cache': typeof ApiPublicFareCacheRoute
+  '/api/public/meta/lock': typeof ApiPublicMetaLockRoute
+  '/api/public/meta/pricing-rule': typeof ApiPublicMetaPricingRuleRoute
   '/api/public/meta/search': typeof ApiPublicMetaSearchRoute
 }
 export interface FileRoutesByTo {
@@ -310,8 +360,11 @@ export interface FileRoutesByTo {
   '/admin/dashboard': typeof AdminDashboardRoute
   '/airlines/$slug': typeof AirlinesSlugRoute
   '/destinations/$slug': typeof DestinationsSlugRoute
+  '/destinations/africa': typeof DestinationsAfricaRoute
   '/destinations/americas': typeof DestinationsAmericasRoute
+  '/destinations/asia': typeof DestinationsAsiaRoute
   '/destinations/europe': typeof DestinationsEuropeRoute
+  '/destinations/middle-east': typeof DestinationsMiddleEastRoute
   '/flight/Confirm': typeof FlightConfirmRoute
   '/flight/booking': typeof FlightBookingRoute
   '/flight/confirmation': typeof FlightConfirmationRoute
@@ -329,8 +382,12 @@ export interface FileRoutesByTo {
   '/destinations': typeof DestinationsIndexRoute
   '/flights': typeof FlightsIndexRoute
   '/guides': typeof GuidesIndexRoute
+  '/api/meta/lock': typeof ApiMetaLockRoute
+  '/api/meta/pricing-rule': typeof ApiMetaPricingRuleRoute
   '/api/meta/search': typeof ApiMetaSearchRoute
   '/api/public/fare-cache': typeof ApiPublicFareCacheRoute
+  '/api/public/meta/lock': typeof ApiPublicMetaLockRoute
+  '/api/public/meta/pricing-rule': typeof ApiPublicMetaPricingRuleRoute
   '/api/public/meta/search': typeof ApiPublicMetaSearchRoute
 }
 export interface FileRoutesById {
@@ -353,8 +410,11 @@ export interface FileRoutesById {
   '/admin/dashboard': typeof AdminDashboardRoute
   '/airlines/$slug': typeof AirlinesSlugRoute
   '/destinations/$slug': typeof DestinationsSlugRoute
+  '/destinations/africa': typeof DestinationsAfricaRoute
   '/destinations/americas': typeof DestinationsAmericasRoute
+  '/destinations/asia': typeof DestinationsAsiaRoute
   '/destinations/europe': typeof DestinationsEuropeRoute
+  '/destinations/middle-east': typeof DestinationsMiddleEastRoute
   '/flight/Confirm': typeof FlightConfirmRoute
   '/flight/booking': typeof FlightBookingRoute
   '/flight/confirmation': typeof FlightConfirmationRoute
@@ -372,8 +432,12 @@ export interface FileRoutesById {
   '/destinations/': typeof DestinationsIndexRoute
   '/flights/': typeof FlightsIndexRoute
   '/guides/': typeof GuidesIndexRoute
+  '/api/meta/lock': typeof ApiMetaLockRoute
+  '/api/meta/pricing-rule': typeof ApiMetaPricingRuleRoute
   '/api/meta/search': typeof ApiMetaSearchRoute
   '/api/public/fare-cache': typeof ApiPublicFareCacheRoute
+  '/api/public/meta/lock': typeof ApiPublicMetaLockRoute
+  '/api/public/meta/pricing-rule': typeof ApiPublicMetaPricingRuleRoute
   '/api/public/meta/search': typeof ApiPublicMetaSearchRoute
 }
 export interface FileRouteTypes {
@@ -396,8 +460,11 @@ export interface FileRouteTypes {
     | '/admin/dashboard'
     | '/airlines/$slug'
     | '/destinations/$slug'
+    | '/destinations/africa'
     | '/destinations/americas'
+    | '/destinations/asia'
     | '/destinations/europe'
+    | '/destinations/middle-east'
     | '/flight/Confirm'
     | '/flight/booking'
     | '/flight/confirmation'
@@ -415,8 +482,12 @@ export interface FileRouteTypes {
     | '/destinations/'
     | '/flights/'
     | '/guides/'
+    | '/api/meta/lock'
+    | '/api/meta/pricing-rule'
     | '/api/meta/search'
     | '/api/public/fare-cache'
+    | '/api/public/meta/lock'
+    | '/api/public/meta/pricing-rule'
     | '/api/public/meta/search'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -437,8 +508,11 @@ export interface FileRouteTypes {
     | '/admin/dashboard'
     | '/airlines/$slug'
     | '/destinations/$slug'
+    | '/destinations/africa'
     | '/destinations/americas'
+    | '/destinations/asia'
     | '/destinations/europe'
+    | '/destinations/middle-east'
     | '/flight/Confirm'
     | '/flight/booking'
     | '/flight/confirmation'
@@ -456,8 +530,12 @@ export interface FileRouteTypes {
     | '/destinations'
     | '/flights'
     | '/guides'
+    | '/api/meta/lock'
+    | '/api/meta/pricing-rule'
     | '/api/meta/search'
     | '/api/public/fare-cache'
+    | '/api/public/meta/lock'
+    | '/api/public/meta/pricing-rule'
     | '/api/public/meta/search'
   id:
     | '__root__'
@@ -479,8 +557,11 @@ export interface FileRouteTypes {
     | '/admin/dashboard'
     | '/airlines/$slug'
     | '/destinations/$slug'
+    | '/destinations/africa'
     | '/destinations/americas'
+    | '/destinations/asia'
     | '/destinations/europe'
+    | '/destinations/middle-east'
     | '/flight/Confirm'
     | '/flight/booking'
     | '/flight/confirmation'
@@ -498,8 +579,12 @@ export interface FileRouteTypes {
     | '/destinations/'
     | '/flights/'
     | '/guides/'
+    | '/api/meta/lock'
+    | '/api/meta/pricing-rule'
     | '/api/meta/search'
     | '/api/public/fare-cache'
+    | '/api/public/meta/lock'
+    | '/api/public/meta/pricing-rule'
     | '/api/public/meta/search'
   fileRoutesById: FileRoutesById
 }
@@ -520,8 +605,11 @@ export interface RootRouteChildren {
   AdminDashboardRoute: typeof AdminDashboardRoute
   AirlinesSlugRoute: typeof AirlinesSlugRoute
   DestinationsSlugRoute: typeof DestinationsSlugRoute
+  DestinationsAfricaRoute: typeof DestinationsAfricaRoute
   DestinationsAmericasRoute: typeof DestinationsAmericasRoute
+  DestinationsAsiaRoute: typeof DestinationsAsiaRoute
   DestinationsEuropeRoute: typeof DestinationsEuropeRoute
+  DestinationsMiddleEastRoute: typeof DestinationsMiddleEastRoute
   FlightConfirmRoute: typeof FlightConfirmRoute
   FlightBookingRoute: typeof FlightBookingRoute
   FlightConfirmationRoute: typeof FlightConfirmationRoute
@@ -539,8 +627,12 @@ export interface RootRouteChildren {
   DestinationsIndexRoute: typeof DestinationsIndexRoute
   FlightsIndexRoute: typeof FlightsIndexRoute
   GuidesIndexRoute: typeof GuidesIndexRoute
+  ApiMetaLockRoute: typeof ApiMetaLockRoute
+  ApiMetaPricingRuleRoute: typeof ApiMetaPricingRuleRoute
   ApiMetaSearchRoute: typeof ApiMetaSearchRoute
   ApiPublicFareCacheRoute: typeof ApiPublicFareCacheRoute
+  ApiPublicMetaLockRoute: typeof ApiPublicMetaLockRoute
+  ApiPublicMetaPricingRuleRoute: typeof ApiPublicMetaPricingRuleRoute
   ApiPublicMetaSearchRoute: typeof ApiPublicMetaSearchRoute
 }
 
@@ -693,6 +785,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DestinationsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/destinations/africa': {
+      id: '/destinations/africa'
+      path: '/destinations/africa'
+      fullPath: '/destinations/africa'
+      preLoaderRoute: typeof DestinationsAfricaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/destinations/americas': {
       id: '/destinations/americas'
       path: '/destinations/americas'
@@ -700,11 +799,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DestinationsAmericasRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/destinations/asia': {
+      id: '/destinations/asia'
+      path: '/destinations/asia'
+      fullPath: '/destinations/asia'
+      preLoaderRoute: typeof DestinationsAsiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/destinations/europe': {
       id: '/destinations/europe'
       path: '/destinations/europe'
       fullPath: '/destinations/europe'
       preLoaderRoute: typeof DestinationsEuropeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/destinations/middle-east': {
+      id: '/destinations/middle-east'
+      path: '/destinations/middle-east'
+      fullPath: '/destinations/middle-east'
+      preLoaderRoute: typeof DestinationsMiddleEastRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/flight/Confirm': {
@@ -805,6 +918,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VerifyTokenRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/meta/lock': {
+      id: '/api/meta/lock'
+      path: '/api/meta/lock'
+      fullPath: '/api/meta/lock'
+      preLoaderRoute: typeof ApiMetaLockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/meta/pricing-rule': {
+      id: '/api/meta/pricing-rule'
+      path: '/api/meta/pricing-rule'
+      fullPath: '/api/meta/pricing-rule'
+      preLoaderRoute: typeof ApiMetaPricingRuleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/meta/search': {
       id: '/api/meta/search'
       path: '/api/meta/search'
@@ -817,6 +944,20 @@ declare module '@tanstack/react-router' {
       path: '/api/public/fare-cache'
       fullPath: '/api/public/fare-cache'
       preLoaderRoute: typeof ApiPublicFareCacheRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/meta/lock': {
+      id: '/api/public/meta/lock'
+      path: '/api/public/meta/lock'
+      fullPath: '/api/public/meta/lock'
+      preLoaderRoute: typeof ApiPublicMetaLockRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/meta/pricing-rule': {
+      id: '/api/public/meta/pricing-rule'
+      path: '/api/public/meta/pricing-rule'
+      fullPath: '/api/public/meta/pricing-rule'
+      preLoaderRoute: typeof ApiPublicMetaPricingRuleRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/meta/search': {
@@ -859,8 +1000,11 @@ const rootRouteChildren: RootRouteChildren = {
   AdminDashboardRoute: AdminDashboardRoute,
   AirlinesSlugRoute: AirlinesSlugRoute,
   DestinationsSlugRoute: DestinationsSlugRoute,
+  DestinationsAfricaRoute: DestinationsAfricaRoute,
   DestinationsAmericasRoute: DestinationsAmericasRoute,
+  DestinationsAsiaRoute: DestinationsAsiaRoute,
   DestinationsEuropeRoute: DestinationsEuropeRoute,
+  DestinationsMiddleEastRoute: DestinationsMiddleEastRoute,
   FlightConfirmRoute: FlightConfirmRoute,
   FlightBookingRoute: FlightBookingRoute,
   FlightConfirmationRoute: FlightConfirmationRoute,
@@ -878,8 +1022,12 @@ const rootRouteChildren: RootRouteChildren = {
   DestinationsIndexRoute: DestinationsIndexRoute,
   FlightsIndexRoute: FlightsIndexRoute,
   GuidesIndexRoute: GuidesIndexRoute,
+  ApiMetaLockRoute: ApiMetaLockRoute,
+  ApiMetaPricingRuleRoute: ApiMetaPricingRuleRoute,
   ApiMetaSearchRoute: ApiMetaSearchRoute,
   ApiPublicFareCacheRoute: ApiPublicFareCacheRoute,
+  ApiPublicMetaLockRoute: ApiPublicMetaLockRoute,
+  ApiPublicMetaPricingRuleRoute: ApiPublicMetaPricingRuleRoute,
   ApiPublicMetaSearchRoute: ApiPublicMetaSearchRoute,
 }
 export const routeTree = rootRouteImport

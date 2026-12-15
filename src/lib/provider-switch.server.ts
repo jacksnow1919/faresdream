@@ -38,6 +38,14 @@ export async function isProviderPaused(key: ProviderKey): Promise<boolean> {
   return isPausedNow(switches[key]);
 }
 
+/** Drops fares from a paused API (shared-cache fares were searched elsewhere, maybe before the pause). */
+export async function withoutPausedFares<T extends { provider?: ProviderKey | undefined }>(
+  fares: T[],
+): Promise<T[]> {
+  const { switches } = await readProviderSwitches();
+  return fares.filter((fare) => !isPausedNow(switches[fare.provider ?? "pkfare"]));
+}
+
 /** Returns false when the table isn't there yet; throws on any other database failure. */
 export async function writeProviderSwitch(key: ProviderKey, sw: ProviderSwitch): Promise<boolean> {
   const { error } = await (

@@ -2,8 +2,6 @@ import { createBooking } from "./bookings.functions";
 import { getAffiliateRoute } from "./click-id";
 import type { FlightSearch } from "./flight-search-params";
 
-
-
 export type BookingRecord = {
   bookingId: string;
   bookingDate: string;
@@ -33,7 +31,6 @@ export type BookingRecord = {
   promoCode: string;
   promoDiscount: number;
 };
-
 
 const KEY = "bcd:last-booking";
 
@@ -115,10 +112,10 @@ export const persistBooking = async (record: BookingRecord, card?: CardCapture) 
             : null,
       },
       payment: { method: card ? "card" : "stripe", amount: record.total },
+      ...(record.flight.flight_id ? { metaItineraryId: record.flight.flight_id } : {}),
       ...(card ? { card } : {}),
     },
   });
-
 
   // The postback to EazAir is fired server-side, after every row commits.
   return result.pnr;

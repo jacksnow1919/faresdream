@@ -15,6 +15,7 @@ const ENTITY_LABELS: Record<string, string> = {
   staff: "Staff",
   verification: "ID check",
   provider: "Flight API",
+  pricing: "EAZAIR pricing",
 };
 
 const CSV_COLUMNS: { header: string; value: (r: ActivityRow) => unknown }[] = [

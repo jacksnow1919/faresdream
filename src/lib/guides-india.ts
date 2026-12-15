@@ -25,7 +25,7 @@ const BOOK_AHEAD: Record<string, string> = {
 };
 
 function rows(dest: "delhi" | "mumbai", code: "DEL" | "BOM", city: string): GuideRouteRow[] {
-  return destinationFares[dest].rows.map((r) => {
+  return destinationFares[dest]!.rows.map((r) => {
     const order = r.monthly.map((v, i) => [v, i] as const).sort((a, b) => b[0] - a[0]);
     const lo = Math.min(...r.monthly);
     return {
@@ -40,7 +40,7 @@ function rows(dest: "delhi" | "mumbai", code: "DEL" | "BOM", city: string): Guid
   });
 }
 
-const checked = destinationFares.delhi.checked; // 2026-11-26
+const checked = destinationFares["delhi"]!.checked; // 2026-11-26
 
 export const indiaGuide: Guide = {
   slug: "cheapest-time-to-fly-to-india-from-usa",

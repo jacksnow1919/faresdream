@@ -94,6 +94,7 @@ export type Database = {
           billing_postal_code: string | null
           cabin_class: string | null
           fare_provider: string | null
+          meta_itinerary_id: string | null
           captured_at: string | null
           captured_by: string | null
           click_id: string | null
@@ -128,6 +129,7 @@ export type Database = {
           billing_postal_code?: string | null
           cabin_class?: string | null
           fare_provider?: string | null
+          meta_itinerary_id?: string | null
           captured_at?: string | null
           captured_by?: string | null
           click_id?: string | null
@@ -162,6 +164,7 @@ export type Database = {
           billing_postal_code?: string | null
           cabin_class?: string | null
           fare_provider?: string | null
+          meta_itinerary_id?: string | null
           captured_at?: string | null
           captured_by?: string | null
           click_id?: string | null
@@ -353,6 +356,48 @@ export type Database = {
         }
         Relationships: []
       }
+      eazair_discount_settings: {
+        Row: {
+          id: string
+          is_active: boolean
+          discount_type: string
+          discount_value: number
+          promo_code: string
+          updated_by: string | null
+          updated_at: string
+          markup_economy: number
+          markup_premium_economy: number
+          markup_business: number
+          markup_first: number
+        }
+        Insert: {
+          id?: string
+          is_active?: boolean
+          discount_type?: string
+          discount_value?: number
+          promo_code?: string
+          updated_by?: string | null
+          updated_at?: string
+          markup_economy?: number
+          markup_premium_economy?: number
+          markup_business?: number
+          markup_first?: number
+        }
+        Update: {
+          id?: string
+          is_active?: boolean
+          discount_type?: string
+          discount_value?: number
+          promo_code?: string
+          updated_by?: string | null
+          updated_at?: string
+          markup_economy?: number
+          markup_premium_economy?: number
+          markup_business?: number
+          markup_first?: number
+        }
+        Relationships: []
+      }
       fare_interest_clicks: {
         Row: {
           airline: string | null
@@ -462,6 +507,105 @@ export type Database = {
             referencedColumns: ["id"]
           },
         ]
+      }
+      meta_itineraries: {
+        Row: {
+          id: string
+          search_id: string
+          partner: string
+          source: string | null
+          trip_type: string
+          origin: string
+          destination: string
+          cabin_class: string
+          adults: number
+          children: number
+          infants: number
+          airline: string
+          airline_code: string | null
+          flight_number: string | null
+          depart_date: string | null
+          return_date: string | null
+          outbound: Json
+          return_segment: Json | null
+          base_fare: number
+          taxes_and_fees: number
+          total_price: number
+          final_price: number | null
+          net_price_per_adult: number | null
+          promo_code: string | null
+          previous_final_price: number | null
+          last_check_failed: boolean
+          currency: string
+          expires_at: string
+          created_at: string
+          updated_at: string
+        }
+        Insert: {
+          id?: string
+          search_id: string
+          partner?: string
+          source?: string | null
+          trip_type?: string
+          origin: string
+          destination: string
+          cabin_class?: string
+          adults?: number
+          children?: number
+          infants?: number
+          airline: string
+          airline_code?: string | null
+          flight_number?: string | null
+          depart_date?: string | null
+          return_date?: string | null
+          outbound?: Json
+          return_segment?: Json | null
+          base_fare?: number
+          taxes_and_fees?: number
+          total_price?: number
+          final_price?: number | null
+          net_price_per_adult?: number | null
+          promo_code?: string | null
+          previous_final_price?: number | null
+          last_check_failed?: boolean
+          currency?: string
+          expires_at?: string
+          created_at?: string
+          updated_at?: string
+        }
+        Update: {
+          id?: string
+          search_id?: string
+          partner?: string
+          source?: string | null
+          trip_type?: string
+          origin?: string
+          destination?: string
+          cabin_class?: string
+          adults?: number
+          children?: number
+          infants?: number
+          airline?: string
+          airline_code?: string | null
+          flight_number?: string | null
+          depart_date?: string | null
+          return_date?: string | null
+          outbound?: Json
+          return_segment?: Json | null
+          base_fare?: number
+          taxes_and_fees?: number
+          total_price?: number
+          final_price?: number | null
+          net_price_per_adult?: number | null
+          promo_code?: string | null
+          previous_final_price?: number | null
+          last_check_failed?: boolean
+          currency?: string
+          expires_at?: string
+          created_at?: string
+          updated_at?: string
+        }
+        Relationships: []
       }
       passengers: {
         Row: {

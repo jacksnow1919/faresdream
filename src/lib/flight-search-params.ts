@@ -28,7 +28,44 @@ export type FlightSearch = {
   discount_amount?: string;
   original_price?: string;
   final_price?: string;
+  /** EazAir saved itinerary id (meta_itineraries.id): checkout loads this trip's price. */
+  flight_id?: string;
+  /** "shared": the fare came from EazAir's shared cache; checkout re-checks it live. */
+  src?: "shared";
+  /** The supplier that produced a shared-cache fare. */
+  prov?: SharedProvider;
+  /** When a shared-cache fare was really checked (ISO). */
+  ck?: string;
+  /** The price shown before checkout's live check changed it. */
+  was?: string;
+  /** The cabin searched, for checkout's live check (never the supplier's cabin label). */
+  cab?: SearchCabin;
+  /** The supplier's net price per adult for a shared-cache fare (picks the fare brand). */
+  net?: string;
+  /**
+   * A shared-cache fare's flights, so checkout's live check can find the same
+   * ones again: 2-letter carrier, local clocks and stops on each leg.
+   */
+  carrier?: string;
+  departTime?: string;
+  arriveDate?: string;
+  arriveTime?: string;
+  stops?: string;
+  retFlightNo?: string;
+  retDepartTime?: string;
+  retArriveDate?: string;
+  retArriveTime?: string;
+  retStops?: string;
 };
+
+export type SharedProvider = "pkfare" | "duffel" | "mcontent";
+export type SearchCabin = "Economy" | "PremiumEconomy" | "Business" | "First";
+
+/** A saved EazAir itinerary id; anything else in flight_id is dropped. */
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const YMD_RE = /^\d{4}-\d{2}-\d{2}$/;
+const CLOCK_RE = /^\d{1,2}:\d{2}$/;
+const AMOUNT_RE = /^\d+(\.\d+)?$/;
 
 const str = (v: unknown, fallback: string) => {
   if (typeof v === "number") return String(v);
@@ -99,8 +136,41 @@ export const parseFlightSearch = (search: Record<string, unknown>): FlightSearch
       ? { original_price: str(search["original_price"], "") }
       : {}),
     ...(str(search["final_price"], "") ? { final_price: str(search["final_price"], "") } : {}),
+    ...(UUID_RE.test(str(search["flight_id"], ""))
+      ? { flight_id: str(search["flight_id"], "").toLowerCase() }
+      : {}),
+    ...sharedFareFields(search),
   };
 };
+
+/** Only well-formed values survive; a link someone edited can't smuggle anything else in. */
+function sharedFareFields(search: Record<string, unknown>): Partial<FlightSearch> {
+  const out: Partial<FlightSearch> = {};
+  const keep = (key: keyof FlightSearch, re: RegExp) => {
+    const v = str(search[key], "");
+    if (re.test(v)) (out as Record<string, string>)[key] = v;
+  };
+  if (search["src"] === "shared") out.src = "shared";
+  const prov = str(search["prov"], "");
+  if (prov === "pkfare" || prov === "duffel" || prov === "mcontent") out.prov = prov;
+  const cab = str(search["cab"], "");
+  if (cab === "Economy" || cab === "PremiumEconomy" || cab === "Business" || cab === "First")
+    out.cab = cab;
+  keep("ck", /^\d{4}-\d{2}-\d{2}T[\d:.]+Z?$/);
+  keep("was", AMOUNT_RE);
+  keep("net", AMOUNT_RE);
+  keep("carrier", /^[A-Za-z0-9]{2}$/);
+  keep("departTime", CLOCK_RE);
+  keep("arriveDate", YMD_RE);
+  keep("arriveTime", CLOCK_RE);
+  keep("stops", /^\d$/);
+  keep("retFlightNo", /^[A-Za-z0-9 ]{1,12}$/);
+  keep("retDepartTime", CLOCK_RE);
+  keep("retArriveDate", YMD_RE);
+  keep("retArriveTime", CLOCK_RE);
+  keep("retStops", /^\d$/);
+  return out;
+}
 
 export const currencySymbol = (c: string) =>
   ({ USD: "$", EUR: "€", GBP: "£", INR: "₹", AED: "AED " })[c.toUpperCase()] ?? `${c} `;

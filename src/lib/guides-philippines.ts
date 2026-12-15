@@ -15,7 +15,7 @@ const MONTHS = [
 ];
 const usd = (n: number) => `$${n.toLocaleString("en-US")}`;
 
-const data = destinationFares.manila;
+const data = destinationFares["manila"]!;
 const checked = data.checked; // 2026-11-27
 
 const rows: GuideRouteRow[] = data.rows.map((r) => {

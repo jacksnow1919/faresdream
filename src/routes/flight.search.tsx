@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { currencyByCode } from "@/lib/regional";
 import { useCurrency } from "@/components/site/CurrencyContext";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { useQueries, type UseQueryResult } from "@tanstack/react-query";
+import { useQueries, useQuery, type UseQueryResult } from "@tanstack/react-query";
 import { format } from "date-fns";
 import {
   ArrowUp,
@@ -13,7 +13,13 @@ import {
   ThumbsUp,
   X,
 } from "lucide-react";
-import { searchFlights, type PkfareNormalisedFare } from "@/services/pkfareApi";
+import {
+  readSharedFares,
+  searchFlights,
+  sharedCacheMaybeOn,
+  type PkfareNormalisedFare,
+} from "@/services/pkfareApi";
+import { checkedAgo } from "@/lib/shared-fare-cache";
 import { mergeFares, PROVIDER_KEYS, type ProviderAnswer } from "@/lib/flight-providers";
 import { recordVisitorEvent } from "@/lib/visitor-tracking";
 import { saveRecentSearch } from "@/lib/recent-searches";
@@ -105,6 +111,37 @@ export const Route = createFileRoute("/flight/search")({
   ),
 });
 
+/**
+ * What checkout needs to check a shared-cache fare live once: the API that
+ * produced it, when it was checked, the cabin searched (never the supplier's
+ * cabin label), the supplier's net price per adult and the flights' clocks.
+ */
+const sharedFareParams = (
+  f: PkfareNormalisedFare,
+  checkedAt: string,
+  cabin: SearchParams["cabin"],
+) => ({
+  src: "shared" as const,
+  prov: f.provider ?? ("pkfare" as const),
+  ck: checkedAt,
+  cab: cabin,
+  net: String(f.price),
+  carrier: f.carrierCode,
+  departTime: f.departTime,
+  ...(f.arriveDate ? { arriveDate: f.arriveDate } : {}),
+  arriveTime: f.arriveTime,
+  stops: String(f.stops),
+  ...(f.inbound
+    ? {
+        retFlightNo: f.inbound.flightNo,
+        retDepartTime: f.inbound.departTime,
+        ...(f.inbound.arriveDate ? { retArriveDate: f.inbound.arriveDate } : {}),
+        retArriveTime: f.inbound.arriveTime,
+        retStops: String(f.inbound.stops),
+      }
+    : {}),
+});
+
 /** "06h 05m", as on the sort tabs. */
 const clockDuration = (minutes: number) =>
   `${String(Math.floor(minutes / 60)).padStart(2, "0")}h ${String(minutes % 60).padStart(2, "0")}m`;
@@ -147,8 +184,46 @@ function SearchPage() {
     [origin, destination, date, returnDate, passengers, cabin, airline, currency],
   );
 
-  const { allFlights, stillSearching, isError } = useQueries({
+  // EazAir's shared fare cache first (.claude/rules/shared-fare-cache.md): a
+  // route anyone in the group searched in the last 24 h costs no API call.
+  // Null or an error means the live search below runs exactly as before.
+  // Skipped for airline-filtered searches (the server refuses those too, and
+  // parties with children or infants, which this form doesn't send), and once
+  // the server said "off".
+  const sharedWanted = typeof window !== "undefined" && sharedCacheMaybeOn() && !airline;
+  const sharedQuery = useQuery({
+    queryKey: [
+      "flight-search",
+      "shared",
+      origin,
+      destination,
+      date,
+      returnDate,
+      passengers,
+      cabin,
+      currency,
+    ],
+    enabled: sharedWanted,
+    retry: false,
+    staleTime: SEARCH_FRESH_MS,
+    refetchOnReconnect: false,
+    queryFn: () =>
+      readSharedFares({
+        origin,
+        destination,
+        departDate: date,
+        ...(returnDate ? { returnDate } : {}),
+        adults: passengers,
+        cabinClass: cabin,
+        currency: currency || "USD",
+      }),
+  });
+  const sharedResult = sharedWanted && sharedQuery.data?.fares.length ? sharedQuery.data : null;
+  const runLive = !sharedWanted || (sharedQuery.isFetched && !sharedResult);
+
+  const live = useQueries({
     queries: PROVIDER_KEYS.map((provider) => ({
+      enabled: runLive,
       queryKey: [
         "flight-search",
         provider,
@@ -184,6 +259,14 @@ function SearchPage() {
     })),
     combine: combineSearches,
   });
+  const allFlights = useMemo(
+    () => (sharedResult ? mergeFares(sharedResult.fares).fares : live.allFlights),
+    [sharedResult, live.allFlights],
+  );
+  const stillSearching = sharedResult ? false : live.stillSearching;
+  const isError = sharedResult ? false : live.isError;
+  /** Set when the fares came from EazAir's shared cache: when they were really checked. */
+  const sharedCheckedAt = sharedResult?.checkedAt;
 
   const airlineName = airline ? (AIRLINE_NAMES[airline] ?? airline) : "";
   // One journey step per search, then one when every API has answered.
@@ -191,7 +274,12 @@ function SearchPage() {
   useEffect(() => {
     recordVisitorEvent("search_run", {
       route: journeyRoute,
-      detail: { date, cabin, travellers: passengers, ...(returnDate ? { return: returnDate } : {}) },
+      detail: {
+        date,
+        cabin,
+        travellers: passengers,
+        ...(returnDate ? { return: returnDate } : {}),
+      },
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchId]);
@@ -262,6 +350,10 @@ function SearchPage() {
 
   // Checkout charges `price` as the booking total, so send per-person amounts × travellers.
   const fareDetailsSearch = (f: PkfareNormalisedFare) => ({
+    // A fare from the shared cache is re-checked live when checkout opens.
+    ...(sharedCheckedAt && f.id.startsWith("shared-")
+      ? sharedFareParams(f, sharedCheckedAt, cabin)
+      : {}),
     origin: f.origin,
     destination: f.destination,
     departDate: f.departDate,
@@ -287,7 +379,11 @@ function SearchPage() {
         setSelectedFare(f);
         recordVisitorEvent("fare_selected", {
           route: journeyRoute,
-          detail: { airline: airlineNameOf(f), price: f.price, ...(f.provider ? { api: f.provider } : {}) },
+          detail: {
+            airline: airlineNameOf(f),
+            price: f.price,
+            ...(f.provider ? { api: f.provider } : {}),
+          },
         });
       }}
       className="inline-flex shrink-0 items-center justify-center rounded-full bg-navy px-6 py-2.5 text-sm font-semibold text-navy-foreground transition hover:brightness-110"
@@ -510,6 +606,13 @@ function SearchPage() {
             {flights.length > 0 && shownCurrency !== fareCurrency ? (
               <p className="rounded-xl border border-primary/15 bg-sky-50 px-4 py-2.5 text-sm text-navy">
                 Prices are estimates in {shownCurrency}. You pay in {fareCurrency} at checkout.
+              </p>
+            ) : null}
+
+            {sharedCheckedAt && flights.length > 0 ? (
+              <p className="rounded-xl border border-border bg-card px-4 py-2.5 text-sm text-muted-foreground">
+                Prices checked {checkedAgo(sharedCheckedAt)}. We check the live price again before
+                you pay.
               </p>
             ) : null}
 
