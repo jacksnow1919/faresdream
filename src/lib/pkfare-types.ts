@@ -112,6 +112,11 @@ export interface FareJourney {
   destination: string;
   departDate: string;
   departTime: string;
+  /**
+   * Local arrival date ("yyyy-MM-dd"), when a fare has no segments to read it
+   * from (shared-cache fares). Live fares carry it on the last segment's arriveAt.
+   */
+  arriveDate?: string | undefined;
   arriveTime: string;
   duration: string;
   durationMinutes: number;
@@ -132,6 +137,8 @@ export interface PkfareNormalisedFare {
   destination: string;
   departDate: string;
   departTime: string;
+  /** See FareJourney.arriveDate. */
+  arriveDate?: string | undefined;
   arriveTime: string;
   duration: string;
   /** Total trip minutes including layovers. */

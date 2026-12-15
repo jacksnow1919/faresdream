@@ -177,7 +177,7 @@ function LegLine({
   logoUrl?: string | undefined;
   code: string;
 }) {
-  const arriveAt = journey.segments.at(-1)?.arriveAt;
+  const arriveAt = journey.segments.at(-1)?.arriveAt ?? journey.arriveDate;
   const plus =
     arriveAt && journey.departDate
       ? differenceInCalendarDays(parseISO(arriveAt.slice(0, 10)), parseISO(journey.departDate))

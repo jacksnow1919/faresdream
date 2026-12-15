@@ -26,6 +26,7 @@ import { RefundsSection } from "@/components/admin/RefundsSection";
 import { ActivitySection } from "@/components/admin/ActivitySection";
 import { ProvidersSection } from "@/components/admin/ProvidersSection";
 import { VisitorsSection } from "@/components/admin/VisitorsSection";
+import { EazairPricingPanel } from "@/components/admin/EazairPricingPanel";
 import {
   bookingSource,
   canManageProviders,
@@ -51,6 +52,7 @@ import {
   History,
   Server,
   Footprints,
+  Percent,
 } from "lucide-react";
 
 
@@ -89,6 +91,7 @@ const NAV: {
   { label: "Leads & Quotes", hash: "leads", icon: Inbox },
   { label: "Verification", hash: "verification", icon: ShieldCheck },
   { label: "Flight APIs", hash: "providers", icon: Server, show: canManageProviders },
+  { label: "EAZAIR pricing", hash: "eazair-pricing", icon: Percent },
   { label: "Visitors", hash: "visitors", icon: Footprints, show: canViewVisitors },
   { label: "Activity log", hash: "activity", icon: History, show: canViewActivity },
   { label: "Staff & roles", hash: "staff", icon: Users, show: (r) => r === "superadmin" },
@@ -580,6 +583,7 @@ function AdminDashboard() {
         <LeadsSection />
         <VerificationSection />
         {canManageProviders(role) ? <ProvidersSection /> : null}
+        <EazairPricingPanel />
         {canViewVisitors(role) ? <VisitorsSection /> : null}
         {canViewActivity(role) ? <ActivitySection /> : null}
         {role === "superadmin" ? <StaffSection /> : null}

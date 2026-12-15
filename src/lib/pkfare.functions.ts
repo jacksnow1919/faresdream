@@ -2,7 +2,8 @@ import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { PROVIDER_KEYS } from "./flight-providers";
 
-const searchSchema = z.object({
+/** One search's question, without the API it goes to. Shared with the shared-cache read. */
+export const querySchema = z.object({
   origin: z.string().min(3).max(4),
   destination: z.string().min(3).max(4),
   departDate: z.string().min(8).max(10),
@@ -14,6 +15,9 @@ const searchSchema = z.object({
   currency: z.string().min(3).max(3).optional(),
   solutions: z.number().int().min(1).max(50).optional(),
   airline: z.string().max(3).optional(),
+});
+
+const searchSchema = querySchema.extend({
   provider: z.enum(PROVIDER_KEYS),
   /** Random per search, made by the page; ties each API's log row together. */
   searchId: z

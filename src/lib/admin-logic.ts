@@ -20,6 +20,8 @@ export const canViewActivity = isManager;
 /** Pausing a flight API changes which fares customers see. */
 export const canManageProviders = isManager;
 export const canViewVisitors = isManager;
+/** The EAZAIR pricing rule sets the price EazAir shows for Faresdream. Any staff may read it. */
+export const canEditEazairPricing = isManager;
 
 /* --------------------------------- money ---------------------------------- */
 

@@ -32,6 +32,10 @@ const bookingInput = z.object({
   billingCity: z.string().max(120).optional(),
   billingCountry: z.string().max(120).optional(),
   billingPostalCode: z.string().max(40).optional(),
+  // EazAir saved itinerary (meta_itineraries.id). When it resolves, the price
+  // and trip recorded are the saved ones, whatever the client sent. A
+  // malformed id is dropped rather than refused.
+  metaItineraryId: z.string().uuid().optional().catch(undefined),
 
   passenger: z.object({
     title: z.string().max(20).optional(),
@@ -79,9 +83,71 @@ export const createBooking = createServerFn({ method: "POST" })
       userId = userData.user?.id ?? null;
     }
 
+    // EazAir lock link: the saved itinerary decides the price, not the client.
+    let totalPrice = data.totalPrice;
+    let paymentAmount = data.payment.amount;
+    let promoCode = data.promoCode || null;
+    let promoDiscount = data.promoDiscount ?? 0;
+    let currency = data.currency.toUpperCase();
+    // The trip too: a saved itinerary's price never lands on another trip.
+    let trip = {
+      origin: data.origin,
+      destination: data.destination,
+      airline: data.airline ?? null,
+      departDate: data.departDate || null,
+    };
+    let fareProvider = data.fareProvider ?? null;
+    let metaItineraryId: string | null = null;
+    if (data.metaItineraryId) {
+      const { FARE_GONE_ERROR, FARE_CHANGED_ERROR } = await import("./meta-lock-match");
+      // The 20-minute re-check is enforced here, not only in the browser: a
+      // client that skips it would otherwise book a saved price of any age.
+      // "fresh" needs no search; "failed" (no supplier answered) keeps the
+      // saved price, and the travel desk confirms the live fare before any
+      // charge, as for every booking.
+      const { recheckSavedItinerary } = await import("./meta-lock.server");
+      const check = await recheckSavedItinerary(data.metaItineraryId);
+      if (check.status === "gone" || check.status === "missing") throw new Error(FARE_GONE_ERROR);
+      if (check.status === "checked" && check.changed) throw new Error(FARE_CHANGED_ERROR);
+
+      const { data: saved, error: savedError } = await supabaseAdmin
+        .from("meta_itineraries")
+        .select(
+          "id, origin, destination, airline, depart_date, total_price, final_price, promo_code, currency, source, expires_at",
+        )
+        .eq("id", data.metaItineraryId)
+        .maybeSingle();
+      // A link that names a saved fare is booked at that fare or not at all,
+      // never at the price the browser sent.
+      if (savedError) {
+        console.error("[createBooking] saved itinerary lookup failed", savedError);
+        throw new Error("Could not save your booking. Please call us to confirm.");
+      }
+      if (!saved || saved.final_price === null || Date.parse(saved.expires_at) < Date.now()) {
+        throw new Error(FARE_GONE_ERROR);
+      }
+      const finalPrice = Number(saved.final_price);
+      const savedTotal = Number(saved.total_price) || finalPrice;
+      totalPrice = finalPrice;
+      paymentAmount = finalPrice;
+      promoDiscount = Math.max(0, savedTotal - finalPrice);
+      promoCode = promoDiscount > 0 ? saved.promo_code || null : null;
+      currency = (saved.currency || currency).toUpperCase();
+      trip = {
+        origin: saved.origin,
+        destination: saved.destination,
+        airline: saved.airline,
+        departDate: saved.depart_date,
+      };
+      fareProvider = saved.source ?? fareProvider;
+      metaItineraryId = saved.id;
+    }
+
     // Source is derived server-side: affiliate when a partner sent us the click,
     // otherwise this is an organic/direct site booking.
-    const source = (data.utmSource || "").trim() ? (data.utmSource as string).trim().toLowerCase() : "direct";
+    const source = (data.utmSource || "").trim()
+      ? (data.utmSource as string).trim().toLowerCase()
+      : "direct";
 
     // Branded reference from the Postgres sequence — unique by construction.
     const { nextBookingReference } = await import("./booking-reference.server");
@@ -100,18 +166,19 @@ export const createBooking = createServerFn({ method: "POST" })
         billing_city: data.billingCity ?? null,
         billing_country: data.billingCountry ?? null,
         billing_postal_code: data.billingPostalCode ?? null,
-        origin: data.origin,
-        destination: data.destination,
-        airline: data.airline ?? null,
-        fare_provider: data.fareProvider ?? null,
+        origin: trip.origin,
+        destination: trip.destination,
+        airline: trip.airline,
+        fare_provider: fareProvider,
         cabin_class: data.cabinClass ?? null,
-        depart_date: data.departDate || null,
-        total_price: data.totalPrice,
-        currency: data.currency.toUpperCase(),
+        depart_date: trip.departDate,
+        meta_itinerary_id: metaItineraryId,
+        total_price: totalPrice,
+        currency,
         utm_source: data.utmSource || null,
         click_id: data.clickId || null,
-        promo_code: data.promoCode || null,
-        promo_discount: data.promoDiscount ?? 0,
+        promo_code: promoCode,
+        promo_discount: promoDiscount,
         verification_status: "pending",
       })
 
@@ -136,8 +203,8 @@ export const createBooking = createServerFn({ method: "POST" })
 
     const { error: payError } = await supabaseAdmin.from("payments").insert({
       booking_id: booking.id,
-      amount: data.payment.amount,
-      currency: data.currency.toUpperCase(),
+      amount: paymentAmount,
+      currency,
       method: data.payment.method ?? null,
       transaction_ref: pnr,
       status: "pending_auth",
@@ -170,9 +237,9 @@ export const createBooking = createServerFn({ method: "POST" })
         await sendEazairPostback({
           clickId: (data.clickId ?? "").trim(),
           pnr,
-          route: (data.route || `${data.origin}-${data.destination}`).toUpperCase(),
-          amount: data.totalPrice,
-          currency: data.currency,
+          route: (data.route || `${trip.origin}-${trip.destination}`).toUpperCase(),
+          amount: totalPrice,
+          currency,
           status: "pending",
         });
       } catch (err) {
@@ -247,7 +314,10 @@ export const adminLogin = createServerFn({ method: "POST" })
     const rootPassword = process.env["ADMIN_PASSWORD"];
     if (rootEmail && rootPassword) {
       const { timingSafeEqual } = await import("./staff-auth.server");
-      if (email === rootEmail.trim().toLowerCase() && timingSafeEqual(data.password, rootPassword)) {
+      if (
+        email === rootEmail.trim().toLowerCase() &&
+        timingSafeEqual(data.password, rootPassword)
+      ) {
         await session.update({
           admin: true,
           role: "superadmin",
@@ -314,8 +384,7 @@ export type AdminBookingRow = {
 };
 
 export type AdminBookingsResult =
-  | { authorized: false; rows: [] }
-  | { authorized: true; rows: AdminBookingRow[] };
+  { authorized: false; rows: [] } | { authorized: true; rows: AdminBookingRow[] };
 
 const ADMIN_BOOKING_COLUMNS =
   "id, pnr, created_at, origin, destination, airline, fare_provider, cabin_class, depart_date, return_date, total_price, currency, status, source, utm_source, click_id, promo_code, promo_discount, lead_name, guest_email, guest_phone, billing_address, billing_city, billing_country, billing_postal_code, verification_status, verification_remarks, verified_by, verified_at, captured_at, captured_by";

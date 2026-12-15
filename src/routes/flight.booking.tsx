@@ -1,5 +1,7 @@
 import { createFileRoute, useNavigate, Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useQuery } from "@tanstack/react-query";
+import { useServerFn } from "@tanstack/react-start";
 import { format } from "date-fns";
 import { ArrowLeft, ArrowRight, CreditCard, Info, Lock, User } from "lucide-react";
 import { parseFlightSearch, currencySymbol } from "@/lib/flight-search-params";
@@ -28,6 +30,10 @@ import {
 } from "@/lib/booking-store";
 import { getClickId, getUtmSource } from "@/lib/click-id";
 import { saveRecentSearch } from "@/lib/recent-searches";
+import { getMetaItinerary, recheckMetaItinerary } from "@/lib/meta-itinerary.functions";
+import { refreshCachedFare } from "@/lib/shared-fare-cache.functions";
+import { FARE_CHANGED_ERROR, FARE_GONE_ERROR } from "@/lib/meta-lock-match";
+import { PHONE_DISPLAY } from "@/lib/brand";
 
 export const Route = createFileRoute("/flight/booking")({
   validateSearch: parseFlightSearch,
@@ -181,10 +187,126 @@ function BookingPage() {
   const search = Route.useSearch();
   const navigate = useNavigate();
   const sym = currencySymbol(search.currency);
-  const baseTotal = Number(search.price) || 0;
-  // Prefer the exact base/tax split quoted by the supplier deep link; only derive as a fallback.
-  const quotedTaxes = Number(search.taxes);
-  const quotedBase = Number(search.baseFare);
+
+  // EazAir lock link (?flight_id=): load the trip saved by the Book check, so
+  // the price comes from our database, not from link fields a traveller could
+  // edit. Links without flight_id keep the URL-based behaviour below.
+  const {
+    data: locked,
+    status: lockedStatus,
+    refetch: refetchLocked,
+  } = useQuery({
+    queryKey: ["meta-itinerary", search.flight_id ?? ""],
+    queryFn: () => getMetaItinerary({ data: { id: search.flight_id as string } }),
+    enabled: Boolean(search.flight_id),
+    staleTime: 5 * 60 * 1000,
+  });
+  const lockedLoading = Boolean(search.flight_id) && lockedStatus === "pending";
+  // The link names a saved fare we can't load (expired or unknown): never
+  // fall back to the link's own price for it.
+  const lockedMissing =
+    Boolean(search.flight_id) &&
+    (lockedStatus === "error" || (lockedStatus === "success" && !locked));
+  const recheck = useServerFn(recheckMetaItinerary);
+
+  // A fare from EazAir's shared cache (.claude/rules/shared-fare-cache.md) was
+  // checked up to 24 h ago: check it live once now, and say so when it moved.
+  const refreshFare = useServerFn(refreshCachedFare);
+  const needsRefresh =
+    search.src === "shared" && !search.locked && !search.flight_id && Boolean(search.prov);
+  const [refreshState, setRefreshState] = useState<"idle" | "checking" | "gone" | "failed">(
+    needsRefresh ? "checking" : "idle",
+  );
+  useEffect(() => {
+    if (!needsRefresh || !search.prov) return;
+    let cancelled = false;
+    // The cabin that was searched, carried in the link; a supplier's cabin
+    // label must never decide the search. Without it, or without the
+    // flights' clocks, there is no check: the shown price stands and the
+    // travel desk confirms the live fare before any charge.
+    const n = (v: string | undefined) => (v && /^\d+$/.test(v) ? Number(v) : undefined);
+    const stops = n(search.stops);
+    if (
+      !search.cab ||
+      !search.carrier ||
+      !search.departTime ||
+      !search.arriveDate ||
+      !search.arriveTime ||
+      stops === undefined
+    ) {
+      setRefreshState("failed");
+      return;
+    }
+    const retStops = n(search.retStops);
+    refreshFare({
+      data: {
+        provider: search.prov,
+        origin: search.origin,
+        destination: search.destination,
+        departDate: search.departDate,
+        ...(search.returnDate ? { returnDate: search.returnDate } : {}),
+        cabinClass: search.cab,
+        carrier: search.carrier,
+        flightNo: search.flightNo,
+        departTime: search.departTime,
+        arriveDate: search.arriveDate,
+        arriveTime: search.arriveTime,
+        stops,
+        ...(search.retFlightNo ? { retFlightNo: search.retFlightNo } : {}),
+        ...(search.retDepartTime ? { retDepartTime: search.retDepartTime } : {}),
+        ...(search.retArriveDate ? { retArriveDate: search.retArriveDate } : {}),
+        ...(search.retArriveTime ? { retArriveTime: search.retArriveTime } : {}),
+        ...(retStops !== undefined ? { retStops } : {}),
+        adults: search.adults ?? 1,
+        shownTotal: Number(search.price) || 1,
+        ...(Number(search.net) > 0 ? { netPrice: Number(search.net) } : {}),
+      },
+    })
+      .then((r) => {
+        if (cancelled) return;
+        if (r.status !== "ok") {
+          setRefreshState(r.status);
+          return;
+        }
+        setRefreshState("idle");
+        const {
+          src: _src,
+          prov: _prov,
+          ck: _ck,
+          net: _net,
+          baseFare: _base,
+          taxes: _taxes,
+          was: _was,
+          ...rest
+        } = search;
+        void navigate({
+          to: "/flight/booking",
+          replace: true,
+          search: {
+            ...rest,
+            price: String(r.price),
+            // A split only when the supplier gave one; otherwise checkout's own
+            // fallback splits the new price, so base + taxes always = total.
+            ...(r.taxes > 0 ? { baseFare: String(r.baseFare), taxes: String(r.taxes) } : {}),
+            ...(r.changed ? { was: search.price } : {}),
+          },
+        });
+      })
+      .catch(() => {
+        if (!cancelled) setRefreshState("failed");
+      });
+    return () => {
+      cancelled = true;
+    };
+    // Runs once per checkout entry for a shared-cache fare.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const baseTotal = locked ? locked.totalPrice : Number(search.price) || 0;
+  // Prefer the exact base/tax split quoted by the supplier deep link (or saved
+  // with the EazAir itinerary); only derive as a fallback.
+  const quotedTaxes = locked ? locked.taxes : Number(search.taxes);
+  const quotedBase = locked ? locked.baseFare : Number(search.baseFare);
   const taxes =
     Number.isFinite(quotedTaxes) && quotedTaxes > 0 ? quotedTaxes : Math.round(baseTotal * 0.18);
   const baseFareDisplay =
@@ -216,6 +338,20 @@ function BookingPage() {
   if (appliedPromo && finalPrice > 0 && Math.abs(baseTotal - discount - finalPrice) > 1) {
     discount = Math.min(Math.max(0, baseTotal - finalPrice), baseTotal);
   }
+  // A price saved with the EazAir itinerary wins over the link's final_price,
+  // discount_* and promo_code fields.
+  const savedFinal = locked?.finalPrice ?? null;
+  if (savedFinal !== null) discount = Math.min(Math.max(0, baseTotal - savedFinal), baseTotal);
+  const shownPromo =
+    savedFinal !== null ? (discount > 0 ? (locked?.promoCode ?? "EAZAIR") : "") : appliedPromo;
+  // The Book check or the payment re-check found the fare had moved: say so
+  // above the payment fields. Never change the price silently.
+  const fareChange =
+    savedFinal !== null &&
+    locked?.previousFinalPrice != null &&
+    Math.abs(locked.previousFinalPrice - savedFinal) >= 1
+      ? { was: locked.previousFinalPrice, now: savedFinal }
+      : null;
   const total = Math.max(0, baseTotal - discount);
 
   const applyPromo = () => {
@@ -376,8 +512,51 @@ function BookingPage() {
       setError("Please accept the Terms & Conditions to continue.");
       return;
     }
+    if (lockedLoading || refreshState === "checking") {
+      setError("We're still checking the live price. Please try again in a moment.");
+      return;
+    }
+    if (refreshState === "gone") {
+      setError(
+        `This fare is no longer available. Please search again, or call ${PHONE_DISPLAY} and an advisor will help.`,
+      );
+      return;
+    }
+    if (lockedMissing) {
+      setError(
+        `This fare link has expired. Please search again, or call ${PHONE_DISPLAY} and an advisor will help.`,
+      );
+      return;
+    }
     setError("");
     setSubmitting(true);
+
+    // EazAir itineraries: if the saved price is older than
+    // CHECKOUT_RECHECK_MINUTES (default 20), check it once more before the
+    // booking is saved. A fresher price needs no search. createBooking runs
+    // the same check again on the server.
+    if (search.flight_id && locked) {
+      const check = await recheck({ data: { id: search.flight_id } });
+      if (check.status === "gone" || check.status === "missing") {
+        setError(
+          `This fare is no longer available. Please search again, or call ${PHONE_DISPLAY} and an advisor will find the next best option.`,
+        );
+        setSubmitting(false);
+        return;
+      }
+      if (check.status === "checked" && check.changed) {
+        await refetchLocked();
+        setError(
+          "The fare changed while this page was open. Please review the new price, then confirm again.",
+        );
+        setSubmitting(false);
+        if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      // "failed" (no supplier answered): the booking still saves at the saved
+      // price, and the travel desk confirms the live fare before any charge,
+      // as for every booking.
+    }
 
     const record: BookingRecord = {
       bookingId: PENDING_REFERENCE,
@@ -388,7 +567,7 @@ function BookingPage() {
       total,
       utmSource: search.utm_source ?? getUtmSource(),
       clickId: search.click_id ?? getClickId(),
-      promoCode: appliedPromo,
+      promoCode: shownPromo,
       promoDiscount: discount,
     };
 
@@ -408,9 +587,24 @@ function BookingPage() {
       setCard({ holder: "", number: "", expMonth: "", expYear: "", cvv: "" });
     } catch (e) {
       console.error("[checkout] booking not saved", e);
-      setError(
-        "We couldn't save your booking. Please call +1-888-596-7882 so our team can confirm it.",
-      );
+      // createBooking re-checks an EazAir fare itself and refuses a gone or
+      // moved one (meta-lock-match.ts error codes).
+      const reason = e instanceof Error ? e.message : "";
+      if (reason.includes(FARE_CHANGED_ERROR)) {
+        await refetchLocked();
+        setError(
+          "The fare changed while this page was open. Please review the new price, then confirm again.",
+        );
+        if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
+      } else if (reason.includes(FARE_GONE_ERROR)) {
+        setError(
+          `This fare is no longer available. Please search again, or call ${PHONE_DISPLAY} and an advisor will find the next best option.`,
+        );
+      } else {
+        setError(
+          `We couldn't save your booking. Please call ${PHONE_DISPLAY} so our team can confirm it.`,
+        );
+      }
       setSubmitting(false);
       return;
     }
@@ -430,7 +624,9 @@ function BookingPage() {
   const priceLines = [
     { label: `Base fare (${travellerSummary})`, value: baseFareDisplay },
     { label: "Taxes and fees", value: taxes },
-    ...(appliedPromo ? [{ label: `Promo ${appliedPromo}`, value: discount, discount: true }] : []),
+    ...(shownPromo && discount > 0
+      ? [{ label: `Promo ${shownPromo}`, value: discount, discount: true }]
+      : []),
   ];
 
   return (
@@ -450,6 +646,45 @@ function BookingPage() {
             for faster booking and to earn loyalty points. Guest checkout is fine too.
           </p>
 
+          {refreshState === "checking" ? (
+            <p className="rounded-lg border border-border bg-card px-4 py-3 text-sm text-muted-foreground">
+              Checking the live price for this flight…
+            </p>
+          ) : refreshState === "gone" ? (
+            <p className="rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-sm font-semibold text-red-800">
+              This fare is no longer available. Please search again, or call {PHONE_DISPLAY} and an
+              advisor will find the next best option.
+            </p>
+          ) : refreshState === "failed" ? (
+            <p className="rounded-lg border border-border bg-card px-4 py-3 text-sm text-muted-foreground">
+              This price was checked earlier and we couldn&apos;t check it live just now. Our travel
+              desk confirms the live fare with you before any charge.
+            </p>
+          ) : search.was && Math.abs(Number(search.was) - Number(search.price)) >= 1 ? (
+            <p className="rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-900">
+              Price updated after a live check of this flight: it was {sym}
+              {Number(search.was).toLocaleString()}, it is now {sym}
+              {Number(search.price).toLocaleString()}.
+            </p>
+          ) : null}
+
+          {lockedLoading ? (
+            <p className="rounded-lg border border-border bg-card px-4 py-3 text-sm text-muted-foreground">
+              Loading the fare saved for you…
+            </p>
+          ) : lockedMissing ? (
+            <p className="rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-sm font-semibold text-red-800">
+              This fare link has expired. Please search again, or call {PHONE_DISPLAY} and an
+              advisor will help.
+            </p>
+          ) : fareChange ? (
+            <p className="rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-900">
+              The price changed when we checked this fare live: it was {sym}
+              {fareChange.was.toLocaleString()}, it is now {sym}
+              {fareChange.now.toLocaleString()}. The new price is shown below.
+            </p>
+          ) : null}
+
           {search.locked ? (
             <p className="flex items-start gap-2 rounded-lg border border-navy/20 bg-navy/5 px-4 py-3 text-sm text-foreground">
               <Lock className="mt-0.5 size-4 shrink-0 text-navy" />
@@ -457,8 +692,7 @@ function BookingPage() {
                 <span className="font-semibold">Fare locked from your search: </span>
                 {search.origin} → {search.destination} · {search.cabin} · {search.departDate}
                 {search.returnDate ? ` – ${search.returnDate}` : ""} · {travellerSummary} · {sym}
-                {Number(search.price).toLocaleString()}. No need to search again, just add traveller
-                details.
+                {total.toLocaleString()}. No need to search again, just add traveller details.
               </span>
             </p>
           ) : null}
@@ -796,32 +1030,35 @@ function BookingPage() {
             ) : null}
           </TripSummary>
 
-          <CheckoutCard title="Promo code">
-            <div className="flex gap-2">
-              <input
-                value={promoInput}
-                onChange={(e) => setPromoInput(e.target.value)}
-                placeholder="Enter code"
-                aria-label="Promo code"
-                className={`${inputCls()} !mt-0 uppercase`}
-              />
-              <button
-                onClick={applyPromo}
-                className="shrink-0 rounded-lg border border-navy px-4 text-sm font-semibold text-navy transition hover:bg-navy hover:text-navy-foreground"
-              >
-                Apply
-              </button>
-            </div>
-            {appliedPromo ? (
-              <p className="mt-2 text-sm font-medium text-emerald-700">
-                {autoApplied && appliedPromo === partnerPromo
-                  ? "✓ Partner discount applied automatically!"
-                  : `✓ Promo code ${appliedPromo} applied — you save ${sym}${discount.toLocaleString()}.`}
-              </p>
-            ) : promoError ? (
-              <p className="mt-2 text-sm font-medium text-destructive">{promoError}</p>
-            ) : null}
-          </CheckoutCard>
+          {/* A saved EazAir fare carries its own discount; no code to type. */}
+          {search.flight_id ? null : (
+            <CheckoutCard title="Promo code">
+              <div className="flex gap-2">
+                <input
+                  value={promoInput}
+                  onChange={(e) => setPromoInput(e.target.value)}
+                  placeholder="Enter code"
+                  aria-label="Promo code"
+                  className={`${inputCls()} !mt-0 uppercase`}
+                />
+                <button
+                  onClick={applyPromo}
+                  className="shrink-0 rounded-lg border border-navy px-4 text-sm font-semibold text-navy transition hover:bg-navy hover:text-navy-foreground"
+                >
+                  Apply
+                </button>
+              </div>
+              {appliedPromo ? (
+                <p className="mt-2 text-sm font-medium text-emerald-700">
+                  {autoApplied && appliedPromo === partnerPromo
+                    ? "✓ Partner discount applied automatically!"
+                    : `✓ Promo code ${appliedPromo} applied — you save ${sym}${discount.toLocaleString()}.`}
+                </p>
+              ) : promoError ? (
+                <p className="mt-2 text-sm font-medium text-destructive">{promoError}</p>
+              ) : null}
+            </CheckoutCard>
+          )}
 
           <TrustPoints />
           <p className="px-1 text-xs text-muted-foreground">

@@ -6,7 +6,7 @@ import type { FareJourney, PkfareNormalisedFare } from "@/lib/pkfare-types";
 
 /** Calendar days between leaving and landing, e.g. 1 for an overnight flight. */
 const extraDays = (journey: FareJourney) => {
-  const arriveAt = journey.segments.at(-1)?.arriveAt;
+  const arriveAt = journey.segments.at(-1)?.arriveAt ?? journey.arriveDate;
   if (!arriveAt || !journey.departDate) return 0;
   return Math.max(
     0,

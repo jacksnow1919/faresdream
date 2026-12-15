@@ -129,6 +129,12 @@ function FareDetails() {
               total={total}
               totalLabel={travellers > 1 ? `Total (${travellers} travellers)` : "Total"}
             />
+            {s.src === "shared" ? (
+              // A shared-cache fare (.claude/rules/shared-fare-cache.md) is never called live.
+              <p className="mt-3 rounded-lg bg-secondary px-3 py-2 text-xs text-muted-foreground">
+                Price checked earlier · checked live again when checkout opens, before any payment.
+              </p>
+            ) : null}
             {continueLink(
               "mt-4 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-navy px-5 py-3 text-sm font-semibold text-navy-foreground transition hover:brightness-110",
             )}

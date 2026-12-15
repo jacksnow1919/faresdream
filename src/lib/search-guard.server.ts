@@ -63,6 +63,20 @@ async function logBlock(reason: GuardReason, country: string | null, provider: P
   }
 }
 
+/**
+ * True when this request may read EazAir's shared fare cache. The same
+ * automation and country checks as a live search, but no budget: a cache read
+ * calls no flight API. Not logged: a refused read falls through to the live
+ * search, which refuses and logs it once.
+ */
+export function admitCacheRead(): boolean {
+  if (automatedReason(getRequestHeader("user-agent"))) return false;
+  const country = requestCountry();
+  return !(
+    country && parseBlockedCountries(process.env["SEARCH_GUARD_BLOCKED_COUNTRIES"]).has(country)
+  );
+}
+
 /** True when this request may run a live search on this API. */
 export async function admitSearch(provider: ProviderKey): Promise<boolean> {
   const country = requestCountry();
