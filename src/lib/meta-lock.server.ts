@@ -67,11 +67,17 @@ export async function searchOnce(
   if (!providerConfigured(provider)) throw new Error(`${provider} not configured`);
   const { isProviderPaused } = await import("./provider-switch.server");
   if (await isProviderPaused(provider)) throw new Error(`${provider} paused`);
+  // The airline filter goes only where we know what it filters on. PKfare's
+  // own filter may key on the marketing carrier, which can hide a codeshare
+  // whose plating carrier is the one we match, so PKfare gets no filter (50
+  // results already cover EazAir's 30). Duffel filters on the owning carrier
+  // here, in our code; mContent sends it and filters on the same carrierCode.
+  const { airline: _airline, ...unfiltered } = query;
   const raw =
     provider === "pkfare"
-      ? await (await import("./pkfare.server")).runPkfareSearch(query)
+      ? await (await import("./pkfare.server")).runPkfareSearch(unfiltered)
       : provider === "duffel"
-        ? await (await import("./duffel.server")).runDuffelSearch(query)
+        ? await (await import("./duffel.server")).runDuffelSearch(query, { forMatch: true })
         : await (await import("./mcontent.server")).runMcontentSearch(query);
   const { withAirlineDetails } = await import("./flight-providers");
   const { AIRLINES } = await import("./airlines.gen");

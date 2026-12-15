@@ -234,7 +234,16 @@ const flightKey = (offer: DuffelOffer) =>
     )
     .join("|");
 
-export async function runDuffelSearch(query: PkfareSearchQuery): Promise<PkfareNormalisedFare[]> {
+/**
+ * `forMatch` is for finding one known flight again (the EazAir Book check and
+ * the checkout re-checks): keep only that airline's offers, keep every fare
+ * brand (so Flex is not swapped for Basic), and don't cap the list. The
+ * website search keeps the cheapest brand per flight and the 100-fare cap.
+ */
+export async function runDuffelSearch(
+  query: PkfareSearchQuery,
+  opts: { forMatch?: boolean } = {},
+): Promise<PkfareNormalisedFare[]> {
   const token = process.env["DUFFEL_ACCESS_TOKEN"];
   if (!token) throw new Error("DUFFEL_ACCESS_TOKEN is not configured");
 
@@ -296,6 +305,14 @@ export async function runDuffelSearch(query: PkfareSearchQuery): Promise<PkfareN
       "The flight provider returned an error. Please try again shortly.",
       `Duffel ${res.status}: ${detail}`,
     );
+  }
+
+  if (opts.forMatch) {
+    const carrier = (query.airline ?? "").toUpperCase().slice(0, 2);
+    return (body.data?.offers ?? [])
+      .filter((offer) => !carrier || offer.owner.iata_code.toUpperCase().slice(0, 2) === carrier)
+      .map((offer) => normaliseOffer(offer, passengers.length, cabinClass))
+      .filter((f): f is PkfareNormalisedFare => f !== null);
   }
 
   const cheapest = new Map<string, DuffelOffer>();

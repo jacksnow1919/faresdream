@@ -62,8 +62,11 @@ in jacksnow1919/way4fly, which took it from Flyingscanner). EazAir's side is
    supplier answered sets `last_check_failed`; the booking still saves at the
    saved price, with a `verification_remarks` line telling the desk to confirm
    the fare with the supplier before any charge.
-   Re-searches pass the flight's carrier as the airline filter, because
-   mContent keeps only 50 fares and Duffel 100.
+   Re-searches look for the flight's own carrier: mContent through its
+   airline filter (it keeps only 50 fares), Duffel by keeping that carrier's
+   offers, every fare brand and no 100-fare cap (`forMatch`), so Flex is never
+   swapped for Basic. PKfare gets no airline filter: its filter may key on the
+   marketing carrier and hide a codeshare.
    6b. **The discount is never bigger than the markup.**
    `src/lib/eazair-discount-guard.ts`: the console and the server save refuse
    an active discount when any cabin has 0% markup, or a percentage discount

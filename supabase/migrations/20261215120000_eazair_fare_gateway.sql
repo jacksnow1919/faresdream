@@ -96,6 +96,10 @@ grant all on public.eazair_discount_settings, public.meta_itineraries to service
 alter table public.bookings
   add column if not exists meta_itinerary_id uuid;
 
+-- For a database where an earlier draft of this file already made the table.
+alter table public.meta_itineraries
+  add column if not exists last_check_failed boolean not null default false;
+
 -- Own trigger function, so this migration does not depend on a helper that
 -- may or may not exist in this database.
 create or replace function public.meta_itineraries_touch_updated_at()
