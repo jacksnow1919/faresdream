@@ -20,6 +20,7 @@ import { FaqAccordion } from "@/components/site/FaqAccordion";
 import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/brand";
 import { breadcrumbLd, faqLd, jsonLdScript } from "@/lib/structured-data";
 import { guides } from "@/lib/guides";
+import { regionHubs } from "@/lib/regions";
 import { destinationFares, type DestinationFares } from "@/lib/destination-fares";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -79,6 +80,7 @@ export const Route = createFileRoute("/destinations/$slug")({
         jsonLdScript([
           breadcrumbLd([
             { name: "Destinations", path: "/destinations" },
+            ...regionHubs.filter((h) => h.region === d.region).map((h) => ({ name: h.name, path: `/destinations/${h.slug}` })),
             { name: `Flights to ${d.city}`, path: `/destinations/${d.slug}` },
           ]),
           faqLd(destinationFaqs(d)),
@@ -111,7 +113,10 @@ function DestinationPage() {
       eyebrow={`${d.country} · ${d.code}`}
       title={`Cheap Flights to ${d.city}`}
       crumb={`Flights to ${d.city}`}
-      parents={[{ label: "Destinations", href: "/destinations" }]}
+      parents={[
+        { label: "Destinations", href: "/destinations" },
+        ...regionHubs.filter((h) => h.region === d.region).map((h) => ({ label: h.name, href: `/destinations/${h.slug}` })),
+      ]}
       photo={d.photo ? photoUrl(d.photo, 1600) : undefined}
       subtitle={`Compare fares to ${d.city} from airlines and travel providers in one search, or call us 24/7 for fares that aren't published online.`}
       search={<FlightSearchBar defaults={{ to: d.code }} />}

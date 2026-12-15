@@ -4,6 +4,7 @@
  * Sign-in, checkout, search results and admin pages never go here (they are noindex).
  */
 import { airlines, destinations } from "@/lib/travel-data";
+import { regionHubs } from "@/lib/regions";
 import { guides } from "@/lib/guides";
 import { routePages } from "@/lib/route-pages";
 import { SITE_URL } from "@/lib/seo";
@@ -34,6 +35,7 @@ export function sitemapGroups(): SitemapGroup[] {
       title: "Cheap flights to destinations",
       entries: [
         { path: "/destinations", label: "All destinations" },
+        ...regionHubs.map((h) => ({ path: `/destinations/${h.slug}`, label: `Cheap flights to ${h.name}` })),
         ...destinations.map((d) => ({
           path: `/destinations/${d.slug}`,
           label: `Cheap flights to ${d.city}, ${d.country}`,

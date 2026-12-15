@@ -30,6 +30,8 @@ import { Route as AirlinesIndexRouteImport } from './routes/airlines.index'
 import { Route as AirlinesSlugRouteImport } from './routes/airlines.$slug'
 import { Route as DestinationsIndexRouteImport } from './routes/destinations.index'
 import { Route as DestinationsSlugRouteImport } from './routes/destinations.$slug'
+import { Route as DestinationsAmericasRouteImport } from './routes/destinations.americas'
+import { Route as DestinationsEuropeRouteImport } from './routes/destinations.europe'
 import { Route as FlightConfirmRouteImport } from './routes/flight.Confirm'
 import { Route as FlightBookingRouteImport } from './routes/flight.booking'
 import { Route as FlightConfirmationRouteImport } from './routes/flight.confirmation'
@@ -151,6 +153,16 @@ const DestinationsSlugRoute = DestinationsSlugRouteImport.update({
   path: '/destinations/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DestinationsAmericasRoute = DestinationsAmericasRouteImport.update({
+  id: '/destinations/americas',
+  path: '/destinations/americas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DestinationsEuropeRoute = DestinationsEuropeRouteImport.update({
+  id: '/destinations/europe',
+  path: '/destinations/europe',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FlightConfirmRoute = FlightConfirmRouteImport.update({
   id: '/flight/Confirm',
   path: '/flight/Confirm',
@@ -250,6 +262,8 @@ export interface FileRoutesByFullPath {
   '/admin/dashboard': typeof AdminDashboardRoute
   '/airlines/$slug': typeof AirlinesSlugRoute
   '/destinations/$slug': typeof DestinationsSlugRoute
+  '/destinations/americas': typeof DestinationsAmericasRoute
+  '/destinations/europe': typeof DestinationsEuropeRoute
   '/flight/Confirm': typeof FlightConfirmRoute
   '/flight/booking': typeof FlightBookingRoute
   '/flight/confirmation': typeof FlightConfirmationRoute
@@ -288,6 +302,8 @@ export interface FileRoutesByTo {
   '/admin/dashboard': typeof AdminDashboardRoute
   '/airlines/$slug': typeof AirlinesSlugRoute
   '/destinations/$slug': typeof DestinationsSlugRoute
+  '/destinations/americas': typeof DestinationsAmericasRoute
+  '/destinations/europe': typeof DestinationsEuropeRoute
   '/flight/Confirm': typeof FlightConfirmRoute
   '/flight/booking': typeof FlightBookingRoute
   '/flight/confirmation': typeof FlightConfirmationRoute
@@ -328,6 +344,8 @@ export interface FileRoutesById {
   '/admin/dashboard': typeof AdminDashboardRoute
   '/airlines/$slug': typeof AirlinesSlugRoute
   '/destinations/$slug': typeof DestinationsSlugRoute
+  '/destinations/americas': typeof DestinationsAmericasRoute
+  '/destinations/europe': typeof DestinationsEuropeRoute
   '/flight/Confirm': typeof FlightConfirmRoute
   '/flight/booking': typeof FlightBookingRoute
   '/flight/confirmation': typeof FlightConfirmationRoute
@@ -368,6 +386,8 @@ export interface FileRouteTypes {
     | '/admin/dashboard'
     | '/airlines/$slug'
     | '/destinations/$slug'
+    | '/destinations/americas'
+    | '/destinations/europe'
     | '/flight/Confirm'
     | '/flight/booking'
     | '/flight/confirmation'
@@ -406,6 +426,8 @@ export interface FileRouteTypes {
     | '/admin/dashboard'
     | '/airlines/$slug'
     | '/destinations/$slug'
+    | '/destinations/americas'
+    | '/destinations/europe'
     | '/flight/Confirm'
     | '/flight/booking'
     | '/flight/confirmation'
@@ -445,6 +467,8 @@ export interface FileRouteTypes {
     | '/admin/dashboard'
     | '/airlines/$slug'
     | '/destinations/$slug'
+    | '/destinations/americas'
+    | '/destinations/europe'
     | '/flight/Confirm'
     | '/flight/booking'
     | '/flight/confirmation'
@@ -483,6 +507,8 @@ export interface RootRouteChildren {
   AdminDashboardRoute: typeof AdminDashboardRoute
   AirlinesSlugRoute: typeof AirlinesSlugRoute
   DestinationsSlugRoute: typeof DestinationsSlugRoute
+  DestinationsAmericasRoute: typeof DestinationsAmericasRoute
+  DestinationsEuropeRoute: typeof DestinationsEuropeRoute
   FlightConfirmRoute: typeof FlightConfirmRoute
   FlightBookingRoute: typeof FlightBookingRoute
   FlightConfirmationRoute: typeof FlightConfirmationRoute
@@ -653,6 +679,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DestinationsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/destinations/americas': {
+      id: '/destinations/americas'
+      path: '/destinations/americas'
+      fullPath: '/destinations/americas'
+      preLoaderRoute: typeof DestinationsAmericasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/destinations/europe': {
+      id: '/destinations/europe'
+      path: '/destinations/europe'
+      fullPath: '/destinations/europe'
+      preLoaderRoute: typeof DestinationsEuropeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/flight/Confirm': {
       id: '/flight/Confirm'
       path: '/flight/Confirm'
@@ -798,6 +838,8 @@ const rootRouteChildren: RootRouteChildren = {
   AdminDashboardRoute: AdminDashboardRoute,
   AirlinesSlugRoute: AirlinesSlugRoute,
   DestinationsSlugRoute: DestinationsSlugRoute,
+  DestinationsAmericasRoute: DestinationsAmericasRoute,
+  DestinationsEuropeRoute: DestinationsEuropeRoute,
   FlightConfirmRoute: FlightConfirmRoute,
   FlightBookingRoute: FlightBookingRoute,
   FlightConfirmationRoute: FlightConfirmationRoute,
