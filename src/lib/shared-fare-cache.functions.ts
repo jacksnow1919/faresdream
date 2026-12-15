@@ -110,11 +110,15 @@ export const readSharedCache = createServerFn({ method: "POST" })
     const { LIST_CURRENCY, withAirlineDetails } = await import("./flight-providers");
     const { AIRLINES } = await import("./airlines.gen");
     const { withoutPausedFares } = await import("./provider-switch.server");
+    const { providerConfigured } = await import("./provider-search.server");
     const cabin = data.cabinClass ?? "Business";
     const fares = await withoutPausedFares(
       answer.fares
         .map((c) => toWebsiteFare(c, cabin))
         .filter((f): f is PkfareNormalisedFare => f !== null && f.currency === LIST_CURRENCY)
+        // A supplier Faresdream has no keys for could never be checked at
+        // checkout, so its cached fares are not shown.
+        .filter((f) => !f.provider || providerConfigured(f.provider))
         .map((f) => withAirlineDetails(f, AIRLINES)),
     );
     // Few fares usually means one API answered thinly: the merged live search
@@ -190,6 +194,8 @@ export const refreshCachedFare = createServerFn({ method: "POST" })
       infants: 0,
       cabinClass: data.cabinClass,
       currency: "USD",
+      // Same reason as the Book check: a capped answer must still hold this flight.
+      airline: offer.airline_code,
       solutions: 50,
     };
     const { searchOnce } = await import("./meta-lock.server");

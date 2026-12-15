@@ -50,7 +50,9 @@ price". EazAir side: `docs/fare-gateway.md` §11.
 2. **USD only.** Every supplier quotes USD; other display currencies are
    converted in the browser and never sent here.
 3. **Paused providers stay paused.** Shared fares from a paused API are
-   dropped (`withoutPausedFares`).
+   dropped (`withoutPausedFares`), and so are fares from a supplier
+   Faresdream has no keys for (`providerConfigured`), since checkout could
+   never check them live.
 4. **Never show a cached fare as live.** The "Prices checked" line stays on
    the page whenever the fares came from the shared cache, and fare details
    says "Price checked earlier · checked live again when checkout opens".

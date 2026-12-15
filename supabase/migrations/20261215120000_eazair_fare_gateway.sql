@@ -67,6 +67,10 @@ create table if not exists public.meta_itineraries (
   net_price_per_adult numeric,
   promo_code text,
   previous_final_price numeric,
+  -- True after a payment re-check that no supplier answered. updated_at still
+  -- moves (so the row can't be used to farm supplier searches), and this flag
+  -- keeps the failure visible to createBooking and the travel desk.
+  last_check_failed boolean not null default false,
   currency text not null default 'USD',
   -- The lock sets 2 hours (LOCK_TTL_MINUTES); this default only covers a
   -- row written some other way.

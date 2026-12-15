@@ -106,6 +106,10 @@ async function freshQuote(offer: LockOffer, source: LockProvider): Promise<Fresh
     infants: offer.passengers.infants,
     cabinClass: SUPPLIER_CABIN[offer.cabin_class],
     currency: offer.currency,
+    // The flight's own carrier: mContent keeps only its first 50 fares and
+    // Duffel 100, so without it a busy route can push the flight out of the
+    // answer and a real fare would read as gone.
+    airline: offer.airline_code,
     solutions: 50,
   };
 
@@ -366,7 +370,7 @@ export async function recheckSavedItinerary(id: string): Promise<RecheckResult> 
   const { data: row, error } = await supabaseAdmin
     .from("meta_itineraries")
     .select(
-      "id, trip_type, origin, destination, cabin_class, adults, children, infants, airline_code, flight_number, depart_date, return_date, outbound, return_segment, total_price, final_price, net_price_per_adult, currency, source, updated_at, expires_at",
+      "id, trip_type, origin, destination, cabin_class, adults, children, infants, airline_code, flight_number, depart_date, return_date, outbound, return_segment, total_price, final_price, net_price_per_adult, currency, source, updated_at, expires_at, last_check_failed",
     )
     .eq("id", id)
     .maybeSingle();
@@ -377,7 +381,9 @@ export async function recheckSavedItinerary(id: string): Promise<RecheckResult> 
   if (!row || Date.parse(row.expires_at) < Date.now()) return { status: "missing" };
 
   if (!needsRecheck(row.updated_at, Date.now(), recheckAfterMinutes())) {
-    return { status: "fresh" };
+    // A check that failed a moment ago is still a failed check: no new
+    // search (that's the anti-farming window), but never reported as fresh.
+    return row.last_check_failed ? { status: "failed" } : { status: "fresh" };
   }
 
   const outbound = savedSegment(row.outbound);
@@ -427,7 +433,11 @@ export async function recheckSavedItinerary(id: string): Promise<RecheckResult> 
     const now = new Date().toISOString();
     await supabaseAdmin
       .from("meta_itineraries")
-      .update(quote.kind === "gone" ? { updated_at: now, expires_at: now } : { updated_at: now })
+      .update(
+        quote.kind === "gone"
+          ? { updated_at: now, expires_at: now }
+          : { updated_at: now, last_check_failed: true },
+      )
       .eq("id", id);
     if (quote.kind === "gone") return { status: "gone" };
     console.error(`[meta-recheck] ${quote.reason} (itinerary=${id})`);
@@ -446,6 +456,7 @@ export async function recheckSavedItinerary(id: string): Promise<RecheckResult> 
       net_price_per_adult: quote.fresh.price,
       promo_code: quote.discountApplied ? quote.pricing.discount.promoCode : null,
       ...(changed ? { previous_final_price: previous } : {}),
+      last_check_failed: false,
       // Restart the re-check window from this check. The table trigger sets
       // it too; sending it keeps the window right if the trigger is missing.
       updated_at: new Date().toISOString(),

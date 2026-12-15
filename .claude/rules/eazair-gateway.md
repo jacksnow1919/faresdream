@@ -58,7 +58,12 @@ in jacksnow1919/way4fly, which took it from Flyingscanner). EazAir's side is
    fare (`EAZAIR_FARE_GONE`) or a moved one (`EAZAIR_FARE_CHANGED`); checkout
    shows the matching message. A booking that names a `flight_id` is saved at
    that row's price or not at all, never at the browser's price. A link works
-   for `LOCK_TTL_MINUTES` (2 hours) after the Book check.
+   for `LOCK_TTL_MINUTES` (2 hours) after the Book check. A re-check that no
+   supplier answered sets `last_check_failed`; the booking still saves at the
+   saved price, with a `verification_remarks` line telling the desk to confirm
+   the fare with the supplier before any charge.
+   Re-searches pass the flight's carrier as the airline filter, because
+   mContent keeps only 50 fares and Duffel 100.
    6b. **The discount is never bigger than the markup.**
    `src/lib/eazair-discount-guard.ts`: the console and the server save refuse
    an active discount when any cabin has 0% markup, or a percentage discount
@@ -81,7 +86,10 @@ in jacksnow1919/way4fly, which took it from Flyingscanner). EazAir's side is
   endpoints from `PARTNER_FARESDREAM_URL` by replacing the trailing `/search`.
 - Off at once: remove `faresdream` from `FARE_GATEWAY_PARTNERS`. EazAir goes
   back to calling `/api/meta/search` live; nothing on Faresdream changes.
-- Schema rollback: `supabase/rollbacks/20261215120000_eazair_fare_gateway_rollback.sql`.
+- Schema rollback: `supabase/rollbacks/20261215120000_eazair_fare_gateway_rollback.sql`,
+  run only after the code is reverted and deployed (the file lists the order).
+- Merging before the migration is safe for the website: ordinary bookings
+  never write `meta_itinerary_id`. Switch EazAir on only after the migration.
 
 ## Surfaces
 

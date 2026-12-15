@@ -535,6 +535,7 @@ export type Database = {
           net_price_per_adult: number | null
           promo_code: string | null
           previous_final_price: number | null
+          last_check_failed: boolean
           currency: string
           expires_at: string
           created_at: string
@@ -566,6 +567,7 @@ export type Database = {
           net_price_per_adult?: number | null
           promo_code?: string | null
           previous_final_price?: number | null
+          last_check_failed?: boolean
           currency?: string
           expires_at?: string
           created_at?: string
@@ -597,6 +599,7 @@ export type Database = {
           net_price_per_adult?: number | null
           promo_code?: string | null
           previous_final_price?: number | null
+          last_check_failed?: boolean
           currency?: string
           expires_at?: string
           created_at?: string

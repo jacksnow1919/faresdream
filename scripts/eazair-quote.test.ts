@@ -166,3 +166,14 @@ test("pricing rule endpoint never imports a fare supplier", () => {
   const src = readFileSync(new URL("../src/lib/meta-pricing-rule.ts", import.meta.url), "utf8");
   assert.doesNotMatch(src, /pkfare|duffel|mcontent|runFareSearch/i);
 });
+
+test("zero travellers is priced as one, as on EazAir", () => {
+  const rule: EazairPricingRule = {
+    markup: { ...ZERO, economy: 5 },
+    discount: { isActive: false, discountType: "percentage", discountValue: 0, promoCode: "" },
+  };
+  assert.deepEqual(
+    quoteEazairPrice(200, "economy", 0, rule),
+    quoteEazairPrice(200, "economy", 1, rule),
+  );
+});

@@ -59,7 +59,7 @@ export function quoteEazairPrice(
 ): EazairQuote {
   const pct = Number(pricing.markup[cabin]) || 0;
   const perPerson = pct > 0 ? Math.round(net * (1 + pct / 100)) : net;
-  const total = perPerson * travellers;
+  const total = perPerson * Math.max(1, travellers);
   const { isActive, discountType, discountValue } = pricing.discount;
   const discount =
     isActive && discountValue > 0

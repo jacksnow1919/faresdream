@@ -98,6 +98,7 @@ export const createBooking = createServerFn({ method: "POST" })
     };
     let fareProvider = data.fareProvider ?? null;
     let metaItineraryId: string | null = null;
+    let verificationRemarks: string | null = null;
     if (data.metaItineraryId) {
       const { FARE_GONE_ERROR, FARE_CHANGED_ERROR } = await import("./meta-lock-match");
       // The 20-minute re-check is enforced here, not only in the browser: a
@@ -109,6 +110,10 @@ export const createBooking = createServerFn({ method: "POST" })
       const check = await recheckSavedItinerary(data.metaItineraryId);
       if (check.status === "gone" || check.status === "missing") throw new Error(FARE_GONE_ERROR);
       if (check.status === "checked" && check.changed) throw new Error(FARE_CHANGED_ERROR);
+      if (check.status === "failed") {
+        verificationRemarks =
+          "EazAir fare: the live re-check at payment got no supplier answer. Confirm the fare with the supplier before any charge.";
+      }
 
       const { data: saved, error: savedError } = await supabaseAdmin
         .from("meta_itineraries")
@@ -172,7 +177,9 @@ export const createBooking = createServerFn({ method: "POST" })
         fare_provider: fareProvider,
         cabin_class: data.cabinClass ?? null,
         depart_date: trip.departDate,
-        meta_itinerary_id: metaItineraryId,
+        // Only EazAir bookings write this column, so ordinary bookings keep
+        // working on a database where the gateway migration hasn't run yet.
+        ...(metaItineraryId ? { meta_itinerary_id: metaItineraryId } : {}),
         total_price: totalPrice,
         currency,
         utm_source: data.utmSource || null,
@@ -180,6 +187,7 @@ export const createBooking = createServerFn({ method: "POST" })
         promo_code: promoCode,
         promo_discount: promoDiscount,
         verification_status: "pending",
+        ...(verificationRemarks ? { verification_remarks: verificationRemarks } : {}),
       })
 
       .select("id")
