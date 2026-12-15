@@ -32,8 +32,8 @@ import { breadcrumbLd, faqLd, jsonLdScript } from "@/lib/structured-data";
  */
 
 const PATH = "/flights/united-states-to-nigeria";
-const lagos = destinationFares.lagos!;
-const abuja = destinationFares.abuja!;
+const lagos = destinationFares["lagos"]!;
+const abuja = destinationFares["abuja"]!;
 
 const toGuideRows = (city: string, rows: typeof lagos.rows): GuideRouteRow[] =>
   rows.map((r) => ({
@@ -355,9 +355,9 @@ function UsToNigeriaPage() {
               <ShieldAlert className="size-4 text-gold" aria-hidden="true" /> Related pages
             </p>
             <ul className="mt-3 space-y-2 text-sm">
-              <li><Link to="/destinations/lagos" className="text-primary hover:underline">Cheap flights to Lagos</Link></li>
-              <li><Link to="/destinations/abuja" className="text-primary hover:underline">Cheap flights to Abuja</Link></li>
-              <li><Link to="/destinations/accra" className="text-primary hover:underline">Cheap flights to Accra, Ghana</Link></li>
+              <li><Link to="/destinations/$slug" params={{ slug: "lagos" }} className="text-primary hover:underline">Cheap flights to Lagos</Link></li>
+              <li><Link to="/destinations/$slug" params={{ slug: "abuja" }} className="text-primary hover:underline">Cheap flights to Abuja</Link></li>
+              <li><Link to="/destinations/$slug" params={{ slug: "accra" }} className="text-primary hover:underline">Cheap flights to Accra, Ghana</Link></li>
               <li><Link to="/flights" className="text-primary hover:underline">All flight routes</Link></li>
             </ul>
           </Card>
