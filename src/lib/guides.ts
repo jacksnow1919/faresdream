@@ -14,6 +14,11 @@ import { indiaGuide } from "@/lib/guides-india";
 import { philippinesGuide } from "@/lib/guides-philippines";
 import { dubaiGuide } from "@/lib/guides-dubai";
 import { parisGuide } from "@/lib/guides-paris";
+import { londonGuide } from "@/lib/guides-london";
+import { tokyoGuide } from "@/lib/guides-tokyo";
+import { singaporeGuide } from "@/lib/guides-singapore";
+import { istanbulGuide } from "@/lib/guides-istanbul";
+import { romeGuide } from "@/lib/guides-rome";
 
 export type GuideSource = { label: string; url: string; checked: string };
 export type GuideRouteRow = {
@@ -52,7 +57,7 @@ export type Guide = {
     caption: string;
     rows: GuideRouteRow[];
     note: string;
-    /** Header for the `typical` column (default "Typical fare"). */
+    /** Header for the "typical" column (default "Typical fare"). */
     typicalLabel?: string;
   };
   sections: GuideSection[];
@@ -61,7 +66,17 @@ export type Guide = {
   related: { label: string; href: string }[];
 };
 
-const internationalGuides: Guide[] = [indiaGuide, philippinesGuide, dubaiGuide, parisGuide];
+const internationalGuides: Guide[] = [
+  indiaGuide,
+  philippinesGuide,
+  dubaiGuide,
+  parisGuide,
+  londonGuide,
+  tokyoGuide,
+  singaporeGuide,
+  istanbulGuide,
+  romeGuide,
+];
 
 /** USA guides first: the US is the main market. */
 export const guides: Guide[] = [...usaGuides, miamiGuide, puertoRicoGuide, cancunGuide, ...batch4Guides, ...batch5Guides, ...batch6Guides, ...internationalGuides];
