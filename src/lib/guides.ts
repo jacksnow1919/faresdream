@@ -19,6 +19,21 @@ import { tokyoGuide } from "@/lib/guides-tokyo";
 import { singaporeGuide } from "@/lib/guides-singapore";
 import { istanbulGuide } from "@/lib/guides-istanbul";
 import { romeGuide } from "@/lib/guides-rome";
+import { mexicoCityGuide } from "@/lib/guides-mexico-city";
+import { puntaCanaGuide } from "@/lib/guides-punta-cana";
+import { athensGuide } from "@/lib/guides-athens";
+import { lisbonGuide } from "@/lib/guides-lisbon";
+import { telAvivGuide } from "@/lib/guides-tel-aviv";
+import { cairoGuide } from "@/lib/guides-cairo";
+// New guides - December 2026
+import { montegoBayGuide } from "@/lib/guides-montego-bay";
+import { costaRicaGuide } from "@/lib/guides-costa-rica";
+import { vietnamGuide } from "@/lib/guides-vietnam";
+import { kenyaGuide } from "@/lib/guides-kenya";
+import { jordanGuide } from "@/lib/guides-jordan";
+import { guatemalaGuide } from "@/lib/guides-guatemala";
+import { qatarGuide } from "@/lib/guides-qatar";
+import { ethiopiaGuide } from "@/lib/guides-ethiopia";
 
 export type GuideSource = { label: string; url: string; checked: string };
 export type GuideRouteRow = {
@@ -50,7 +65,7 @@ export type Guide = {
   author: string;
   /** Optional short "About the author" box shown under the guide. */
   authorBio?: string;
-  /** The 2–3 sentence direct answer shown in a box at the top. */
+  /** The 2-3 sentence direct answer shown in a box at the top. */
   answer: string;
   keyFacts: string[];
   table?: {
@@ -76,6 +91,21 @@ const internationalGuides: Guide[] = [
   singaporeGuide,
   istanbulGuide,
   romeGuide,
+  mexicoCityGuide,
+  puntaCanaGuide,
+  athensGuide,
+  lisbonGuide,
+  telAvivGuide,
+  cairoGuide,
+  // New international guides - December 2026
+  montegoBayGuide,
+  costaRicaGuide,
+  vietnamGuide,
+  kenyaGuide,
+  jordanGuide,
+  guatemalaGuide,
+  qatarGuide,
+  ethiopiaGuide,
 ];
 
 /** USA guides first: the US is the main market. */
