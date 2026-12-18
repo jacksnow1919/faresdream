@@ -110,6 +110,6 @@ const internationalGuides: Guide[] = [
 ];
 
 /** USA guides first: the US is the main market. */
-export const guides: Guide[] = [...usaGuides, miamiGuide, puertoRicoGuide, cancunGuide, ...batch4Guides, ...batch5Guides, ...batch6Guides, ...internationalGuides];
+export const guides: Guide[] = [...usaGuides, miamiGuide, puertoRicoGuide, cancunGuide, ...batch4Guides, ...batch5Guides, ...batch6Guides, ...internationalGuides, ...batch7Guides];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
