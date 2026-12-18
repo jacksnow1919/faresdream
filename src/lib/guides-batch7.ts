@@ -137,7 +137,7 @@ export const batch7Guides: Guide[] = [
       { q: "How long is the flight to Thailand from the USA?", a: "Total travel time is 18–24 hours depending on your connection. There are no nonstop flights from the US to Thailand." },
       { q: "When is the best time to visit Thailand?", a: "November–February offers the best weather (dry and cool). But May–October is cheaper and still enjoyable—afternoon rain showers usually clear quickly." },
     ],
-    related: ["cheapest-time-to-fly-to-singapore-from-usa", "cheapest-time-to-fly-to-vietnam-from-usa", "cheapest-time-to-fly-to-tokyo-from-usa"],
+    related: [{ label: "Cheapest time to fly to Singapore", href: "/guides/cheapest-time-to-fly-to-singapore-from-usa" }, { label: "Cheapest time to fly to Vietnam", href: "/guides/cheapest-time-to-fly-to-vietnam-from-usa" }, { label: "Cheapest time to fly to Tokyo", href: "/guides/cheapest-time-to-fly-to-tokyo-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
   {
@@ -235,7 +235,7 @@ export const batch7Guides: Guide[] = [
       { q: "How much does a flight to Bali cost from the USA?", a: "Round-trip economy from the West Coast typically costs $950–$1,250; from the East Coast $1,280–$1,580." },
       { q: "How long is the flight to Bali from the USA?", a: "Total travel time is 20–26 hours including connections. There are no nonstop flights." },
     ],
-    related: ["cheapest-time-to-fly-to-singapore-from-usa", "cheapest-time-to-fly-to-thailand-from-usa"],
+    related: [{ label: "Cheapest time to fly to Singapore", href: "/guides/cheapest-time-to-fly-to-singapore-from-usa" }, { label: "Cheapest time to fly to Thailand", href: "/guides/cheapest-time-to-fly-to-thailand-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
   {
@@ -343,7 +343,7 @@ export const batch7Guides: Guide[] = [
       { q: "How much does a flight to Barcelona cost?", a: "Round-trip economy from New York typically costs $450–$750; from Los Angeles $620–$920. Summer fares can exceed $1,000." },
       { q: "Are there nonstop flights to Barcelona from the USA?", a: "Yes—from New York JFK, Newark, and sometimes Philadelphia. West Coast requires a connection." },
     ],
-    related: ["cheapest-time-to-fly-to-lisbon-from-usa", "cheapest-time-to-fly-to-rome-from-usa", "cheapest-time-to-fly-to-paris-from-usa"],
+    related: [{ label: "Cheapest time to fly to Lisbon", href: "/guides/cheapest-time-to-fly-to-lisbon-from-usa" }, { label: "Cheapest time to fly to Rome", href: "/guides/cheapest-time-to-fly-to-rome-from-usa" }, { label: "Cheapest time to fly to Paris", href: "/guides/cheapest-time-to-fly-to-paris-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
   {
@@ -447,7 +447,7 @@ export const batch7Guides: Guide[] = [
       { q: "How much does a flight to Amsterdam cost?", a: "Round-trip economy from New York typically costs $420–$650; from Los Angeles $580–$810." },
       { q: "When is tulip season in Amsterdam?", a: "Mid-March to mid-May, with peak bloom usually in mid-April. This is the most expensive time to fly." },
     ],
-    related: ["cheapest-time-to-fly-to-london-from-usa", "cheapest-time-to-fly-to-paris-from-usa"],
+    related: [{ label: "Cheapest time to fly to London", href: "/guides/cheapest-time-to-fly-to-london-from-usa" }, { label: "Cheapest time to fly to Paris", href: "/guides/cheapest-time-to-fly-to-paris-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
   {
@@ -553,7 +553,7 @@ export const batch7Guides: Guide[] = [
       { q: "How much does a flight to Seoul cost?", a: "Round-trip economy from the West Coast typically costs $720–$950; from New York $890–$1,090." },
       { q: "When is cherry blossom season in Seoul?", a: "Late March to mid-April, with peak bloom usually in early April. This is the most expensive time to fly." },
     ],
-    related: ["cheapest-time-to-fly-to-tokyo-from-usa", "cheapest-time-to-fly-to-singapore-from-usa"],
+    related: [{ label: "Cheapest time to fly to Tokyo", href: "/guides/cheapest-time-to-fly-to-tokyo-from-usa" }, { label: "Cheapest time to fly to Singapore", href: "/guides/cheapest-time-to-fly-to-singapore-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
   {
@@ -649,7 +649,7 @@ export const batch7Guides: Guide[] = [
       { q: "How much does a flight to Hong Kong cost?", a: "Round-trip economy from San Francisco typically costs $780–$1,010; from New York $920–$1,150." },
       { q: "When is Chinese New Year and how does it affect fares?", a: "Chinese New Year falls between late January and mid-February (varies yearly). Fares spike 1 week before through 1 week after." },
     ],
-    related: ["cheapest-time-to-fly-to-singapore-from-usa", "cheapest-time-to-fly-to-tokyo-from-usa"],
+    related: [{ label: "Cheapest time to fly to Singapore", href: "/guides/cheapest-time-to-fly-to-singapore-from-usa" }, { label: "Cheapest time to fly to Tokyo", href: "/guides/cheapest-time-to-fly-to-tokyo-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
   {
@@ -745,7 +745,7 @@ export const batch7Guides: Guide[] = [
       { q: "How much does a flight to Sydney cost?", a: "Round-trip economy from Los Angeles typically costs $980–$1,250; from New York $1,210–$1,480." },
       { q: "How long is the flight to Sydney from the USA?", a: "15–17 hours nonstop from the West Coast, or 20+ hours with connections from the East Coast." },
     ],
-    related: ["cheapest-time-to-fly-to-tokyo-from-usa", "cheapest-time-to-fly-to-singapore-from-usa"],
+    related: [{ label: "Cheapest time to fly to Tokyo", href: "/guides/cheapest-time-to-fly-to-tokyo-from-usa" }, { label: "Cheapest time to fly to Singapore", href: "/guides/cheapest-time-to-fly-to-singapore-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
   {
@@ -858,7 +858,7 @@ export const batch7Guides: Guide[] = [
       { q: "How much does a flight to Dublin cost?", a: "Round-trip economy from Boston typically costs $390–$620; from Los Angeles $590–$820." },
       { q: "What is US preclearance in Dublin?", a: "You clear US immigration in Dublin before your flight. When you land in the US, you arrive as a domestic passenger with no immigration lines." },
     ],
-    related: ["cheapest-time-to-fly-to-london-from-usa", "cheapest-time-to-fly-to-amsterdam-from-usa"],
+    related: [{ label: "Cheapest time to fly to London", href: "/guides/cheapest-time-to-fly-to-london-from-usa" }, { label: "Cheapest time to fly to Amsterdam", href: "/guides/cheapest-time-to-fly-to-amsterdam-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
   {
@@ -970,7 +970,7 @@ export const batch7Guides: Guide[] = [
       { q: "What is the free Iceland stopover?", a: "Icelandair lets you stop in Iceland for up to 7 days at no extra airfare when flying between North America and Europe." },
       { q: "When can you see the Northern Lights in Iceland?", a: "September through March, with peak viewing December–February when nights are longest." },
     ],
-    related: ["cheapest-time-to-fly-to-london-from-usa", "cheapest-time-to-fly-to-dublin-from-usa"],
+    related: [{ label: "Cheapest time to fly to London", href: "/guides/cheapest-time-to-fly-to-london-from-usa" }, { label: "Cheapest time to fly to Dublin", href: "/guides/cheapest-time-to-fly-to-dublin-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
   {
@@ -1081,7 +1081,7 @@ export const batch7Guides: Guide[] = [
       { q: "Are there nonstop flights to Morocco from the USA?", a: "Royal Air Maroc flies nonstop from New York JFK and Miami to Casablanca. All Marrakech flights require a connection." },
       { q: "What is the best time to visit Morocco?", a: "March–April and October–November have the best weather—warm but not too hot. Summer is cheap but very hot, especially inland." },
     ],
-    related: ["cheapest-time-to-fly-to-lisbon-from-usa", "cheapest-time-to-fly-to-cairo-from-usa"],
+    related: [{ label: "Cheapest time to fly to Lisbon", href: "/guides/cheapest-time-to-fly-to-lisbon-from-usa" }, { label: "Cheapest time to fly to Cairo", href: "/guides/cheapest-time-to-fly-to-cairo-from-usa" }],
     sources: [{ label: "Fare patterns analysis", url: "", checked }],
   },
 ];
