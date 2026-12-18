@@ -145,6 +145,30 @@ export const airlines: Airline[] = [
     review: "Nonstop to Manila from Los Angeles, San Francisco, New York, Seattle, Chicago and Honolulu.",
     fromPrice: 0,
   },
+  {
+    slug: "ana",
+    name: "ANA (All Nippon Airways)",
+    code: "NH",
+    cabin: "THE Room · Business Class",
+    seat: "Private suite with closing door, fully flat bed, 24\" 4K screen",
+    baggage: "2 × 32 kg checked · 2 cabin bags, 10 kg total",
+    lounge: "ANA Lounge & ANA Suite Lounge, Tokyo",
+    rating: 4.8,
+    review: "THE Room rivals the best in the sky: a private suite with direct aisle access and Japanese hospitality.",
+    fromPrice: 0,
+  },
+  {
+    slug: "delta",
+    name: "Delta Air Lines",
+    code: "DL",
+    cabin: "Delta One Suite · Business Class",
+    seat: "Private suite with closing door, fully flat bed, direct aisle access",
+    baggage: "2 × 32 kg checked · 1 cabin bag + personal item",
+    lounge: "Delta One Lounge: JFK, LAX, Boston, Seattle",
+    rating: 4.6,
+    review: "The Delta One Suite brings a closing door to US airlines—direct aisle access and lie-flat beds on all long-haul routes.",
+    fromPrice: 0,
+  },
 ];
 
 export type RouteInfo = {

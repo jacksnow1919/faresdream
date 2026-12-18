@@ -113,6 +113,7 @@ const suites: Suite[] = [
   },
   {
     airline: "ANA",
+    slug: "ana",
     code: "NH",
     product: "The Room",
     cabin: "Business",
@@ -125,6 +126,7 @@ const suites: Suite[] = [
   },
   {
     airline: "Delta",
+    slug: "delta",
     code: "DL",
     product: "One Suite",
     cabin: "Business",

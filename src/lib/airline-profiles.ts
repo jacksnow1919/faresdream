@@ -385,4 +385,57 @@ export const airlineProfiles: Record<string, AirlineProfile> = {
     about:
       "Philippine Airlines, founded in 1941, is the national airline of the Philippines and the oldest commercial airline still operating in Asia. Its hub is Manila (MNL), with a second hub in Cebu. In 1946 it became the first Asian airline to fly across the Pacific.",
   },
+  ana: {
+    logo: "/airlines/NH.svg",
+    tagline: "Japan's largest airline — THE Room business class to Tokyo",
+    cabins: {
+      economy:
+        "Economy on US–Japan flights includes meals, drinks and seatback entertainment. Economy Basic fares have fewer perks; Flex and Value include 2 checked bags.",
+      premium:
+        "Premium Economy has wider seats with more legroom and upgraded meals. Available on most US routes.",
+      business:
+        "THE Room is ANA's flagship business class on the 777-300ER: 64 private suites with closing doors, fully flat beds and 24-inch 4K screens in a 1-2-1 layout. Not all 777s have it yet.",
+      first:
+        "THE Suite first class has 8 private suites with 43-inch screens and lie-flat beds, only on select 777-300ER aircraft.",
+    },
+    network: [
+      { region: "Japan", cities: [{ city: "Tokyo", slug: "tokyo" }, { city: "Osaka" }, { city: "Nagoya" }, { city: "Okinawa" }, { city: "Sapporo" }, { city: "Fukuoka" }] },
+      { region: "Asia", cities: [{ city: "Singapore", slug: "singapore" }, { city: "Bangkok" }, { city: "Manila", slug: "manila" }, { city: "Kuala Lumpur" }, { city: "Jakarta" }, { city: "Delhi", slug: "delhi" }, { city: "Mumbai", slug: "mumbai" }] },
+      { region: "Pacific", cities: [{ city: "Sydney" }, { city: "Honolulu" }] },
+    ],
+    highlights: [
+      { title: "THE Room", text: "Private business suite with door and 24-inch 4K screen on the 777-300ER" },
+      { title: "Star Alliance", text: "Earn and redeem United, Lufthansa and other Star Alliance miles" },
+      { title: "Tokyo hub", text: "Haneda is 30 minutes from central Tokyo—faster than most Asian hubs" },
+    ],
+    about:
+      "ANA (All Nippon Airways) is Japan's largest airline, founded in 1952. It has been a Star Alliance member since 1999 and operates a joint venture with United Airlines on transpacific routes. ANA flies to more than 90 destinations worldwide.",
+  },
+  delta: {
+    logo: "/airlines/DL.svg",
+    tagline: "America's largest international airline — Delta One Suite to 6 continents",
+    cabins: {
+      economy:
+        "Main Cabin includes meals on long-haul flights, seatback entertainment and free messaging on most aircraft. Basic Economy has more restrictions.",
+      premium:
+        "Delta Comfort+ has extra legroom and priority boarding. Premium Select is a separate cabin with wider seats and enhanced meals.",
+      business:
+        "Delta One includes lie-flat seats on all long-haul routes. The Delta One Suite on A350 and A330-900neo adds a closing door for privacy.",
+      first:
+        "Domestic First Class is available on some international connections. International long-haul is served by Delta One.",
+    },
+    network: [
+      { region: "Europe", cities: [{ city: "London", slug: "london" }, { city: "Paris", slug: "paris" }, { city: "Amsterdam" }, { city: "Rome", slug: "rome" }, { city: "Frankfurt" }, { city: "Barcelona" }, { city: "Dublin" }, { city: "Athens", slug: "athens" }] },
+      { region: "Asia & Pacific", cities: [{ city: "Tokyo", slug: "tokyo" }, { city: "Seoul" }, { city: "Shanghai" }, { city: "Sydney" }] },
+      { region: "Latin America", cities: [{ city: "Mexico City" }, { city: "São Paulo" }, { city: "Buenos Aires" }, { city: "Bogotá" }, { city: "Lima" }] },
+      { region: "Africa & Middle East", cities: [{ city: "Johannesburg" }, { city: "Tel Aviv", slug: "tel-aviv" }, { city: "Lagos", slug: "lagos" }, { city: "Accra", slug: "accra" }] },
+    ],
+    highlights: [
+      { title: "Delta One Suite", text: "Private suite with closing door on A350 and A330-900neo" },
+      { title: "9 US hubs", text: "More nonstop international options than any US airline" },
+      { title: "SkyTeam", text: "Partners with Air France-KLM, Virgin Atlantic, Korean Air, LATAM and more" },
+    ],
+    about:
+      "Delta Air Lines is America's largest international carrier, founded in 1925 and headquartered in Atlanta. A founding member of SkyTeam, Delta operates about 5,500 flights daily to more than 300 destinations on 6 continents.",
+  },
 };

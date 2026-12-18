@@ -653,4 +653,140 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     ],
     sources: [],
   },
+  ana: {
+    checked: "2026-12-18",
+    hub: "Tokyo Haneda (HND) and Tokyo Narita (NRT)",
+    alliance: "Star Alliance",
+    summary:
+      "ANA (All Nippon Airways) is Japan's largest airline, flying nonstop from 8 US cities to Tokyo with connections throughout Asia. Business Class travelers fly THE Room on most 777-300ER routes — a private suite with a closing door.",
+    usAirports: [
+      { code: "LAX", city: "Los Angeles", note: "3 daily to Tokyo" },
+      { code: "JFK", city: "New York", note: "2 daily, Haneda only" },
+      { code: "SFO", city: "San Francisco", note: "2 daily" },
+      { code: "ORD", city: "Chicago", note: "2 daily" },
+      { code: "HNL", city: "Honolulu", note: "2 daily + seasonal" },
+      { code: "SEA", city: "Seattle", note: "1 daily" },
+      { code: "IAH", city: "Houston", note: "1 daily" },
+      { code: "IAD", city: "Washington Dulles", note: "1 daily" },
+    ],
+    usNote:
+      "All US flights go to Tokyo (Haneda or Narita). Connect there for destinations throughout Japan and Asia. Most flights now use Haneda, which is 30 minutes from central Tokyo.",
+    baggage: [
+      { fare: "First Class", checked: "3 bags, 32 kg (70 lb) each", cabin: "2 bags, 10 kg total" },
+      { fare: "Business Class", checked: "2 bags, 32 kg (70 lb) each", cabin: "2 bags, 10 kg total" },
+      { fare: "Premium Economy", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 bag + personal item, 10 kg total" },
+      { fare: "Economy (Flex/Value)", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 bag + personal item, 10 kg total" },
+      { fare: "Economy (Basic)", checked: "1 bag, 23 kg (50 lb)", cabin: "1 bag + personal item, 10 kg total" },
+    ],
+    baggageNote:
+      "Extra bag on US–Japan: $200. Personal item max 40×30×20 cm from July 2026. Booking by phone costs $25; online is free.",
+    tips: [
+      {
+        title: "Haneda vs Narita",
+        text: "Haneda (HND) is closer to central Tokyo—30 min vs 60+ min from Narita. Most US flights now use Haneda.",
+      },
+      {
+        title: "THE Room business class",
+        text: "ANA's 777-300ER has 'THE Room'—64 private suites with doors in a 1-2-1 layout. Not every 777 has it yet; check your aircraft type.",
+      },
+      {
+        title: "United partnership",
+        text: "ANA and United share a transpacific joint venture. You can book ANA flights with United miles and vice versa.",
+      },
+    ],
+    destinations: ["tokyo"],
+    extraFaqs: [
+      {
+        q: "Does ANA fly direct from the US to Japan?",
+        a: "Yes. ANA flies nonstop from Los Angeles, New York JFK, San Francisco, Chicago, Honolulu, Seattle, Houston and Washington Dulles to Tokyo.",
+      },
+      {
+        q: "What is ANA THE Room?",
+        a: "THE Room is ANA's business class suite on the Boeing 777-300ER: a private space with a closing door, direct aisle access, a 24-inch 4K screen and a fully flat bed, in a 1-2-1 layout.",
+      },
+      {
+        q: "How many bags can I check on ANA from the US?",
+        a: "Economy Flex/Value: 2 bags up to 23 kg each. Business: 2 bags up to 32 kg each. First: 3 bags up to 32 kg each. Economy Basic includes only 1 checked bag.",
+      },
+      {
+        q: "Can I use United miles on ANA?",
+        a: "Yes. ANA and United have a joint venture. You can book ANA flights with United MileagePlus miles through united.com.",
+      },
+    ],
+    sources: [
+      { label: "ANA: US flight schedule", url: "https://www.ana.co.jp/en/us/plan-book/fare-conditions/" },
+      { label: "ANA: baggage allowance", url: "https://www.ana.co.jp/en/us/plan-book/baggage/checked-baggage/" },
+      { label: "ANA: THE Room", url: "https://www.ana.co.jp/en/us/travel-information/international/inflight/guide/c/b777-300er_room/" },
+    ],
+  },
+  delta: {
+    checked: "2026-12-18",
+    hub: "Atlanta (ATL), Boston, Detroit, Los Angeles, Minneapolis/St. Paul, New York JFK & LGA, Salt Lake City, Seattle",
+    alliance: "SkyTeam (founding member)",
+    summary:
+      "Delta Air Lines is America's largest international carrier with 9 US hubs and Delta One Suites featuring closing doors on A350 and A330-900neo long-haul routes. Partners include Air France-KLM, Virgin Atlantic, Korean Air and LATAM.",
+    usAirports: [
+      { code: "ATL", city: "Atlanta", note: "Largest hub, most international routes" },
+      { code: "JFK", city: "New York JFK", note: "Transatlantic hub, Delta One Lounge" },
+      { code: "LAX", city: "Los Angeles", note: "Pacific hub, Delta One Lounge" },
+      { code: "SEA", city: "Seattle", note: "Asia gateway, Delta One Lounge" },
+      { code: "BOS", city: "Boston", note: "Transatlantic, Delta One Lounge" },
+      { code: "DTW", city: "Detroit", note: "Major international hub" },
+      { code: "MSP", city: "Minneapolis", note: "Upper Midwest hub" },
+      { code: "SLC", city: "Salt Lake City", note: "Western hub" },
+    ],
+    usNote:
+      "Delta flies long-haul international from all 9 hubs. JFK and Atlanta have the most transatlantic routes. Delta One Lounges are only at JFK, LAX, Boston and Seattle—not Atlanta.",
+    baggage: [
+      { fare: "Delta One", checked: "2 bags, 32 kg (70 lb) each", cabin: "1 bag + personal item" },
+      { fare: "Premium Select", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 bag + personal item" },
+      { fare: "Delta Comfort+", checked: "Per fare rules (Classic: 1 bag free)", cabin: "1 bag + personal item" },
+      { fare: "Main Cabin (Classic)", checked: "1 bag, 23 kg (50 lb)", cabin: "1 bag + personal item" },
+      { fare: "Basic Economy", checked: "No free bag on most routes", cabin: "1 personal item only" },
+    ],
+    baggageNote:
+      "Delta SkyMiles Amex cards give cardholder + up to 8 companions a free first checked bag. Silver–Diamond members get extra bags on international flights.",
+    tips: [
+      {
+        title: "Delta One Suite",
+        text: "A350-900 and A330-900neo have the Suite with a closing door. The 767-400ER has a newer seat but no door.",
+      },
+      {
+        title: "Delta One Lounge",
+        text: "Only 4 locations: JFK, LAX, Boston, Seattle. No lounge in Atlanta. From Jan 2027, Basic Business fares don't include lounge access.",
+      },
+      {
+        title: "Fare names changed",
+        text: "Delta now sells Main, Comfort+, Premium Select and Delta One, each as Basic, Classic or Extra. The old 'Main Cabin' name is out.",
+      },
+      {
+        title: "No change fees",
+        text: "Classic and Extra tickets (not Basic) have no change fees on flights starting in the US or Canada.",
+      },
+    ],
+    destinations: ["london", "paris", "tokyo"],
+    extraFaqs: [
+      {
+        q: "What is the Delta One Suite?",
+        a: "A private business class suite with a closing door, direct aisle access and a fully flat bed, available on the Airbus A350-900 and A330-900neo.",
+      },
+      {
+        q: "Does Delta fly to Africa?",
+        a: "Yes. Delta flies nonstop from Atlanta and JFK to Johannesburg, and from JFK to Dakar, Lagos and Accra (some seasonal).",
+      },
+      {
+        q: "Is a checked bag free on Delta international flights?",
+        a: "On Main Cabin Classic and higher, yes—1 bag up to 23 kg. Basic Economy does not include a free checked bag on most routes.",
+      },
+      {
+        q: "Does Delta have a lounge in Atlanta?",
+        a: "Delta has Sky Clubs in Atlanta but no Delta One Lounge there yet. The closest Delta One Lounges are JFK and Boston.",
+      },
+    ],
+    sources: [
+      { label: "Delta: baggage", url: "https://www.delta.com/us/en/baggage/overview" },
+      { label: "Delta: Delta One", url: "https://www.delta.com/us/en/delta-one/overview" },
+      { label: "Delta: fare classes", url: "https://www.delta.com/us/en/booking-information/fare-classes-background" },
+    ],
+  },
 };
