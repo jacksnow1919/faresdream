@@ -789,4 +789,197 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { label: "Delta: fare classes", url: "https://www.delta.com/us/en/booking-information/fare-classes-background" },
     ],
   },
+  "american-airlines": {
+    checked: "2026-12-18",
+    hub: "Dallas/Fort Worth (DFW), Charlotte, Chicago O'Hare, Los Angeles, Miami, New York JFK, Philadelphia, Phoenix, Washington DCA",
+    alliance: "oneworld (founding member)",
+    summary:
+      "American Airlines is the world's largest airline by fleet size with 10 US hubs. Flagship Suite with closing doors is available on 777-300ER and 787-9 aircraft on select long-haul routes.",
+    usAirports: [
+      { code: "DFW", city: "Dallas/Fort Worth", note: "Largest hub" },
+      { code: "CLT", city: "Charlotte", note: "East Coast hub" },
+      { code: "ORD", city: "Chicago O'Hare", note: "Midwest hub" },
+      { code: "LAX", city: "Los Angeles", note: "Pacific gateway" },
+      { code: "MIA", city: "Miami", note: "Latin America hub" },
+      { code: "JFK", city: "New York JFK", note: "Transatlantic hub" },
+      { code: "PHL", city: "Philadelphia", note: "Northeast hub" },
+      { code: "PHX", city: "Phoenix", note: "Western hub" },
+      { code: "DCA", city: "Washington Reagan", note: "Shuttle hub" },
+    ],
+    usNote:
+      "American's 777-300ER with Flagship Suite flies from Dallas, Los Angeles, Miami and New York JFK to London, Tokyo and select other destinations.",
+    baggage: [
+      { fare: "Flagship First/Business", checked: "3 bags, 32 kg (70 lb) each", cabin: "2 bags" },
+      { fare: "Premium Economy", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 carry-on + personal item" },
+      { fare: "Main Cabin", checked: "1 bag, 23 kg (50 lb)", cabin: "1 carry-on + personal item" },
+      { fare: "Basic Economy", checked: "No free bag", cabin: "1 personal item only" },
+    ],
+    baggageNote:
+      "AAdvantage credit card holders get first checked bag free on domestic American flights. Elite status includes additional bags.",
+    tips: [
+      { title: "Flagship Suite", text: "Only on 777-300ER and select 787-9 aircraft. Check the aircraft type before booking if you want the suite with door." },
+      { title: "Flagship Lounge", text: "Flagship Lounges are at JFK, LAX, Miami, Chicago, Dallas and Philadelphia. Access is for Flagship First/Business international travelers." },
+      { title: "oneworld status", text: "AAdvantage status earns oneworld status—Sapphire at Platinum, Emerald at Executive Platinum." },
+    ],
+    destinations: ["london", "tokyo", "paris"],
+    extraFaqs: [
+      { q: "What is American Airlines Flagship Suite?", a: "A private business class suite with a closing door, direct aisle access and a fully flat bed on the Boeing 777-300ER." },
+      { q: "Which American Airlines planes have Flagship Suite?", a: "Boeing 777-300ER has the full suite with door. Some 787-9 aircraft have an updated Flagship seat without the door." },
+      { q: "Is a checked bag free on American Airlines?", a: "Main Cabin includes 1 free checked bag on international flights. Basic Economy does not include any free checked bag." },
+    ],
+    sources: [
+      { label: "American: baggage", url: "https://www.aa.com/i18n/travel-info/baggage/baggage.jsp" },
+      { label: "American: Flagship", url: "https://www.aa.com/i18n/travel-info/experience/seats/flagship-business.jsp" },
+    ],
+  },
+  "united-airlines": {
+    checked: "2026-12-18",
+    hub: "Newark, Chicago O'Hare, Denver, Houston, Los Angeles, San Francisco, Washington Dulles",
+    alliance: "Star Alliance (founding member)",
+    summary:
+      "United Airlines has the largest international route network of any US carrier with 7 hubs. United Polaris business class features lie-flat seats and dedicated lounges with pre-flight dining.",
+    usAirports: [
+      { code: "EWR", city: "Newark", note: "Transatlantic hub" },
+      { code: "ORD", city: "Chicago O'Hare", note: "Global hub" },
+      { code: "DEN", city: "Denver", note: "Mountain West hub" },
+      { code: "IAH", city: "Houston", note: "Latin America gateway" },
+      { code: "LAX", city: "Los Angeles", note: "Pacific hub" },
+      { code: "SFO", city: "San Francisco", note: "Pacific hub" },
+      { code: "IAD", city: "Washington Dulles", note: "East Coast international" },
+    ],
+    usNote:
+      "United Polaris Lounges are at Newark, Chicago, Houston, Los Angeles, San Francisco and Washington Dulles.",
+    baggage: [
+      { fare: "United Polaris (Business)", checked: "2 bags, 32 kg (70 lb) each", cabin: "2 bags" },
+      { fare: "United Premium Plus", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 carry-on + personal item" },
+      { fare: "Economy", checked: "1 bag, 23 kg (50 lb) on intl", cabin: "1 carry-on + personal item" },
+      { fare: "Basic Economy", checked: "No free bag on most routes", cabin: "1 personal item only" },
+    ],
+    baggageNote:
+      "United credit card holders get first checked bag free. MileagePlus Premier members get additional bags.",
+    tips: [
+      { title: "Polaris Lounge dining", text: "Polaris Lounges have à la carte dining—a full meal before your flight so you can sleep on board." },
+      { title: "Star Alliance partners", text: "United miles can be redeemed on Lufthansa, ANA, Singapore Airlines and other Star Alliance carriers." },
+      { title: "No change fees", text: "United eliminated change fees on most tickets (not Basic Economy) for flights starting in the US." },
+    ],
+    destinations: ["london", "tokyo", "singapore"],
+    extraFaqs: [
+      { q: "What is United Polaris?", a: "United's international business class with lie-flat seats and dedicated Polaris Lounges with pre-flight dining." },
+      { q: "Where are United Polaris Lounges?", a: "Newark, Chicago O'Hare, Houston, Los Angeles, San Francisco, and Washington Dulles." },
+      { q: "Can I use United miles on partner airlines?", a: "Yes. United MileagePlus miles can be redeemed on all Star Alliance airlines." },
+    ],
+    sources: [
+      { label: "United: baggage", url: "https://www.united.com/en/us/baggage" },
+      { label: "United: Polaris", url: "https://www.united.com/en/us/fly/travel/inflight/united-polaris.html" },
+    ],
+  },
+  "southwest-airlines": {
+    checked: "2026-12-18",
+    hub: "No traditional hubs—focus cities: Dallas Love, Denver, Las Vegas, Chicago Midway, Phoenix, Baltimore",
+    alliance: "No alliance",
+    summary:
+      "Southwest Airlines is the only major US carrier that includes two free checked bags on every fare. Domestic-only network with no assigned seating and no first/business class.",
+    usAirports: [
+      { code: "DAL", city: "Dallas Love Field", note: "Headquarters" },
+      { code: "DEN", city: "Denver", note: "Largest focus city" },
+      { code: "LAS", city: "Las Vegas", note: "Major focus city" },
+      { code: "MDW", city: "Chicago Midway", note: "Midwest focus city" },
+      { code: "PHX", city: "Phoenix", note: "Western focus city" },
+      { code: "BWI", city: "Baltimore", note: "East Coast focus city" },
+    ],
+    usNote:
+      "Southwest does not fly internationally except to Mexico, Caribbean and Central America.",
+    baggage: [
+      { fare: "All fares", checked: "2 bags, 23 kg (50 lb) each FREE", cabin: "1 carry-on + 1 personal item" },
+    ],
+    baggageNote:
+      "Two free checked bags on every fare—no other major US airline offers this.",
+    tips: [
+      { title: "No assigned seats", text: "Southwest uses open seating. Check in exactly 24 hours before departure for the best boarding position." },
+      { title: "Companion Pass", text: "Earn 135,000 qualifying points in a year and a designated companion flies free for the rest of that year plus the next full year." },
+      { title: "No change fees", text: "All Southwest fares can be changed without a fee." },
+    ],
+    destinations: [],
+    extraFaqs: [
+      { q: "Does Southwest have business class?", a: "No. Southwest has an all-economy cabin with no first or business class." },
+      { q: "How many bags are free on Southwest?", a: "Two checked bags up to 50 lb each are free on every Southwest fare." },
+      { q: "Does Southwest fly internationally?", a: "Southwest flies to Mexico, the Caribbean and Central America, but not to Europe, Asia or Africa." },
+    ],
+    sources: [
+      { label: "Southwest: baggage", url: "https://www.southwest.com/help/baggage" },
+    ],
+  },
+  jetblue: {
+    checked: "2026-12-18",
+    hub: "New York JFK (focus city), Boston, Fort Lauderdale, Los Angeles, Orlando",
+    alliance: "No alliance",
+    summary:
+      "JetBlue Mint is one of the best transcontinental business class products in the US, featuring private suites with closing doors on A321LR aircraft. JetBlue also flies transatlantic to London and Paris.",
+    usAirports: [
+      { code: "JFK", city: "New York JFK", note: "Largest focus city" },
+      { code: "BOS", city: "Boston", note: "Major focus city" },
+      { code: "FLL", city: "Fort Lauderdale", note: "Florida hub" },
+      { code: "LAX", city: "Los Angeles", note: "West Coast Mint hub" },
+      { code: "MCO", city: "Orlando", note: "Florida focus city" },
+    ],
+    usNote:
+      "JetBlue Mint transatlantic flies from JFK and Boston to London Gatwick and Paris.",
+    baggage: [
+      { fare: "Mint", checked: "2 bags, 32 kg (70 lb) each", cabin: "1 carry-on + 1 personal item" },
+      { fare: "Blue Extra", checked: "1 bag, 23 kg (50 lb)", cabin: "1 carry-on + 1 personal item" },
+      { fare: "Blue Basic", checked: "No free bag", cabin: "1 personal item only" },
+    ],
+    baggageNote:
+      "JetBlue credit card holders get first checked bag free. Mosaic members get 2 free checked bags.",
+    tips: [
+      { title: "Mint Suite vs Mint Studio", text: "Mint Suite has a closing door. Mint Studio (front row) is larger but no door." },
+      { title: "Transatlantic Mint", text: "JetBlue flies Mint to London Gatwick and Paris from JFK and Boston—often cheaper than legacy carrier business class." },
+      { title: "Free Wi-Fi", text: "JetBlue includes free high-speed Wi-Fi on all flights." },
+    ],
+    destinations: ["london", "paris"],
+    extraFaqs: [
+      { q: "What is JetBlue Mint?", a: "JetBlue's business class with lie-flat seats and private suites with closing doors on A321LR aircraft." },
+      { q: "Does JetBlue fly to Europe?", a: "Yes. JetBlue Mint flies from New York JFK and Boston to London Gatwick and Paris CDG." },
+      { q: "Is Wi-Fi free on JetBlue?", a: "Yes. JetBlue includes free high-speed Wi-Fi on all flights." },
+    ],
+    sources: [
+      { label: "JetBlue: Mint", url: "https://www.jetblue.com/flying-with-us/mint" },
+    ],
+  },
+  "alaska-airlines": {
+    checked: "2026-12-18",
+    hub: "Seattle, Los Angeles, San Francisco, Portland, Anchorage",
+    alliance: "oneworld (joined 2021)",
+    summary:
+      "Alaska Airlines has the best mileage program for redeeming on partner airlines like Cathay Pacific, JAL, and Emirates. Strong West Coast network.",
+    usAirports: [
+      { code: "SEA", city: "Seattle", note: "Primary hub" },
+      { code: "LAX", city: "Los Angeles", note: "Major hub" },
+      { code: "SFO", city: "San Francisco", note: "Focus city" },
+      { code: "PDX", city: "Portland", note: "Focus city" },
+      { code: "ANC", city: "Anchorage", note: "Alaska hub" },
+    ],
+    usNote:
+      "Alaska doesn't fly long-haul international, but oneworld partnership means you can book partner flights with Alaska miles.",
+    baggage: [
+      { fare: "First Class", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 carry-on + 1 personal item" },
+      { fare: "Main/Saver", checked: "1 bag, 23 kg (50 lb)", cabin: "1 carry-on + 1 personal item" },
+    ],
+    baggageNote:
+      "Alaska credit card holders get first checked bag free plus a companion fare.",
+    tips: [
+      { title: "Mileage Plan partners", text: "Alaska miles can book Cathay Pacific business class to Asia, Emirates to Dubai, JAL to Japan—often better value than those airlines' own programs." },
+      { title: "Companion fare", text: "Alaska credit card gives an annual companion fare from $99 (plus taxes)." },
+      { title: "No lie-flat on Alaska", text: "Alaska First Class is recliner seats, not lie-flat beds. For lie-flat, book partner airlines with Alaska miles." },
+    ],
+    destinations: [],
+    extraFaqs: [
+      { q: "Does Alaska Airlines have lie-flat seats?", a: "No. Alaska First Class has recliner seats. For lie-flat, use Alaska miles to book partner airlines." },
+      { q: "Can I use Alaska miles on other airlines?", a: "Yes. Alaska Mileage Plan partners include all oneworld airlines plus Emirates." },
+      { q: "Does Alaska fly to Asia or Europe?", a: "Alaska doesn't fly long-haul. Use Alaska miles to book partners like Cathay Pacific or British Airways." },
+    ],
+    sources: [
+      { label: "Alaska: baggage", url: "https://www.alaskaair.com/content/travel-info/baggage/checked-bags" },
+    ],
+  },
 };

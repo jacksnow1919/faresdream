@@ -34,6 +34,7 @@ import { jordanGuide } from "@/lib/guides-jordan";
 import { guatemalaGuide } from "@/lib/guides-guatemala";
 import { qatarGuide } from "@/lib/guides-qatar";
 import { ethiopiaGuide } from "@/lib/guides-ethiopia";
+import { batch7Guides } from "@/lib/guides-batch7";
 
 export type GuideSource = { label: string; url: string; checked: string };
 export type GuideRouteRow = {
