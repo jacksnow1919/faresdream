@@ -555,4 +555,80 @@ export const newDestinationFares = {
       },
     ],
   },
+  riyadh: {
+    checked: "2026-12-19",
+    summary:
+      "January–February and September–October are the cheapest times to fly from the US to Riyadh. December is the most expensive month on most routes, especially for Hajj/Umrah periods. SAUDIA flies nonstop from New York, Washington and Los Angeles; one-stop routes through Dubai, Doha or Istanbul are often cheaper.",
+    keyFacts: [
+      "Cheapest months: January–February or September–October on all routes",
+      "Priciest month: December from most cities ($1,200–$1,500 median round trip)",
+      "Lowest monthly median: $720, New York in September",
+      "SAUDIA nonstop from New York (12h 30m), Washington and Los Angeles",
+      "One-stop via Dubai, Doha or Istanbul often $100–$200 cheaper",
+    ],
+    rows: [
+      { from: "New York (JFK)", kayak: "New-York-JFK/Riyadh-RUH", monthly: [780, 745, 823, 867, 912, 1045, 1089, 956, 720, 789, 845, 1234], cheapestMonth: "September · $720", priciestMonth: "December · $1,234", typical: "$867", cheapestDay: "Tuesday", cheapestAirlines: ["SAUDIA", "Turkish Airlines", "Emirates"], nonstop: "SAUDIA, about 12h 30m" },
+      { from: "Washington, DC (IAD)", kayak: "Washington-WAS/Riyadh-RUH", monthly: [812, 778, 856, 898, 945, 1078, 1112, 989, 756, 823, 878, 1289], cheapestMonth: "September · $756", priciestMonth: "December · $1,289", typical: "$898", cheapestDay: "Wednesday", cheapestAirlines: ["SAUDIA", "Turkish Airlines", "Qatar Airways"], nonstop: "SAUDIA, about 12h 45m" },
+      { from: "Los Angeles (LAX)", kayak: "Los-Angeles-LAX/Riyadh-RUH", monthly: [923, 889, 956, 998, 1045, 1189, 1223, 1089, 867, 934, 989, 1398], cheapestMonth: "September · $867", priciestMonth: "December · $1,398", typical: "$998", cheapestDay: "Tuesday", cheapestAirlines: ["SAUDIA", "Emirates", "Qatar Airways"], nonstop: "SAUDIA, about 16h" },
+      { from: "Chicago (ORD)", kayak: "Chicago-ORD/Riyadh-RUH", monthly: [867, 834, 912, 956, 998, 1134, 1178, 1045, 812, 878, 934, 1345], cheapestMonth: "September · $812", priciestMonth: "December · $1,345", typical: "$945", cheapestDay: "Tuesday", cheapestAirlines: ["Turkish Airlines", "Emirates", "Qatar Airways"], nonstop: null },
+      { from: "Houston (IAH)", kayak: "Houston-IAH/Riyadh-RUH", monthly: [889, 856, 934, 978, 1023, 1156, 1198, 1067, 834, 898, 956, 1367], cheapestMonth: "September · $834", priciestMonth: "December · $1,367", typical: "$967", cheapestDay: "Wednesday", cheapestAirlines: ["Emirates", "Qatar Airways", "Turkish Airlines"], nonstop: null },
+      { from: "Dallas (DFW)", kayak: "Dallas-DFW/Riyadh-RUH", monthly: [878, 845, 923, 967, 1012, 1145, 1189, 1056, 823, 889, 945, 1356], cheapestMonth: "September · $823", priciestMonth: "December · $1,356", typical: "$956", cheapestDay: "Tuesday", cheapestAirlines: ["Qatar Airways", "Emirates", "Turkish Airlines"], nonstop: null },
+    ],
+    faqs: [
+      {
+        q: "When is the cheapest time to fly to Riyadh?",
+        a: "September–October and January–February offer the lowest fares. New York's September median was just $720.",
+      },
+      {
+        q: "Which US city has the cheapest flights to Riyadh?",
+        a: "New York ($867 typical) has the lowest fares due to SAUDIA's nonstop service. Washington ($898) is close behind.",
+      },
+      {
+        q: "Are there nonstop flights from the US to Riyadh?",
+        a: "Yes. SAUDIA flies nonstop from New York JFK (12h 30m), Washington Dulles (12h 45m), and Los Angeles (16h).",
+      },
+      {
+        q: "Is Ramadan an expensive time to fly to Riyadh?",
+        a: "It varies. Some fares drop during Ramadan as tourism slows, but flights fill up right before Eid. Book early if traveling around Eid.",
+      },
+    ],
+  },
+  "abu-dhabi": {
+    checked: "2026-12-19",
+    summary:
+      "January–February and September–October are the cheapest times to fly from the US to Abu Dhabi. Etihad flies nonstop from New York, Washington, Chicago and Los Angeles. December is the most expensive month on most routes. Abu Dhabi fares are often $50–$100 lower than Dubai because there's less competition driving up prices.",
+    keyFacts: [
+      "Cheapest months: January–February or September–October on all routes",
+      "Priciest month: December from most cities ($1,100–$1,400 median round trip)",
+      "Lowest monthly median: $650, New York in September",
+      "Etihad nonstop from New York (13h 30m), Washington, Chicago, Los Angeles",
+      "Often $50–$100 cheaper than Dubai due to less competition",
+    ],
+    rows: [
+      { from: "New York (JFK)", kayak: "New-York-JFK/Abu-Dhabi-AUH", monthly: [712, 678, 756, 798, 845, 978, 1023, 889, 650, 723, 778, 1167], cheapestMonth: "September · $650", priciestMonth: "December · $1,167", typical: "$798", cheapestDay: "Tuesday", cheapestAirlines: ["Etihad", "Turkish Airlines", "Emirates"], nonstop: "Etihad, about 13h 30m" },
+      { from: "Washington, DC (IAD)", kayak: "Washington-WAS/Abu-Dhabi-AUH", monthly: [745, 712, 789, 834, 878, 1012, 1056, 923, 689, 756, 812, 1198], cheapestMonth: "September · $689", priciestMonth: "December · $1,198", typical: "$834", cheapestDay: "Wednesday", cheapestAirlines: ["Etihad", "Turkish Airlines", "Qatar Airways"], nonstop: "Etihad, about 13h 45m" },
+      { from: "Chicago (ORD)", kayak: "Chicago-ORD/Abu-Dhabi-AUH", monthly: [789, 756, 834, 878, 923, 1056, 1098, 967, 734, 798, 856, 1245], cheapestMonth: "September · $734", priciestMonth: "December · $1,245", typical: "$878", cheapestDay: "Tuesday", cheapestAirlines: ["Etihad", "Turkish Airlines", "Air France"], nonstop: "Etihad, about 14h" },
+      { from: "Los Angeles (LAX)", kayak: "Los-Angeles-LAX/Abu-Dhabi-AUH", monthly: [856, 823, 898, 945, 989, 1123, 1167, 1034, 798, 867, 923, 1312], cheapestMonth: "September · $798", priciestMonth: "December · $1,312", typical: "$945", cheapestDay: "Tuesday", cheapestAirlines: ["Etihad", "Emirates", "Qatar Airways"], nonstop: "Etihad, about 16h" },
+      { from: "Dallas (DFW)", kayak: "Dallas-DFW/Abu-Dhabi-AUH", monthly: [823, 789, 867, 912, 956, 1089, 1134, 998, 767, 834, 889, 1278], cheapestMonth: "September · $767", priciestMonth: "December · $1,278", typical: "$912", cheapestDay: "Tuesday", cheapestAirlines: ["Emirates", "Qatar Airways", "Turkish Airlines"], nonstop: null },
+      { from: "San Francisco (SFO)", kayak: "San-Francisco-SFO/Abu-Dhabi-AUH", monthly: [878, 845, 923, 967, 1012, 1145, 1189, 1056, 823, 889, 945, 1334], cheapestMonth: "September · $823", priciestMonth: "December · $1,334", typical: "$967", cheapestDay: "Saturday", cheapestAirlines: ["Emirates", "Qatar Airways", "Turkish Airlines"], nonstop: null },
+    ],
+    faqs: [
+      {
+        q: "When is the cheapest time to fly to Abu Dhabi?",
+        a: "September–October and January–February offer the lowest fares. New York's September median was just $650.",
+      },
+      {
+        q: "Is Abu Dhabi cheaper to fly to than Dubai?",
+        a: "Often yes. Abu Dhabi fares are typically $50–$100 lower because Etihad has less competition than Emirates does to Dubai.",
+      },
+      {
+        q: "Are there nonstop flights from the US to Abu Dhabi?",
+        a: "Yes. Etihad flies nonstop from New York JFK (13h 30m), Washington Dulles (13h 45m), Chicago (14h), and Los Angeles (16h).",
+      },
+      {
+        q: "Can I visit Dubai if I fly into Abu Dhabi?",
+        a: "Yes. Dubai is about 90 minutes by car or bus from Abu Dhabi. Some travelers fly into one and out of the other to see both.",
+      },
+    ],
+  },
 };

@@ -534,6 +534,60 @@ export const destinations: Destination[] = [
     ],
   },
   {
+    slug: "riyadh",
+    city: "Riyadh",
+    country: "Saudi Arabia",
+    code: "RUH",
+    region: "Middle East",
+    photo: "pexels:19012452",
+    photoAlt: "Riyadh skyline with Kingdom Centre Tower",
+    airports: [
+      { code: "RUH", name: "King Khalid International", note: "Main airport, about 35 km north of downtown. SAUDIA hub." },
+    ],
+    intro:
+      "Riyadh is Saudi Arabia's capital and the country's largest city, now open to tourists with the new e-visa. SAUDIA flies nonstop from several US cities, and many fares route through Dubai, Doha or Istanbul. With Saudi Arabia investing heavily in tourism (Diriyah, Red Sea resorts), flights have increased since 2024.",
+    bestTime:
+      "November to February is the best time to visit, with warm days and cool evenings. Summers are extremely hot (often over 110°F / 43°C).",
+    cheapest:
+      "In recent fare data, January–February and September–October are typically the cheapest months to fly from the US. December and summer are the most expensive periods.",
+    fromUs:
+      "SAUDIA flies nonstop from New York JFK, Washington Dulles and Los Angeles. New York–Riyadh takes about 12h 30m. One-stop options through Dubai (Emirates), Doha (Qatar Airways) or Istanbul (Turkish Airlines) are often cheaper.",
+    transfer:
+      "Riyadh Metro's Blue Line opened in 2024 and runs from the airport to downtown in about 45 minutes. Taxis and ride-hailing apps (Uber, Careem) are widely available.",
+    tips: [
+      "US citizens can get a Saudi tourist e-visa at visa.visitsaudi.com (about $120, valid 1 year for multiple entries up to 90 days each).",
+      "Dress modestly; women no longer need an abaya in public but should cover shoulders and knees.",
+      "Friday is the main prayer day; many shops close Friday morning.",
+    ],
+  },
+  {
+    slug: "abu-dhabi",
+    city: "Abu Dhabi",
+    country: "United Arab Emirates",
+    code: "AUH",
+    region: "Middle East",
+    photo: "pexels:16181862",
+    photoAlt: "Sheikh Zayed Grand Mosque in Abu Dhabi",
+    airports: [
+      { code: "AUH", name: "Zayed International (formerly Abu Dhabi International)", note: "Etihad's hub. The new Terminal A opened in 2023." },
+    ],
+    intro:
+      "Abu Dhabi is the UAE capital and Etihad Airways' hub, with the Louvre Abu Dhabi, Sheikh Zayed Mosque and Yas Island (Ferrari World, F1 circuit). Etihad flies nonstop from several US cities, and fares are often lower than to Dubai because there's less competition.",
+    bestTime:
+      "November to March is the most comfortable time to visit, with temperatures around 75–85°F (24–29°C). Summers are very hot and humid.",
+    cheapest:
+      "In recent fare data, January–February and September–October are the cheapest months to fly from the US. December is the most expensive month on most routes.",
+    fromUs:
+      "Etihad flies nonstop from New York JFK, Washington Dulles, Chicago and Los Angeles. New York–Abu Dhabi takes about 13h 30m. Connecting through Dubai (30 min away by car) can also work if Emirates fares are cheaper.",
+    transfer:
+      "Abu Dhabi's A1 express bus runs from the airport to downtown (about 45 min, AED 4). Taxis start at about AED 25 plus AED 1.82/km. Ride-hailing apps work throughout the UAE.",
+    tips: [
+      "US citizens get a visa on arrival for stays up to 30 days (extendable to 60).",
+      "The Sheikh Zayed Mosque is free but requires modest dress (abayas provided at the entrance for women).",
+      "If you're connecting through Abu Dhabi to Asia or Africa, Etihad's stopover packages can add a night or two cheaply.",
+    ],
+  },
+  {
     slug: "cairo",
     city: "Cairo",
     country: "Egypt",
