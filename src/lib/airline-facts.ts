@@ -982,4 +982,282 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { label: "Alaska: baggage", url: "https://www.alaskaair.com/content/travel-info/baggage/checked-bags" },
     ],
   },
+  "spirit-airlines": {
+    checked: "2026-12-19",
+    hub: "Fort Lauderdale (FLL), Orlando (MCO), Las Vegas (LAS), Detroit (DTW)",
+    alliance: "No alliance",
+    summary:
+      "Spirit Airlines is an ultra-low-cost carrier with the lowest base fares in the US—but everything else costs extra. No free checked bags, carry-ons, or seat selection. Best for travelers who pack light and want rock-bottom prices.",
+    usAirports: [
+      { code: "FLL", city: "Fort Lauderdale", note: "Largest hub" },
+      { code: "MCO", city: "Orlando", note: "Major hub" },
+      { code: "LAS", city: "Las Vegas", note: "Western hub" },
+      { code: "DTW", city: "Detroit", note: "Midwest hub" },
+      { code: "ATL", city: "Atlanta", note: "Focus city" },
+      { code: "LAX", city: "Los Angeles", note: "Focus city" },
+      { code: "DFW", city: "Dallas", note: "Focus city" },
+      { code: "ORD", city: "Chicago", note: "O'Hare focus city" },
+    ],
+    usNote:
+      "Spirit flies to 90+ US cities, Latin America and the Caribbean. No transatlantic or transpacific flights.",
+    baggage: [
+      { fare: "Bare Fare", checked: "No free bag ($35-$65)", cabin: "1 personal item (18x14x8 in)" },
+      { fare: "Big Front Seat", checked: "No free bag", cabin: "1 personal item" },
+      { fare: "Bundle (Go/Shortcut)", checked: "1 bag, 18 kg (40 lb)", cabin: "Carry-on included" },
+    ],
+    baggageNote:
+      "Personal item must fit under seat (18x14x8 in). Carry-ons and checked bags cost extra unless you buy a bundle. Prices are lower if added during booking.",
+    tips: [
+      { title: "Personal item size", text: "Spirit's free personal item is small (18x14x8 in). Measure your bag—if it doesn't fit, you'll pay $65+ at the gate." },
+      { title: "Big Front Seat", text: "Spirit's Big Front Seat has more legroom (36 in) and width, but no extra baggage. Worth it on 3+ hour flights." },
+      { title: "Book bags in advance", text: "Checked bags are $35-$45 during booking, $55 at check-in, $65+ at the gate. Add bags when you book." },
+      { title: "No seat selection", text: "Bare Fare assigns seats at check-in. Pay $5-$50 to choose your seat, or risk a middle seat in back." },
+    ],
+    destinations: ["cancun", "punta-cana", "san-jose-costa-rica"],
+    extraFaqs: [
+      { q: "Does Spirit include a checked bag?", a: "No. Spirit's base fare includes only a small personal item (18x14x8 in). Checked bags cost $35-$65 depending on when you add them." },
+      { q: "Is Spirit Airlines safe?", a: "Yes. Spirit is a certified US airline regulated by the FAA with the same safety standards as other US carriers." },
+      { q: "Why is Spirit so cheap?", a: "Spirit unbundles everything. The base fare is just a seat—bags, seat selection, drinks, and snacks all cost extra." },
+      { q: "Does Spirit fly internationally?", a: "Spirit flies to Mexico, Central America, South America, and the Caribbean, but not to Europe or Asia." },
+    ],
+    sources: [
+      { label: "Spirit: bag prices", url: "https://www.spirit.com/optional-services" },
+      { label: "Spirit: personal item size", url: "https://www.spirit.com/bag-options" },
+    ],
+  },
+  "frontier-airlines": {
+    checked: "2026-12-19",
+    hub: "Denver (DEN), Orlando (MCO), Las Vegas (LAS), Miami (MIA)",
+    alliance: "No alliance",
+    summary:
+      "Frontier Airlines is an ultra-low-cost carrier similar to Spirit. Base fares are rock-bottom, but bags, seats, and carry-ons cost extra. The Discount Den membership and bundled fares can save money if you fly Frontier often.",
+    usAirports: [
+      { code: "DEN", city: "Denver", note: "Primary hub" },
+      { code: "MCO", city: "Orlando", note: "Florida hub" },
+      { code: "LAS", city: "Las Vegas", note: "Western hub" },
+      { code: "MIA", city: "Miami", note: "Florida hub" },
+      { code: "PHX", city: "Phoenix", note: "Focus city" },
+      { code: "ATL", city: "Atlanta", note: "Focus city" },
+      { code: "CLE", city: "Cleveland", note: "Focus city" },
+      { code: "PHL", city: "Philadelphia", note: "Focus city" },
+    ],
+    usNote:
+      "Frontier flies to 100+ US cities, Mexico, Caribbean, and Central America. No transatlantic flights.",
+    baggage: [
+      { fare: "Standard fare", checked: "No free bag ($49-$79)", cabin: "1 personal item (18x14x8 in)" },
+      { fare: "The Works bundle", checked: "1 bag, 23 kg (50 lb)", cabin: "Carry-on included" },
+      { fare: "The Perks bundle", checked: "1 bag, 23 kg (50 lb)", cabin: "1 personal item" },
+    ],
+    baggageNote:
+      "Personal item must be 18x14x8 in. Carry-on is $59-$89 depending on when you add it. Bundle deals often save $30-$50 vs buying separately.",
+    tips: [
+      { title: "Discount Den", text: "Frontier's $59.99/year membership unlocks lower fares, often $10-$30 off per flight. Worth it after 2-3 flights." },
+      { title: "Kids Fly Free", text: "Children 14 and under fly free on select routes with a paid adult fare. Check eligible routes before booking." },
+      { title: "GoWild Pass", text: "Frontier's all-you-can-fly pass costs $499-$799/year for unlimited domestic flights (standby, day-of booking). Best for flexible travelers." },
+      { title: "Stretch seating", text: "Frontier's Stretch seats have 4+ extra inches of legroom. Worth $20-$40 on longer flights." },
+    ],
+    destinations: ["cancun", "punta-cana", "san-jose-costa-rica"],
+    extraFaqs: [
+      { q: "Does Frontier include a checked bag?", a: "No. Frontier's base fare includes only a small personal item. Checked bags cost $49-$79 depending on when you add them." },
+      { q: "What is Frontier Discount Den?", a: "A $59.99/year membership that unlocks lower fares, typically $10-$30 off per flight." },
+      { q: "What is Frontier GoWild Pass?", a: "An all-you-can-fly annual pass ($499-$799) for unlimited domestic flights. Bookings are standby, day-of only." },
+      { q: "Does Frontier fly to Europe?", a: "No. Frontier flies domestically and to Mexico, Central America, and the Caribbean only." },
+    ],
+    sources: [
+      { label: "Frontier: bag prices", url: "https://www.flyfrontier.com/travel/travel-info/bag-options/" },
+      { label: "Frontier: Discount Den", url: "https://www.flyfrontier.com/ways-to-save/discount-den/" },
+    ],
+  },
+  "hawaiian-airlines": {
+    checked: "2026-12-19",
+    hub: "Honolulu (HNL), Maui (OGG)",
+    alliance: "No alliance (Alaska Airlines merger pending)",
+    summary:
+      "Hawaiian Airlines is the only US carrier focused on Hawaii. Nonstop flights from 15+ US cities to Honolulu and Maui, plus inter-island flights. Known for Hawaiian hospitality, complimentary meals, and competitive fares to Hawaii.",
+    usAirports: [
+      { code: "LAX", city: "Los Angeles", note: "Multiple daily" },
+      { code: "SFO", city: "San Francisco", note: "Multiple daily" },
+      { code: "SEA", city: "Seattle", note: "Daily" },
+      { code: "PDX", city: "Portland", note: "Daily" },
+      { code: "SJC", city: "San Jose", note: "Daily" },
+      { code: "OAK", city: "Oakland", note: "Daily" },
+      { code: "SAN", city: "San Diego", note: "Daily" },
+      { code: "PHX", city: "Phoenix", note: "Daily" },
+      { code: "LAS", city: "Las Vegas", note: "Daily" },
+      { code: "JFK", city: "New York", note: "5x weekly nonstop" },
+      { code: "BOS", city: "Boston", note: "5x weekly nonstop" },
+      { code: "AUS", city: "Austin", note: "Seasonal" },
+    ],
+    usNote:
+      "Hawaiian flies from West Coast, Phoenix, Las Vegas, Austin, New York JFK, and Boston to Hawaii. Inter-island flights connect all major islands.",
+    baggage: [
+      { fare: "Main Cabin", checked: "1 bag, 23 kg (50 lb)", cabin: "1 carry-on + 1 personal item" },
+      { fare: "Main Cabin Basic", checked: "No free bag", cabin: "1 personal item only" },
+      { fare: "First Class", checked: "2 bags, 32 kg (70 lb) each", cabin: "1 carry-on + 1 personal item" },
+      { fare: "Extra Comfort", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 carry-on + 1 personal item" },
+    ],
+    baggageNote:
+      "Main Cabin includes 1 free checked bag on flights to/from Hawaii. Main Cabin Basic has no free checked bag.",
+    tips: [
+      { title: "Complimentary meals", text: "Hawaiian serves free hot meals and drinks (including beer and wine) on all flights to Hawaii—no other US carrier does this in economy." },
+      { title: "Inter-island flights", text: "Hawaiian dominates inter-island routes. Book early for $50-$100 each way, or buy an Island Hopper pass for multiple islands." },
+      { title: "Alaska merger", text: "Hawaiian and Alaska Airlines are merging. HawaiianMiles will transition to Alaska Mileage Plan—watch for announcements." },
+      { title: "East Coast nonstops", text: "Hawaiian flies nonstop from JFK and Boston—10+ hours but no connection needed." },
+    ],
+    destinations: [],
+    extraFaqs: [
+      { q: "Does Hawaiian Airlines serve free meals?", a: "Yes. Hawaiian serves complimentary hot meals and drinks (including alcohol) on all flights to and from Hawaii." },
+      { q: "Does Hawaiian fly from the East Coast?", a: "Yes. Hawaiian flies nonstop from New York JFK and Boston to Honolulu, about 10-11 hours." },
+      { q: "Is Hawaiian merging with Alaska Airlines?", a: "Yes. The merger is pending regulatory approval. HawaiianMiles will eventually transition to Alaska Mileage Plan." },
+      { q: "Does Hawaiian include a checked bag?", a: "Main Cabin includes 1 free checked bag. Main Cabin Basic does not include a free bag." },
+    ],
+    sources: [
+      { label: "Hawaiian: baggage", url: "https://www.hawaiianairlines.com/legal/domestic-contract-of-carriage" },
+      { label: "Hawaiian: routes", url: "https://www.hawaiianairlines.com/book/routes" },
+    ],
+  },
+  "air-france": {
+    checked: "2026-12-19",
+    hub: "Paris Charles de Gaulle (CDG)",
+    alliance: "SkyTeam",
+    summary:
+      "Air France flies from 13 US cities to Paris CDG, with connections to Europe, Africa, the Middle East, and Asia. Known for French cuisine onboard, La Première First Class, and good award availability through Flying Blue.",
+    usAirports: [
+      { code: "JFK", city: "New York", note: "Multiple daily" },
+      { code: "LAX", city: "Los Angeles", note: "Daily" },
+      { code: "MIA", city: "Miami", note: "Daily" },
+      { code: "SFO", city: "San Francisco", note: "Daily" },
+      { code: "IAD", city: "Washington, DC", note: "Daily" },
+      { code: "ORD", city: "Chicago", note: "Daily" },
+      { code: "BOS", city: "Boston", note: "Daily" },
+      { code: "ATL", city: "Atlanta", note: "Daily" },
+      { code: "DFW", city: "Dallas", note: "Daily" },
+      { code: "IAH", city: "Houston", note: "Daily" },
+      { code: "DTW", city: "Detroit", note: "Daily" },
+      { code: "SEA", city: "Seattle", note: "Seasonal" },
+      { code: "DEN", city: "Denver", note: "Seasonal" },
+    ],
+    usNote:
+      "Air France's own flights only (not Delta codeshares). Some routes are seasonal. Partner KLM adds Amsterdam connections from more US cities.",
+    baggage: [
+      { fare: "Economy Light", checked: "No free bag", cabin: "1 bag, 12 kg" },
+      { fare: "Economy Standard", checked: "1 bag, 23 kg", cabin: "1 bag, 12 kg" },
+      { fare: "Economy Flex", checked: "2 bags, 23 kg each", cabin: "1 bag, 12 kg" },
+      { fare: "Premium Economy", checked: "2 bags, 23 kg each", cabin: "1 bag, 18 kg" },
+      { fare: "Business", checked: "2 bags, 32 kg each", cabin: "2 bags, 18 kg total" },
+      { fare: "La Première", checked: "3 bags, 32 kg each", cabin: "2 bags, 18 kg total" },
+    ],
+    baggageNote:
+      "Economy Light (cheapest) has no free checked bag on transatlantic flights. Add baggage cost before comparing.",
+    tips: [
+      { title: "Economy Light has no bag", text: "Air France's cheapest fare includes no checked bag. Add $70-$100 for a bag when comparing prices." },
+      { title: "Flying Blue Promo Rewards", text: "Air France releases discounted award seats monthly. Check the Promo Rewards page for 25-50% off awards to specific destinations." },
+      { title: "La Première", text: "Air France's First Class (La Première) is on select 777s from JFK, LAX, and Miami. One of the best First Class products in the sky." },
+      { title: "CDG connections", text: "Paris CDG is huge. Allow 90+ minutes for connections, especially between terminals." },
+    ],
+    destinations: ["paris", "london", "rome", "barcelona", "amsterdam"],
+    extraFaqs: [
+      { q: "Does Air France Economy include a checked bag?", a: "Economy Standard and Flex include bags. Economy Light (cheapest) does not include a free checked bag." },
+      { q: "Which US cities does Air France fly from?", a: "New York JFK, Los Angeles, Miami, San Francisco, Washington DC, Chicago, Boston, Atlanta, Dallas, Houston, Detroit, plus seasonal Seattle and Denver." },
+      { q: "What is Air France La Première?", a: "Air France's First Class with private suites, available on select Boeing 777 flights from JFK, LAX, and Miami." },
+      { q: "Is Air France part of an alliance?", a: "Yes. Air France is in SkyTeam with Delta, KLM, and Korean Air." },
+    ],
+    sources: [
+      { label: "Air France: baggage", url: "https://www.airfrance.us/US/en/common/guidevoyageur/pratique/bagages-cabine-airfrance.htm" },
+      { label: "Air France: US routes", url: "https://www.airfrance.us" },
+    ],
+  },
+  "klm": {
+    checked: "2026-12-19",
+    hub: "Amsterdam Schiphol (AMS)",
+    alliance: "SkyTeam",
+    summary:
+      "KLM flies from 12 US cities to Amsterdam, with connections throughout Europe and beyond. Amsterdam Schiphol is a compact, efficient hub—connections are easier than Paris CDG. KLM and Air France share Flying Blue miles.",
+    usAirports: [
+      { code: "JFK", city: "New York", note: "Multiple daily" },
+      { code: "LAX", city: "Los Angeles", note: "Daily" },
+      { code: "SFO", city: "San Francisco", note: "Daily" },
+      { code: "IAH", city: "Houston", note: "Daily" },
+      { code: "ATL", city: "Atlanta", note: "Daily" },
+      { code: "ORD", city: "Chicago", note: "Daily" },
+      { code: "BOS", city: "Boston", note: "Daily" },
+      { code: "DTW", city: "Detroit", note: "Daily" },
+      { code: "IAD", city: "Washington, DC", note: "Daily" },
+      { code: "MIA", city: "Miami", note: "Seasonal" },
+      { code: "DEN", city: "Denver", note: "Seasonal" },
+      { code: "MSP", city: "Minneapolis", note: "Daily" },
+    ],
+    usNote:
+      "KLM's own flights only. Combined with Air France, the group covers most major US airports to Europe.",
+    baggage: [
+      { fare: "Economy Light", checked: "No free bag", cabin: "1 bag, 12 kg" },
+      { fare: "Economy Standard", checked: "1 bag, 23 kg", cabin: "1 bag, 12 kg" },
+      { fare: "Economy Flex", checked: "2 bags, 23 kg each", cabin: "1 bag, 12 kg" },
+      { fare: "Premium Comfort", checked: "2 bags, 23 kg each", cabin: "2 bags, 18 kg total" },
+      { fare: "Business", checked: "2 bags, 32 kg each", cabin: "2 bags, 18 kg total" },
+    ],
+    baggageNote:
+      "Economy Light has no free checked bag. KLM and Air France share Flying Blue, so status and miles work on both.",
+    tips: [
+      { title: "Schiphol connections", text: "Amsterdam Schiphol is one of Europe's easiest hubs to connect through. Everything is in one terminal—45 minutes is enough for most connections." },
+      { title: "Flying Blue", text: "KLM and Air France share Flying Blue miles. Earn on either, redeem on both plus SkyTeam partners." },
+      { title: "Economy Comfort", text: "KLM's Economy Comfort has 4 extra inches of legroom and priority boarding. Worth $100-$150 on transatlantic flights." },
+      { title: "Delft Blue houses", text: "KLM gives miniature Delft Blue houses (filled with Dutch gin) to business class passengers. Collectible tradition since 1952." },
+    ],
+    destinations: ["amsterdam", "paris", "london", "barcelona"],
+    extraFaqs: [
+      { q: "Does KLM Economy include a checked bag?", a: "Economy Standard and Flex include bags. Economy Light does not include a free checked bag." },
+      { q: "Which US cities does KLM fly from?", a: "New York, Los Angeles, San Francisco, Houston, Atlanta, Chicago, Boston, Detroit, Washington DC, Minneapolis, plus seasonal Miami and Denver." },
+      { q: "Is KLM part of Air France?", a: "KLM and Air France merged in 2004. They share Flying Blue miles but operate as separate airlines." },
+      { q: "What are the Delft Blue houses?", a: "Miniature ceramic houses filled with Dutch gin, given to business class passengers. KLM adds a new design each year." },
+    ],
+    sources: [
+      { label: "KLM: baggage", url: "https://www.klm.us/information/baggage" },
+      { label: "KLM: US routes", url: "https://www.klm.us" },
+    ],
+  },
+  "japan-airlines": {
+    checked: "2026-12-19",
+    hub: "Tokyo Narita (NRT) and Tokyo Haneda (HND)",
+    alliance: "oneworld",
+    summary:
+      "Japan Airlines (JAL) flies from 7 US cities to Tokyo, with connections throughout Asia. Known for exceptional service, good food in all classes, and competitive business class fares. JAL miles are easy to earn through Alaska Airlines.",
+    usAirports: [
+      { code: "JFK", city: "New York", note: "Daily to Haneda" },
+      { code: "LAX", city: "Los Angeles", note: "Multiple daily to Narita and Haneda" },
+      { code: "SFO", city: "San Francisco", note: "Daily to Haneda" },
+      { code: "ORD", city: "Chicago", note: "Daily to Narita" },
+      { code: "DFW", city: "Dallas", note: "Daily to Narita" },
+      { code: "SEA", city: "Seattle", note: "Daily to Narita" },
+      { code: "BOS", city: "Boston", note: "Daily to Narita" },
+    ],
+    usNote:
+      "Haneda (HND) is closer to central Tokyo than Narita (NRT). Check which airport your flight uses.",
+    baggage: [
+      { fare: "Economy (Y, B, M)", checked: "2 bags, 23 kg each", cabin: "1 bag, 10 kg" },
+      { fare: "Economy (other classes)", checked: "2 bags, 23 kg each", cabin: "1 bag, 10 kg" },
+      { fare: "Premium Economy", checked: "2 bags, 23 kg each", cabin: "1 bag, 10 kg" },
+      { fare: "Business", checked: "3 bags, 32 kg each", cabin: "2 bags, 10 kg each" },
+      { fare: "First", checked: "3 bags, 32 kg each", cabin: "2 bags, 10 kg each" },
+    ],
+    baggageNote:
+      "JAL includes 2 checked bags on all economy fares from the US—more generous than most carriers.",
+    tips: [
+      { title: "Alaska miles on JAL", text: "Alaska Mileage Plan is the best way to earn and redeem miles for JAL. 25,000 Alaska miles = one-way business class to Tokyo from the West Coast." },
+      { title: "Haneda vs Narita", text: "Haneda is 30 minutes to central Tokyo. Narita is 60-90 minutes. If your flight goes to Haneda, you'll save time." },
+      { title: "JAL Sky Suite", text: "JAL's business class has fully enclosed suites on some 777s and A350s. Check your aircraft type before booking." },
+      { title: "Kit Kat flavors", text: "JAL sells Japan-exclusive Kit Kat flavors onboard. Stock up before landing." },
+    ],
+    destinations: ["tokyo", "singapore"],
+    extraFaqs: [
+      { q: "Does JAL include checked bags?", a: "Yes. JAL includes 2 checked bags (23 kg each) on all economy fares from the US." },
+      { q: "Which US cities does JAL fly from?", a: "New York JFK, Los Angeles, San Francisco, Chicago, Dallas, Seattle, and Boston." },
+      { q: "What's the difference between Haneda and Narita?", a: "Haneda (HND) is 30 minutes to central Tokyo. Narita (NRT) is 60-90 minutes away." },
+      { q: "Can I use Alaska miles on JAL?", a: "Yes. Alaska Mileage Plan is one of the best programs for JAL redemptions, especially business class." },
+    ],
+    sources: [
+      { label: "JAL: baggage", url: "https://www.jal.co.jp/en/inter/baggage/" },
+      { label: "JAL: US routes", url: "https://www.jal.co.jp/en/" },
+    ],
+  },
 };
