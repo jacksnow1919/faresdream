@@ -17,7 +17,6 @@ export type DestinationFareRow = {
   cheapestDay: string | null;
   cheapestAirlines: string[];
   nonstop: string | null;
-  ...newDestinationFares,
 };
 
 export type DestinationFares = {
@@ -28,7 +27,6 @@ export type DestinationFares = {
   rows: DestinationFareRow[];
   /** Extra questions answered from this data (shown on the page and in FAQ data). */
   faqs: { q: string; a: string }[];
-  ...newDestinationFares,
 };
 
 export const destinationFares: Record<string, DestinationFares> = {
