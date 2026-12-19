@@ -777,6 +777,417 @@ export const destinations: Destination[] = [
       "Heading to the islands? Compare flying straight to Mykonos or Santorini with a connection in Athens plus a ferry.",
     ],
   },
+  // ==================== NEW AMERICAS DESTINATIONS ====================
+  {
+    slug: "bogota",
+    city: "Bogotá",
+    country: "Colombia",
+    code: "BOG",
+    region: "Americas",
+    photo: "pexels:2174656",
+    photoAlt: "Colorful La Candelaria neighborhood in Bogotá",
+    airports: [
+      { code: "BOG", name: "El Dorado International", note: "Colombia's main hub, about 15 km from the city centre." },
+    ],
+    intro:
+      "Bogotá is Colombia's capital and the main gateway to the country. With nonstop flights from many US cities and competitive fares, it's also a connecting hub for the rest of South America.",
+    bestTime:
+      "December to March and June to August are the driest months. Bogotá's high altitude keeps temperatures mild year-round (average 15°C/59°F).",
+    cheapest:
+      "In recent fare data, February and September–October are often the cheapest months to fly from the US. December and June are typically the most expensive.",
+    fromUs:
+      "Avianca, United, American, Delta, JetBlue and Spirit fly nonstop from cities including Miami, Fort Lauderdale, New York JFK, Newark, Houston, Dallas, Los Angeles and Orlando. Miami–Bogotá takes about 4 hours.",
+    transfer:
+      "TransMilenio buses connect the airport to the city centre. Taxis use meters; agree on the fare or use apps like Uber or Cabify.",
+    tips: [
+      "US citizens need a passport valid for 6 months but no visa for stays up to 90 days.",
+      "Bogotá is at 2,640 m (8,660 ft); take it easy on your first day to acclimatize.",
+      "Check travel.state.gov for the latest security advice before you travel.",
+    ],
+  },
+  {
+    slug: "lima",
+    city: "Lima",
+    country: "Peru",
+    code: "LIM",
+    region: "Americas",
+    photo: "pexels:2929906",
+    photoAlt: "Miraflores district coastline in Lima",
+    airports: [
+      { code: "LIM", name: "Jorge Chávez International", note: "Peru's main airport, in Callao about 11 km from Miraflores." },
+    ],
+    intro:
+      "Lima is the gateway to Machu Picchu and Peru's diverse landscapes. It's also a world-class food destination. LATAM, American, United, Delta and JetBlue fly nonstop from the US.",
+    bestTime:
+      "December to April is the warmest season. May to November is cooler and often overcast (Lima's 'garúa' mist), but the best time for hiking in the Andes.",
+    cheapest:
+      "In recent fare data, February–April and September–November are often the cheapest months. June–August (US summer holidays) and December are typically most expensive.",
+    fromUs:
+      "LATAM, American, United, Delta, JetBlue, Spirit and Avianca fly nonstop from cities including Miami, Fort Lauderdale, New York JFK, Newark, Houston, Dallas, Los Angeles, Atlanta and Orlando. Miami–Lima takes about 5h 30m.",
+    transfer:
+      "Airport Express Lima buses run to Miraflores every 30 minutes. Official airport taxis (green) have fixed prices; agree before you get in or use apps.",
+    tips: [
+      "US citizens need a passport valid for 6 months but no visa for stays up to 183 days.",
+      "Book Machu Picchu tickets and trains well in advance, especially for June–August.",
+      "Lima tap water is not safe to drink; stick to bottled water.",
+    ],
+  },
+  {
+    slug: "buenos-aires",
+    city: "Buenos Aires",
+    country: "Argentina",
+    code: "EZE",
+    region: "Americas",
+    photo: "pexels:1060803",
+    photoAlt: "Colourful Caminito street in La Boca, Buenos Aires",
+    airports: [
+      { code: "EZE", name: "Ministro Pistarini (Ezeiza)", note: "International airport about 35 km from the city." },
+      { code: "AEP", name: "Aeroparque Jorge Newbery", note: "Domestic and regional flights, right next to the city." },
+    ],
+    intro:
+      "Buenos Aires is South America's most European-feeling city, with direct flights from the US on American, United, Delta and Aerolíneas Argentinas. It's also the gateway to Patagonia, Mendoza wine country and Iguazu Falls.",
+    bestTime:
+      "September to November (spring) and March to May (autumn) have pleasant weather. December to February is hot; June to August is winter.",
+    cheapest:
+      "In recent fare data, March–May and September–November are often the cheapest months. December–January (Argentine summer holidays) is typically most expensive.",
+    fromUs:
+      "American flies nonstop from Miami and Dallas. United from Houston. Delta from Atlanta. Aerolíneas Argentinas from Miami and New York JFK. Miami–Buenos Aires takes about 9 hours.",
+    transfer:
+      "Tienda León buses run from Ezeiza to the city centre. Official remis (pre-paid taxi) desks are in the arrivals hall. The drive takes 45–90 minutes depending on traffic.",
+    tips: [
+      "US citizens need a passport valid for 6 months but no visa for stays up to 90 days.",
+      "Argentina's economy changes fast; check exchange rates and payment options before you go.",
+      "Carry small bills; changing large notes can be difficult.",
+    ],
+  },
+  {
+    slug: "santiago",
+    city: "Santiago",
+    country: "Chile",
+    code: "SCL",
+    region: "Americas",
+    photo: "pexels:2739013",
+    photoAlt: "Santiago skyline with the Andes mountains",
+    airports: [
+      { code: "SCL", name: "Arturo Merino Benítez International", note: "Chile's main airport, about 17 km from the city centre." },
+    ],
+    intro:
+      "Santiago is the gateway to Chilean wine country, Patagonia, the Atacama Desert and Easter Island. LATAM, American, United and Delta fly nonstop from the US.",
+    bestTime:
+      "September to November (spring) and March to May (autumn) are ideal. December to February is hot; June to August is ski season in the nearby Andes.",
+    cheapest:
+      "In recent fare data, March–May and August–September are often the cheapest months. December–January (Chilean summer) is typically most expensive.",
+    fromUs:
+      "LATAM flies nonstop from Miami, New York JFK and Los Angeles. American from Miami and Dallas. Delta from Atlanta. United from Houston. Miami–Santiago takes about 8h 30m.",
+    transfer:
+      "TurBus and Centropuerto buses run from the airport to the city. The Metro now connects to the airport via Line 1. Taxis and Uber are available.",
+    tips: [
+      "US citizens need a passport valid for 6 months but no visa for stays up to 90 days.",
+      "Chile's tap water is safe to drink in Santiago and most cities.",
+      "Altitude matters: Santiago is at 500 m, but San Pedro de Atacama is at 2,400 m.",
+    ],
+  },
+  {
+    slug: "sao-paulo",
+    city: "São Paulo",
+    country: "Brazil",
+    code: "GRU",
+    region: "Americas",
+    photo: "pexels:2804089",
+    photoAlt: "São Paulo skyline at dusk",
+    airports: [
+      { code: "GRU", name: "São Paulo/Guarulhos International", note: "Main international airport, about 25 km from the centre." },
+      { code: "CGH", name: "Congonhas", note: "Domestic flights, closer to the city." },
+    ],
+    intro:
+      "São Paulo is Brazil's business capital and South America's largest city. Most US flights land at Guarulhos, with connections to Rio, the Amazon and the rest of Brazil.",
+    bestTime:
+      "April to October is cooler and drier. December to February is hot and rainy, but that's also Carnival season (February/March).",
+    cheapest:
+      "In recent fare data, March–May and August–October are often the cheapest months. December–January and Carnival week are typically most expensive.",
+    fromUs:
+      "LATAM, American, United and Delta fly nonstop from cities including Miami, New York JFK, Houston, Dallas, Atlanta, Chicago and Los Angeles. Miami–São Paulo takes about 8h 30m.",
+    transfer:
+      "The CPTM train (Line 13) connects Guarulhos to the Metro network. Airport buses run to major hotels and the bus station. Taxis use meters; Uber and 99 are widely used.",
+    tips: [
+      "US citizens need a passport valid for 6 months and an e-visa (apply online before you travel).",
+      "Traffic in São Paulo is notorious; build in extra time for airport transfers.",
+      "The city is safer than its reputation, but watch for pickpockets in crowded areas.",
+    ],
+  },
+  {
+    slug: "cartagena",
+    city: "Cartagena",
+    country: "Colombia",
+    code: "CTG",
+    region: "Americas",
+    photo: "pexels:2884876",
+    photoAlt: "Colourful colonial buildings in Cartagena's old town",
+    airports: [
+      { code: "CTG", name: "Rafael Núñez International", note: "Close to the city centre, about 3 km from the old town." },
+    ],
+    intro:
+      "Cartagena is Colombia's Caribbean jewel, with a UNESCO-listed old town and beaches nearby. JetBlue, Spirit, American and United fly nonstop from the US.",
+    bestTime:
+      "December to April is the driest season. October and November are the wettest months.",
+    cheapest:
+      "In recent fare data, September–November is often the cheapest time. December–January and US spring break are typically most expensive.",
+    fromUs:
+      "JetBlue flies nonstop from New York JFK and Fort Lauderdale. Spirit from Fort Lauderdale and Orlando. American from Miami. United from Houston (seasonal). Miami–Cartagena takes about 2h 45m.",
+    transfer:
+      "The airport is a short taxi ride from the old town (about 10–15 minutes). Agree on the fare before you get in or use apps.",
+    tips: [
+      "US citizens need a passport valid for 6 months but no visa for stays up to 90 days.",
+      "The old town is walkable; taxis or Uber for beaches like Bocagrande or the Rosario Islands.",
+      "Drink bottled water; the sun is strong—bring sunscreen.",
+    ],
+  },
+  {
+    slug: "medellin",
+    city: "Medellín",
+    country: "Colombia",
+    code: "MDE",
+    region: "Americas",
+    photo: "pexels:2549018",
+    photoAlt: "Medellín city view with mountains and cable cars",
+    airports: [
+      { code: "MDE", name: "José María Córdova International", note: "About 45 minutes from the city in Rionegro." },
+      { code: "EOH", name: "Olaya Herrera", note: "Domestic flights, in the city centre." },
+    ],
+    intro:
+      "Medellín has transformed into one of Latin America's most innovative cities, with year-round spring weather. Spirit, JetBlue, American and Avianca fly nonstop from the US.",
+    bestTime:
+      "Medellín is called the 'City of Eternal Spring'—temperatures stay around 22°C (72°F) year-round. December to February and June to August are the driest months.",
+    cheapest:
+      "In recent fare data, February–April and September–November are often the cheapest months. December and June are typically most expensive.",
+    fromUs:
+      "Spirit flies nonstop from Fort Lauderdale and Orlando. JetBlue from Fort Lauderdale. American from Miami. Avianca from Miami. Miami–Medellín takes about 3h 30m.",
+    transfer:
+      "Colectivo buses run from the airport to the city (about 1 hour). Taxis and Uber are also available; agree on the fare or use apps.",
+    tips: [
+      "US citizens need a passport valid for 6 months but no visa for stays up to 90 days.",
+      "The airport is at 2,100 m (6,900 ft); you may feel the altitude.",
+      "The Metro and cable cars are the best way to get around and see the city.",
+    ],
+  },
+  // ==================== NEW EUROPE DESTINATIONS ====================
+  {
+    slug: "barcelona",
+    city: "Barcelona",
+    country: "Spain",
+    code: "BCN",
+    region: "Europe",
+    photo: "pexels:1388030",
+    photoAlt: "Park Güell with Barcelona city view",
+    airports: [
+      { code: "BCN", name: "Josep Tarradellas Barcelona–El Prat", note: "About 12 km from the city centre, with Metro and bus links." },
+    ],
+    intro:
+      "Barcelona combines beaches, Gaudí architecture and world-class food. It's one of the busiest European routes from the US, with nonstop flights from many cities.",
+    bestTime:
+      "April to June and September to October have the best weather. July and August are hot and crowded.",
+    cheapest:
+      "In recent fare data, January–March and November are often the cheapest months. June and July are typically most expensive.",
+    fromUs:
+      "Iberia, American, Delta, United and Level fly nonstop from cities including New York JFK, Newark, Miami, Chicago, Philadelphia, Los Angeles and San Francisco. New York–Barcelona takes about 7h 45m.",
+    transfer:
+      "Metro Line L9 runs from the airport to the city. The Aerobús express bus goes to Plaça Catalunya. Taxis use meters (about €40 to the centre).",
+    tips: [
+      "US citizens can stay up to 90 days in any 180-day period in the Schengen area.",
+      "Book Sagrada Familia and Park Güell tickets online in advance to skip the queues.",
+      "Pickpockets target tourists on Las Ramblas and the Metro; keep valuables secure.",
+    ],
+  },
+  {
+    slug: "amsterdam",
+    city: "Amsterdam",
+    country: "Netherlands",
+    code: "AMS",
+    region: "Europe",
+    photo: "pexels:1534560",
+    photoAlt: "Amsterdam canal houses at twilight",
+    airports: [
+      { code: "AMS", name: "Schiphol", note: "One of Europe's biggest hubs, about 15 km from the city centre." },
+    ],
+    intro:
+      "Amsterdam is a major European gateway with excellent connections. KLM, Delta, United and American fly nonstop from many US cities.",
+    bestTime:
+      "April to May (tulip season) and September are ideal. July and August can be crowded.",
+    cheapest:
+      "In recent fare data, January–March and November are often the cheapest months. June and July are typically most expensive.",
+    fromUs:
+      "KLM and Delta fly nonstop from Atlanta, Boston, Chicago, Detroit, Los Angeles, Minneapolis, New York JFK, Portland, Salt Lake City, San Francisco and Seattle. United from Chicago, Houston, Newark, San Francisco and Washington. New York–Amsterdam takes about 7h 30m.",
+    transfer:
+      "Trains run from Schiphol to Amsterdam Centraal every 10–15 minutes (about 15 minutes, €5.70). Taxis cost about €50 to the centre.",
+    tips: [
+      "US citizens can stay up to 90 days in any 180-day period in the Schengen area.",
+      "Book the Anne Frank House and Van Gogh Museum online in advance.",
+      "Rent a bike to explore like a local, but watch out for trams and other cyclists.",
+    ],
+  },
+  {
+    slug: "madrid",
+    city: "Madrid",
+    country: "Spain",
+    code: "MAD",
+    region: "Europe",
+    photo: "pexels:3254729",
+    photoAlt: "Royal Palace of Madrid at sunset",
+    airports: [
+      { code: "MAD", name: "Adolfo Suárez Madrid–Barajas", note: "Spain's main hub, about 12 km from the city centre." },
+    ],
+    intro:
+      "Madrid is Spain's capital and Iberia's hub, with connections to all of Europe, Africa and Latin America. It's also home to the Prado, tapas and lively nightlife.",
+    bestTime:
+      "April to June and September to October have the best weather. July and August are very hot.",
+    cheapest:
+      "In recent fare data, January–March and November are often the cheapest months. June is typically most expensive.",
+    fromUs:
+      "Iberia, American, United and Delta fly nonstop from cities including New York JFK, Miami, Boston, Chicago, Dallas, Los Angeles, Philadelphia and Washington. New York–Madrid takes about 7h 30m.",
+    transfer:
+      "Metro Line 8 runs from Terminal 4 to the city centre (about 25 minutes, €4.50–5). Express buses run to Atocha station. Taxis cost about €30 (flat rate) to central Madrid.",
+    tips: [
+      "US citizens can stay up to 90 days in any 180-day period in the Schengen area.",
+      "Spaniards eat late: lunch at 2–4pm, dinner after 9pm.",
+      "The Prado, Reina Sofía and Thyssen-Bornemisza museums have free hours—check their websites.",
+    ],
+  },
+  {
+    slug: "munich",
+    city: "Munich",
+    country: "Germany",
+    code: "MUC",
+    region: "Europe",
+    photo: "pexels:2340254",
+    photoAlt: "Munich Marienplatz with the New Town Hall",
+    airports: [
+      { code: "MUC", name: "Franz Josef Strauss", note: "Lufthansa's second hub, about 30 km from the city centre." },
+    ],
+    intro:
+      "Munich is the gateway to Bavaria, the Alps and Oktoberfest. Lufthansa and United fly nonstop from several US cities.",
+    bestTime:
+      "May to September has the best weather. Oktoberfest runs from mid-September to early October. December has famous Christmas markets.",
+    cheapest:
+      "In recent fare data, January–March and November are often the cheapest months. June and September (Oktoberfest) are typically most expensive.",
+    fromUs:
+      "Lufthansa flies nonstop from Boston, Charlotte, Chicago, Denver, Los Angeles, Miami, New York, San Francisco, Seattle and Washington. United from Chicago, Denver, Newark, San Francisco and Washington. Delta from Atlanta. New York–Munich takes about 8h 30m.",
+    transfer:
+      "S-Bahn trains (S1 and S8) run from the airport to the city centre in about 40 minutes (€13). The Lufthansa Express Bus goes to Hauptbahnhof. Taxis cost about €80.",
+    tips: [
+      "US citizens can stay up to 90 days in any 180-day period in the Schengen area.",
+      "Book accommodation far in advance for Oktoberfest (prices triple).",
+      "Day trips to Neuschwanstein Castle, Salzburg and the Alps are easy from Munich.",
+    ],
+  },
+  {
+    slug: "dublin",
+    city: "Dublin",
+    country: "Ireland",
+    code: "DUB",
+    region: "Europe",
+    photo: "pexels:2416653",
+    photoAlt: "Ha'penny Bridge over the River Liffey in Dublin",
+    airports: [
+      { code: "DUB", name: "Dublin Airport", note: "Ireland's main airport, about 10 km from the city centre." },
+    ],
+    intro:
+      "Dublin is one of the closest European cities to the US, with many nonstop options. It's also the gateway to Ireland's Wild Atlantic Way and ancient sites.",
+    bestTime:
+      "May to September has the longest days and mildest weather. March brings St. Patrick's Day crowds.",
+    cheapest:
+      "In recent fare data, January–March and November are often the cheapest months. June and July are typically most expensive.",
+    fromUs:
+      "Aer Lingus flies nonstop from Boston, Chicago, Los Angeles, Miami, Minneapolis, Newark, New York JFK, Orlando, Philadelphia, San Francisco, Seattle and Washington. Delta from Atlanta, Boston and JFK. United from Chicago and Newark. American from Charlotte, Chicago, Dallas and Philadelphia. Boston–Dublin takes about 6 hours.",
+    transfer:
+      "Dublin Express and Airlink buses run from the airport to the city centre. Taxis cost about €25–35 to central Dublin. No rail link yet.",
+    tips: [
+      "Ireland is not in Schengen; US citizens can stay up to 90 days with no visa.",
+      "US preclearance at Dublin Airport lets you arrive in the US as a domestic flight.",
+      "Rent a car to explore outside Dublin, but remember: they drive on the left.",
+    ],
+  },
+  {
+    slug: "milan",
+    city: "Milan",
+    country: "Italy",
+    code: "MXP",
+    region: "Europe",
+    photo: "pexels:2064827",
+    photoAlt: "Milan Cathedral (Duomo) at dusk",
+    airports: [
+      { code: "MXP", name: "Malpensa", note: "Main international airport, about 50 km from the city centre." },
+      { code: "LIN", name: "Linate", note: "Closer to the centre, mainly European flights." },
+    ],
+    intro:
+      "Milan is Italy's fashion and business capital, and a gateway to the Italian Lakes, the Alps and northern Italy. Emirates, American, Delta and United fly nonstop from the US.",
+    bestTime:
+      "April to June and September to October are ideal. August is hot and many locals are away. December to February can be foggy.",
+    cheapest:
+      "In recent fare data, January–March and November are often the cheapest months. June is typically most expensive.",
+    fromUs:
+      "Emirates flies nonstop from New York JFK. American from New York JFK, Miami and Philadelphia. Delta from Atlanta and JFK. United from Newark and Washington. New York–Milan takes about 8h 15m.",
+    transfer:
+      "Malpensa Express trains run to Milano Centrale (50 minutes, €13). Buses are cheaper but slower. Taxis cost about €100 (flat rate) to central Milan.",
+    tips: [
+      "US citizens can stay up to 90 days in any 180-day period in the Schengen area.",
+      "Book The Last Supper tickets months in advance; they sell out quickly.",
+      "Milan is expensive; Lake Como and Verona make good day trips.",
+    ],
+  },
+  {
+    slug: "vienna",
+    city: "Vienna",
+    country: "Austria",
+    code: "VIE",
+    region: "Europe",
+    photo: "pexels:2351425",
+    photoAlt: "Schönbrunn Palace in Vienna",
+    airports: [
+      { code: "VIE", name: "Vienna International", note: "About 18 km from the city centre, with direct rail links." },
+    ],
+    intro:
+      "Vienna is a city of palaces, coffee houses and classical music. Austrian Airlines and United fly nonstop from the US, and it's a good gateway to Central Europe.",
+    bestTime:
+      "April to June and September to October are ideal. December has famous Christmas markets. July and August can be hot.",
+    cheapest:
+      "In recent fare data, January–March and November are often the cheapest months. June and December are typically most expensive.",
+    fromUs:
+      "Austrian Airlines flies nonstop from New York JFK, Newark, Chicago, Los Angeles, Miami and Washington. United from Newark. New York–Vienna takes about 9 hours.",
+    transfer:
+      "The City Airport Train (CAT) runs to Wien Mitte in 16 minutes (€14.90). S-Bahn trains are cheaper (€4.40) but slower. Taxis cost about €40.",
+    tips: [
+      "US citizens can stay up to 90 days in any 180-day period in the Schengen area.",
+      "Buy a Vienna Pass for free entry to many attractions and unlimited public transport.",
+      "Day trips to Salzburg, Bratislava and the Wachau Valley are easy by train.",
+    ],
+  },
+  {
+    slug: "prague",
+    city: "Prague",
+    country: "Czech Republic",
+    code: "PRG",
+    region: "Europe",
+    photo: "pexels:2346216",
+    photoAlt: "Charles Bridge and Prague Castle at dawn",
+    airports: [
+      { code: "PRG", name: "Václav Havel Prague Airport", note: "About 17 km from the city centre." },
+    ],
+    intro:
+      "Prague is one of Europe's most beautiful cities, with a medieval old town and affordable prices. Delta and United fly nonstop from the US in summer.",
+    bestTime:
+      "April to June and September to October are ideal. December has Christmas markets. July and August can be crowded.",
+    cheapest:
+      "In recent fare data, January–March and November are often the cheapest months. June and July are typically most expensive.",
+    fromUs:
+      "Delta flies nonstop from New York JFK and Atlanta (summer only). United from Newark (summer only). Year-round, connect through London, Amsterdam, Frankfurt or other European hubs. New York–Prague takes about 8h 45m nonstop.",
+    transfer:
+      "Airport Express buses run to the main train station (about 35 minutes, 150 CZK). Regular buses connect to the Metro. Taxis cost about 600–800 CZK (€25–35) to the centre.",
+    tips: [
+      "US citizens can stay up to 90 days in any 180-day period in the Schengen area.",
+      "Czech crowns (CZK) are the currency; euros are not widely accepted.",
+      "Book Charles Bridge, Prague Castle and the Astronomical Clock visits early in the day to beat crowds.",
+    ],
+  },
 ];
 
 /**
