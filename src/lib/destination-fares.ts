@@ -1,3 +1,4 @@
+import { newDestinationFares } from "./destination-fares-new";
 /**
  * Real fare data for /destinations/$slug pages. Every number comes from KAYAK's public route pages
  * (12-month median round-trip economy fares, read on the `checked` date). Percentages and
@@ -16,6 +17,7 @@ export type DestinationFareRow = {
   cheapestDay: string | null;
   cheapestAirlines: string[];
   nonstop: string | null;
+  ...newDestinationFares,
 };
 
 export type DestinationFares = {
@@ -26,6 +28,7 @@ export type DestinationFares = {
   rows: DestinationFareRow[];
   /** Extra questions answered from this data (shown on the page and in FAQ data). */
   faqs: { q: string; a: string }[];
+  ...newDestinationFares,
 };
 
 export const destinationFares: Record<string, DestinationFares> = {
@@ -1044,4 +1047,5 @@ export const destinationFares: Record<string, DestinationFares> = {
       },
     ],
   },
+  ...newDestinationFares,
 };
