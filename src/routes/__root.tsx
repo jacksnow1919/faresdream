@@ -90,6 +90,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         name: "google-site-verification",
         content: "AJFYMz8-yEzMKEtdZrWLE_V3mbREZBZoqRpXnGvxAT8",
       },
+      // Google Business Profile verification. Keep it: removing it unverifies.
+      {
+        name: "business-profile-verification",
+        content: "XD5otiCR0JC2GL67Vsaz7_gkdjF6p9-TCy6Z1h-00yU",
+      },
       { title: "FaresDream — Compare Cheap Flights & Wholesale Airfare" },
       {
         name: "description",
@@ -103,7 +108,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "business-profile-verification", content: "wwhgRmL95mT0J0dbtv1rPMoGFgj-9VrO0N5STG85NGY" },
     ],
     links: [
       {
