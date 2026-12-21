@@ -75,7 +75,7 @@ export const londonGuide: Guide = {
       ],
       bullets: [
         "January–February: the cheapest window. January was the cheapest month from Boston and Chicago; February from New York, Washington, Atlanta, Miami, Dallas and Los Angeles.",
-        "March–April: fares start rising, but still below the summer peak. March was 12–17% above the cheapest month on most routes (our calculation).",
+        "March–April: fares start rising, but still below the summer peak. March was 12–17% above the cheapest month on most routes (based on 12-month fare data).",
         "May: summer pricing begins. Fares were 32–48% above the cheapest month on 7 of the 8 routes.",
         "June–July: the summer peak. June was the most expensive month on every route, 73–127% above the cheapest month.",
         "August–September: fares drop as schools return. September was 25–47% above the cheapest month—better than summer but not a bargain.",
@@ -130,7 +130,7 @@ export const londonGuide: Guide = {
       id: "method",
       heading: "What the numbers are",
       paragraphs: [
-        `For each of 8 routes (New York, Boston, Washington, Chicago, Atlanta, Miami, Dallas and Los Angeles to London) we use the median round-trip economy fare for each departure month, from fare searches over the past 12 months, read on ${checkedLong}. A median is the middle price: half the fares were cheaper and half more expensive, so one unusual fare can't skew it. Every fare figure on this page is a median. The "typical" figure for each city is the middle of its 12 monthly medians (our calculation).`,
+        `For each of 8 routes (New York, Boston, Washington, Chicago, Atlanta, Miami, Dallas and Los Angeles to London) we use the median round-trip economy fare for each departure month, from fare searches over the past 12 months, read on ${checkedLong}. A median is the middle price: half the fares were cheaper and half more expensive, so one unusual fare can't skew it. Every fare figure on this page is a median. The "typical" figure for each city is the middle of its 12 monthly medians (based on 12-month fare data).`,
         "The same figures power our London page, so the numbers match across the site. Not covered yet: Houston, Seattle, San Francisco, Phoenix and other US cities; business class; and how far ahead to book. We will add them when we have the data.",
       ],
     },

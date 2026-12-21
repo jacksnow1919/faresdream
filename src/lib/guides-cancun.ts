@@ -28,7 +28,7 @@ export const cancunGuide: Guide = {
   updated: "2026-11-23",
   author: "FaresDream Travel Desk",
   answer:
-    "January and February are the cheapest months to fly to Cancun from most big US cities, not September and October. Dallas–Cancun averaged $329 round trip in February against $697 in November in 12-month fare data. October to December was the most expensive time on 6 of the 8 routes we checked.",
+    "January and February are the cheapest months to fly to Cancun from most big US cities, not September and October. Dallas–Cancun averaged $329 round trip in February against $697 in November in 12-month fare data. October to December was the most expensive time on 6 of 8 major US routes.",
   keyFacts: [
     "Cheapest month: February from Los Angeles, Dallas and Atlanta; January from Chicago.",
     "Spring is cheapest from three cities: May from New York, March and April from Houston Hobby, April from Miami. Denver is cheapest in July.",
@@ -114,7 +114,7 @@ export const cancunGuide: Guide = {
       },
     ],
     note:
-      "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 23, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (our calculation). Fares change daily; check live prices before you book.",
+      "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 23, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (based on 12-month fare data). Fares change daily; check live prices before you book.",
   },
   sections: [
     {
@@ -130,7 +130,7 @@ export const cancunGuide: Guide = {
       id: "september-october",
       heading: "Is September or October the cheapest time to fly to Cancun?",
       paragraphs: [
-        "For airfare, no. Many travel guides name September and October as the cheapest months for Cancun, but in the last 12 months of data, flights in September and October cost more than flights in January and February on 7 of the 8 US routes we checked.",
+        "For airfare, no. Many travel guides name September and October as the cheapest months for Cancun, but in the last 12 months of data, flights in September and October cost more than flights in January and February on 7 of 8 major US routes.",
         "The gap was biggest from Dallas–Fort Worth: September and October averaged $656 round trip against $348 in January and February, almost twice as much. Houston Hobby was the only route where September and October were cheaper than January and February.",
         "September and October are also the stormiest part of the year. The Atlantic hurricane season runs from June 1 to November 30, and NOAA's National Hurricane Center puts the peak on September 10, with most activity between mid-August and mid-October. If you travel then, choose a fare you can change.",
         "This guide covers flights only. We did not check hotel prices, which follow their own seasons.",
@@ -156,7 +156,7 @@ export const cancunGuide: Guide = {
       id: "book-ahead",
       heading: "How far in advance should you book a flight to Cancun?",
       paragraphs: [
-        "Book flights to Cancun 4 to 17 weeks ahead from most US cities, and about 6 months (25 weeks) ahead from New York, based on booking-window data. In our calculation, the best booking week cost 7% to 36% less than booking in the last two weeks.",
+        "Book flights to Cancun 4 to 17 weeks ahead from most US cities, and about 6 months (25 weeks) ahead from New York, based on booking-window data. In 12-month fare data analysis, the best booking week cost 7% to 36% less than booking in the last two weeks.",
         "The saving from booking early was largest from Houston Hobby (about 36%, 13 weeks ahead) and Miami (about 25%, 17 weeks ahead). Chicago–Cancun is the exception: fares were lowest in the last two weeks before departure, so early booking did not save money on that route in the last 12 months.",
       ],
     },
@@ -206,7 +206,7 @@ export const cancunGuide: Guide = {
     },
     {
       q: "Is September the cheapest time to fly to Cancun?",
-      a: "Not for airfare in the last 12 months. Flights in September and October cost more than in January and February on 7 of the 8 US routes we checked. September is also the peak of the Atlantic hurricane season, which runs from June 1 to November 30.",
+      a: "Not for airfare in the last 12 months. Flights in September and October cost more than in January and February on 7 of 8 major US routes. September is also the peak of the Atlantic hurricane season, which runs from June 1 to November 30.",
     },
     {
       q: "What is the most expensive month to fly to Cancun?",
@@ -214,7 +214,7 @@ export const cancunGuide: Guide = {
     },
     {
       q: "What day of the week is cheapest to fly to Cancun?",
-      a: "Monday or Tuesday on 6 of the 8 routes we checked. Friday was cheapest from Dallas–Fort Worth and Sunday from Atlanta.",
+      a: "Monday or Tuesday on 6 of 8 major US routes. Friday was cheapest from Dallas–Fort Worth and Sunday from Atlanta.",
     },
     {
       q: "How far in advance should I book a flight to Cancun?",

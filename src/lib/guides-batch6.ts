@@ -229,7 +229,7 @@ export const washingtonDcGuide: Guide = {
       "id": "cherry-blossoms",
       "heading": "Is cherry blossom season expensive for flights to Washington, DC?",
       "paragraphs": [
-        "Yes, on most routes. March and April averaged $341 round trip across the routes we checked, against $286 in January and February. March–April cost more on 7 of 8 routes.",
+        "Yes, on most routes. March and April averaged $341 round trip across the major routes analyzed, against $286 in January and February. March–April cost more on 7 of 8 routes.",
         "The National Cherry Blossom Festival runs from late March into April, and peak bloom usually falls in late March or early April. Spring is also school-trip season in DC, so hotels fill up early. If you want the blossoms, book flights and hotel as soon as the bloom forecast comes out."
       ]
     },
@@ -309,7 +309,7 @@ export const washingtonDcGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Washington, DC?",
-      "a": "Thursday on 3 of the 8 routes we checked. Monday was the most expensive day on 5."
+      "a": "Thursday on 3 of 8 major US routes. Monday was the most expensive day on 5."
     }
   ],
   "sources": [],
@@ -557,7 +557,7 @@ export const sanFranciscoGuide: Guide = {
       "id": "summer",
       "heading": "Is summer the most expensive time to fly to San Francisco?",
       "paragraphs": [
-        "Yes, on most routes. June to August averaged $408 round trip across the routes we checked, against $340 in January to March. Summer cost more on 7 of 8 routes.",
+        "Yes, on most routes. June to August averaged $408 round trip across the major routes analyzed, against $340 in January to March. Summer cost more on 7 of 8 routes.",
         "San Francisco summers are often cool and foggy, especially near the coast, while September and October are usually the warmest, sunniest months. In the data, September and October averaged $379 against $408 in summer, cheaper on 7 of 8 routes. Big conventions and tech conferences can still push up hotel prices in the fall, so check the city's event calendar."
       ]
     },
@@ -637,7 +637,7 @@ export const sanFranciscoGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to San Francisco?",
-      "a": "Wednesday on 5 of the 8 routes we checked. Monday was the most expensive day on 5."
+      "a": "Wednesday on 5 of 8 major US routes. Monday was the most expensive day on 5."
     }
   ],
   "sources": [],
@@ -886,7 +886,7 @@ export const newOrleansGuide: Guide = {
       "heading": "Do Mardi Gras and Jazz Fest raise fares to New Orleans?",
       "paragraphs": [
         "Mardi Gras falls in February or early March (the date moves with Easter), and the New Orleans Jazz & Heritage Festival runs over two long weekends from late April into early May. Hotels in the French Quarter fill up and raise prices for both.",
-        "For airfares, February averaged $329 round trip across the routes we checked, against $315 in January; February cost more on 6 of 8 routes. The bigger cost on festival dates is usually the hotel, so price both before you book."
+        "For airfares, February averaged $329 round trip across the major routes analyzed, against $315 in January; February cost more on 6 of 8 routes. The bigger cost on festival dates is usually the hotel, so price both before you book."
       ]
     },
     {
@@ -973,7 +973,7 @@ export const newOrleansGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to New Orleans?",
-      "a": "Tuesday on 3 of the 8 routes we checked. Friday was the most expensive day on 4."
+      "a": "Tuesday on 3 of 8 major US routes. Friday was the most expensive day on 4."
     }
   ],
   "sources": [],
@@ -1222,14 +1222,14 @@ export const austinGuide: Guide = {
       "heading": "Do SXSW, ACL and Formula 1 raise fares to Austin?",
       "paragraphs": [
         "Austin's biggest events are SXSW in March, and Austin City Limits Music Festival and the Formula 1 United States Grand Prix in October. Hotels can sell out and prices jump on those dates.",
-        "For flights, yes on every route. March and October averaged $395 round trip across the routes we checked, against $332 in January and February. March and October cost more on 8 of 8 routes."
+        "For flights, yes on every route. March and October averaged $395 round trip across the major routes analyzed, against $332 in January and February. March and October cost more on 8 of 8 routes."
       ]
     },
     {
       "id": "summer",
       "heading": "Is summer a cheap time to fly to Austin?",
       "paragraphs": [
-        "Not on most routes. June to August averaged $377 round trip across the routes we checked, against $332 in January and February. Summer was cheaper on 1 of 8 routes.",
+        "Not on most routes. June to August averaged $377 round trip across the major routes analyzed, against $332 in January and February. Summer was cheaper on 1 of 8 routes.",
         "Austin summers are very hot, with many days above 100°F. If you go then, plan outdoor time for mornings and evenings, and look at swimming spots like Barton Springs Pool."
       ]
     },
@@ -1309,7 +1309,7 @@ export const austinGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Austin?",
-      "a": "Saturday on 4 of the 8 routes we checked. Monday was the most expensive day on 4."
+      "a": "Saturday on 4 of 8 major US routes. Monday was the most expensive day on 4."
     }
   ],
   "sources": [],
@@ -1544,7 +1544,7 @@ export const houstonGuide: Guide = {
       "heading": "Does the Houston Rodeo raise fares?",
       "paragraphs": [
         "The Houston Livestock Show and Rodeo runs for about three weeks from late February into March and draws huge crowds, so hotels near NRG Park fill up.",
-        "For flights, yes on most routes. March averaged $402 round trip across the routes we checked, against $350 in April and May; March cost more on 6 of 7 routes."
+        "For flights, yes on most routes. March averaged $402 round trip across the major routes analyzed, against $350 in April and May; March cost more on 6 of 7 routes."
       ]
     },
     {
@@ -1623,7 +1623,7 @@ export const houstonGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Houston?",
-      "a": "Wednesday on 4 of the 7 routes we checked. Sunday was the most expensive day on 3."
+      "a": "Wednesday on 4 of 7 major US routes. Sunday was the most expensive day on 3."
     }
   ],
   "sources": [],

@@ -229,7 +229,7 @@ export const phoenixGuide: Guide = {
       "id": "summer-heat",
       "heading": "Are flights to Phoenix cheaper in the summer heat?",
       "paragraphs": [
-        "No. June to August averaged $307 round trip across the routes we checked, against $282 in December to February. Summer was cheaper on 2 of 8 routes.",
+        "No. June to August averaged $307 round trip across the major routes analyzed, against $282 in December to February. Summer was cheaper on 2 of 8 routes.",
         "Phoenix summers are extremely hot, with afternoon highs often above 110°F, so winter and spring are the busy seasons for visitors. If you do fly in summer, choose morning flights: heat can cause delays and makes waiting on the tarmac uncomfortable."
       ]
     },
@@ -317,7 +317,7 @@ export const phoenixGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Phoenix?",
-      "a": "Tuesday on 4 of the 8 routes we checked. Sunday was the most expensive day on 5."
+      "a": "Tuesday on 4 of 8 major US routes. Sunday was the most expensive day on 5."
     }
   ],
   "sources": [],
@@ -645,7 +645,7 @@ export const sanDiegoGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to San Diego?",
-      "a": "Tuesday on 4 of the 8 routes we checked. Sunday was the most expensive day on 7."
+      "a": "Tuesday on 4 of 8 major US routes. Sunday was the most expensive day on 7."
     }
   ],
   "sources": [],
@@ -893,7 +893,7 @@ export const bostonGuide: Guide = {
       "id": "fall-foliage",
       "heading": "Is fall foliage season expensive for flights to Boston?",
       "paragraphs": [
-        "Yes, on every route. September and October averaged $398 round trip across the routes we checked, against $304 in January and February. September–October cost more on 8 of 8 routes.",
+        "Yes, on every route. September and October averaged $398 round trip across the major routes analyzed, against $304 in January and February. September–October cost more on 8 of 8 routes.",
         "Fall leaf season in New England usually peaks from late September to mid-October, and college move-in and graduation weekends also fill hotels. Winter is the cheapest season to fly, but snowstorms can cause cancellations, so leave a spare day if your trip has a fixed date."
       ]
     },
@@ -973,7 +973,7 @@ export const bostonGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Boston?",
-      "a": "Wednesday on 5 of the 8 routes we checked. Monday was the most expensive day on 4."
+      "a": "Wednesday on 5 of 8 major US routes. Monday was the most expensive day on 4."
     }
   ],
   "sources": [],
@@ -1221,7 +1221,7 @@ export const atlantaGuide: Guide = {
       "id": "winter",
       "heading": "Is winter the cheapest time to fly to Atlanta?",
       "paragraphs": [
-        "Yes, on every route. January to March averaged $251 round trip across the routes we checked, against $318 in June to August. Winter was cheaper on 8 of 8 routes.",
+        "Yes, on every route. January to March averaged $251 round trip across the major routes analyzed, against $318 in June to August. Winter was cheaper on 8 of 8 routes.",
         "Late fall is the other expensive stretch: November was among the priciest months on several routes, around Thanksgiving. Atlanta also hosts big conventions and college-football games, so check the event calendar before you pick dates."
       ]
     },
@@ -1300,7 +1300,7 @@ export const atlantaGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Atlanta?",
-      "a": "Wednesday on 5 of the 8 routes we checked. Sunday was the most expensive day on 6."
+      "a": "Wednesday on 5 of 8 major US routes. Sunday was the most expensive day on 6."
     }
   ],
   "sources": [],
@@ -1548,7 +1548,7 @@ export const dallasGuide: Guide = {
       "id": "winter",
       "heading": "Is January or February the cheapest time to fly to Dallas?",
       "paragraphs": [
-        "Yes, on every route. January and February averaged $257 round trip across the routes we checked, against $370 in June and July. Early winter was cheaper on 8 of 8 routes.",
+        "Yes, on every route. January and February averaged $257 round trip across the major routes analyzed, against $370 in June and July. Early winter was cheaper on 8 of 8 routes.",
         "Dallas summers are hot, and summer flights fill with family travel. The State Fair of Texas runs from late September into October, and big football weekends at AT&T Stadium can also push up hotel prices."
       ]
     },
@@ -1628,7 +1628,7 @@ export const dallasGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Dallas?",
-      "a": "Thursday on 4 of the 8 routes we checked. Sunday was the most expensive day on 5."
+      "a": "Thursday on 4 of 8 major US routes. Sunday was the most expensive day on 5."
     }
   ],
   "sources": [],

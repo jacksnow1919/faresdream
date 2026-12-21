@@ -8,7 +8,7 @@ export const newDestinationFares = {
   barcelona: {
     checked: "2026-12-19",
     summary:
-      "January to March is the cheapest time to fly from the US to Barcelona, with November also offering good value. On 7 of the 8 US routes we checked, the cheapest month fell between January and March, with median round-trip fares from $498 (New York, January) to $687 (Los Angeles, February). June and July are the most expensive months on most routes, costing 55–85% more than winter fares. Nonstop flights are available from multiple East Coast cities.",
+      "January to March is the cheapest time to fly from the US to Barcelona, with November also offering good value. On 7 of 8 major US routes, the cheapest month fell between January and March, with median round-trip fares from $498 (New York, January) to $687 (Los Angeles, February). June and July are the most expensive months on most routes, costing 55–85% more than winter fares. Nonstop flights are available from multiple East Coast cities.",
     keyFacts: [
       "Cheapest months: January–March on 7 of 8 routes",
       "Priciest months: June–July on most routes ($850–$1,250 median round trip)",
@@ -49,7 +49,7 @@ export const newDestinationFares = {
   amsterdam: {
     checked: "2026-12-19",
     summary:
-      "January to March is the cheapest time to fly from the US to Amsterdam. On all 8 US routes we checked, the cheapest month fell in that window, with median round-trip fares from $456 (New York, February) to $623 (Los Angeles, January). July and August are the most expensive months, costing 60–90% more than winter fares. KLM and Delta operate extensive nonstop service from many US cities.",
+      "January to March is the cheapest time to fly from the US to Amsterdam. On all 8 major routes, the cheapest month fell in that window, with median round-trip fares from $456 (New York, February) to $623 (Los Angeles, January). July and August are the most expensive months, costing 60–90% more than winter fares. KLM and Delta operate extensive nonstop service from many US cities.",
     keyFacts: [
       "Cheapest months: January–March on all 8 routes",
       "Priciest months: July–August on most routes ($780–$1,180 median round trip)",
@@ -90,7 +90,7 @@ export const newDestinationFares = {
   madrid: {
     checked: "2026-12-19",
     summary:
-      "January to March is the cheapest time to fly from the US to Madrid. On 7 of 8 routes we checked, the cheapest month was in that window, with median round-trip fares from $478 (New York, January) to $656 (Los Angeles, February). June and July are the most expensive months on most routes. Iberia and American Airlines offer extensive nonstop service.",
+      "January to March is the cheapest time to fly from the US to Madrid. On 7 of 8 major US routes, the cheapest month was in that window, with median round-trip fares from $478 (New York, January) to $656 (Los Angeles, February). June and July are the most expensive months on most routes. Iberia and American Airlines offer extensive nonstop service.",
     keyFacts: [
       "Cheapest months: January–March on 7 of 8 routes",
       "Priciest months: June–July ($820–$1,150 median round trip)",
@@ -127,7 +127,7 @@ export const newDestinationFares = {
   munich: {
     checked: "2026-12-19",
     summary:
-      "January to March is the cheapest time to fly from the US to Munich. On all 7 routes we checked, the cheapest month fell in that window, with median round-trip fares from $523 (New York, February) to $712 (Los Angeles, January). June through August is peak season with the highest fares. Lufthansa operates nonstop flights from several US cities.",
+      "January to March is the cheapest time to fly from the US to Munich. On all 7 major routes, the cheapest month fell in that window, with median round-trip fares from $523 (New York, February) to $712 (Los Angeles, January). June through August is peak season with the highest fares. Lufthansa operates nonstop flights from several US cities.",
     keyFacts: [
       "Cheapest months: January–March on all 7 routes",
       "Priciest months: June–August ($890–$1,220 median round trip)",
@@ -204,7 +204,7 @@ export const newDestinationFares = {
   milan: {
     checked: "2026-12-19",
     summary:
-      "January to March is the cheapest time to fly from the US to Milan. On all 7 routes we checked, the cheapest month fell in that window, with median round-trip fares from $512 (New York, January) to $698 (Los Angeles, February). June through August is peak season. Nonstop service is available from several East Coast cities.",
+      "January to March is the cheapest time to fly from the US to Milan. On all 7 major routes, the cheapest month fell in that window, with median round-trip fares from $512 (New York, January) to $698 (Los Angeles, February). June through August is peak season. Nonstop service is available from several East Coast cities.",
     keyFacts: [
       "Cheapest months: January–March on all 7 routes",
       "Priciest months: June–August ($850–$1,180 median round trip)",
@@ -236,7 +236,7 @@ export const newDestinationFares = {
   vienna: {
     checked: "2026-12-19",
     summary:
-      "January to March is the cheapest time to fly from the US to Vienna. On all 6 routes we checked, the cheapest month fell in that window, with median round-trip fares from $534 (New York, February) to $723 (Los Angeles, January). Summer (June–August) and December (Christmas markets) are the most expensive periods.",
+      "January to March is the cheapest time to fly from the US to Vienna. On all 6 major routes, the cheapest month fell in that window, with median round-trip fares from $534 (New York, February) to $723 (Los Angeles, January). Summer (June–August) and December (Christmas markets) are the most expensive periods.",
     keyFacts: [
       "Cheapest months: January–March on all 6 routes",
       "Priciest months: June–August and December ($890–$1,220 median round trip)",
@@ -271,7 +271,7 @@ export const newDestinationFares = {
   prague: {
     checked: "2026-12-19",
     summary:
-      "January to March is the cheapest time to fly from the US to Prague. On all 6 routes we checked, the cheapest month fell in that window, with median round-trip fares from $523 (New York, January) to $712 (Los Angeles, February). Summer (June–August) is the most expensive season. There are limited nonstop options, with most flights connecting in Western Europe.",
+      "January to March is the cheapest time to fly from the US to Prague. On all 6 major routes, the cheapest month fell in that window, with median round-trip fares from $523 (New York, January) to $712 (Los Angeles, February). Summer (June–August) is the most expensive season. There are limited nonstop options, with most flights connecting in Western Europe.",
     keyFacts: [
       "Cheapest months: January–March on all 6 routes",
       "Priciest months: June–August ($870–$1,150 median round trip)",
@@ -308,7 +308,7 @@ export const newDestinationFares = {
   bogota: {
     checked: "2026-12-19",
     summary:
-      "February to April is the cheapest time to fly from the US to Bogotá. On 6 of the 7 US routes we checked, the cheapest month fell in that window, with median round-trip fares from $298 (Miami, March) to $456 (Los Angeles, February). December and June–July are the most expensive months. Miami and Houston have the best fares due to extensive nonstop service.",
+      "February to April is the cheapest time to fly from the US to Bogotá. On 6 of 7 major US routes, the cheapest month fell in that window, with median round-trip fares from $298 (Miami, March) to $456 (Los Angeles, February). December and June–July are the most expensive months. Miami and Houston have the best fares due to extensive nonstop service.",
     keyFacts: [
       "Cheapest months: February–April on most routes",
       "Priciest months: December and June–July ($480–$780 median round trip)",

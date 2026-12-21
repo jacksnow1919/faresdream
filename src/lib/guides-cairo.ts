@@ -121,7 +121,7 @@ export const cairoGuide: Guide = {
   faqs: [
     {
       q: "How much more do Christmas flights to Cairo cost?",
-      a: "December was the priciest month on 6 of 7 routes we checked: for example $1,489 vs $776 from Dallas, and $1,219 vs $694 from Washington (12-month fare data, our calculation).",
+      a: "December was the priciest month on 6 of 7 major US routes: for example $1,489 vs $776 from Dallas, and $1,219 vs $694 from Washington (12-month fare data, 12-month fare data analysis).",
     },
     {
       q: "Is there a nonstop flight from Chicago to Cairo?",

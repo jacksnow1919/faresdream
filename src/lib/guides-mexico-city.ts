@@ -112,7 +112,7 @@ export const mexicoCityGuide: Guide = {
   faqs: [
     {
       q: "How much more do Christmas flights to Mexico City cost?",
-      a: "December was the most expensive month on all 7 routes we checked, 52–100% above the cheapest month: for example $653 vs $327 from Chicago (12-month fare data, our calculation).",
+      a: "December was the most expensive month on all 7 major routes, 52–100% above the cheapest month: for example $653 vs $327 from Chicago (12-month fare data, 12-month fare data analysis).",
     },
     {
       q: "Which US city has the cheapest flights to Mexico City?",

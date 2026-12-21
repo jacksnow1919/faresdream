@@ -119,7 +119,7 @@ export const puntaCanaGuide: Guide = {
   faqs: [
     {
       q: "Is hurricane season a cheap time to fly to Punta Cana?",
-      a: "Not for flights. In the data the most expensive month fell between June and November on 7 of the 8 routes we checked, while January–February was cheapest on 5. Resort rates may drop in the low season, but airfares usually don't.",
+      a: "Not for flights. In the data the most expensive month fell between June and November on 7 of 8 major US routes, while January–February was cheapest on 5. Resort rates may drop in the low season, but airfares usually don't.",
     },
     {
       q: "What's the cheapest month to fly to Punta Cana from New York?",

@@ -121,7 +121,7 @@ export const lisbonGuide: Guide = {
   faqs: [
     {
       q: "How much more do summer flights to Lisbon cost?",
-      a: "June was the most expensive month on all 8 routes, 57–119% above the cheapest month: for example $1,296 vs $591 from Miami (12-month fare data, our calculation).",
+      a: "June was the most expensive month on all 8 routes, 57–119% above the cheapest month: for example $1,296 vs $591 from Miami (12-month fare data, 12-month fare data analysis).",
     },
     {
       q: "Which US city has the cheapest flights to Lisbon?",

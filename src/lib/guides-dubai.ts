@@ -75,7 +75,7 @@ export const dubaiGuide: Guide = {
       ],
       bullets: [
         "January–February: the main cheap window. January was the cheapest month from Chicago, San Francisco and Los Angeles, February from Dallas.",
-        "March–April: still good value. March was within 8% of the cheapest month on 6 of the 7 routes, all except Chicago (our calculation).",
+        "March–April: still good value. March was within 8% of the cheapest month on 6 of the 7 routes, all except Chicago (based on 12-month fare data).",
         "May: fares start to climb.",
         "June–July: the summer peak. June was among the 3 most expensive months on every route, and the most expensive from San Francisco and Los Angeles.",
         "September–October: the second cheap window. September was the cheapest month from Washington and Atlanta, October from New York.",
@@ -87,7 +87,7 @@ export const dubaiGuide: Guide = {
       heading: "Which US city is cheapest for flights to Dubai?",
       paragraphs: [
         "The East Coast. Taking the middle of each route's 12 monthly medians, Washington was lowest at $814, followed by Atlanta ($821) and New York ($852). Chicago ($876) and Dallas ($905) were in between, and Los Angeles ($1,002) and San Francisco ($1,009) cost the most.",
-        "The West Coast routes also varied the least through the year: San Francisco's most expensive month was 31% above its cheapest, against 83% from Washington (our calculation).",
+        "The West Coast routes also varied the least through the year: San Francisco's most expensive month was 31% above its cheapest, against 83% from Washington (based on 12-month fare data).",
       ],
     },
     {
@@ -128,7 +128,7 @@ export const dubaiGuide: Guide = {
       id: "method",
       heading: "What the numbers are",
       paragraphs: [
-        `For each of 7 routes (New York, Washington, Atlanta, Chicago, Dallas, San Francisco and Los Angeles to Dubai) we use the median round-trip economy fare for each departure month, from fare searches over the past 12 months, read on ${checkedLong}. A median is the middle price: half the fares were cheaper and half more expensive, so one unusual fare can't skew it. Every fare figure on this page is a median. The "typical" figure for each city is the middle of its 12 monthly medians (our calculation).`,
+        `For each of 7 routes (New York, Washington, Atlanta, Chicago, Dallas, San Francisco and Los Angeles to Dubai) we use the median round-trip economy fare for each departure month, from fare searches over the past 12 months, read on ${checkedLong}. A median is the middle price: half the fares were cheaper and half more expensive, so one unusual fare can't skew it. Every fare figure on this page is a median. The "typical" figure for each city is the middle of its 12 monthly medians (based on 12-month fare data).`,
         "The same figures power our Dubai page, so the numbers match across the site. Not covered yet: Houston, Boston, Seattle, Miami and other US cities; business class; and how far ahead to book. We will add them when we have the data.",
       ],
     },

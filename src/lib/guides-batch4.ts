@@ -308,7 +308,7 @@ export const losAngelesGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Los Angeles?",
-      "a": "Tuesday on 6 of the 8 routes we checked. Sunday was the most expensive day on 8."
+      "a": "Tuesday on 6 of 8 major US routes. Sunday was the most expensive day on 8."
     }
   ],
   "sources": [
@@ -597,7 +597,7 @@ export const chicagoGuide: Guide = {
       "id": "winter",
       "heading": "Is winter the cheapest time to fly to Chicago?",
       "paragraphs": [
-        "December to February averaged $268 round trip across the routes we checked, against $319 in June to August. Winter was cheaper on 8 of 8 routes.",
+        "December to February averaged $268 round trip across the major routes analyzed, against $319 in June to August. Winter was cheaper on 8 of 8 routes.",
         "Chicago winters are cold and snowy, so a cheaper January fare comes with a higher risk of weather delays. Summer, when the lakefront and festivals are busiest, is the season most visitors aim for."
       ]
     },
@@ -676,7 +676,7 @@ export const chicagoGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Chicago?",
-      "a": "Wednesday on 4 of the 8 routes we checked. Monday was the most expensive day on 5."
+      "a": "Wednesday on 4 of 8 major US routes. Monday was the most expensive day on 5."
     }
   ],
   "sources": [
@@ -965,7 +965,7 @@ export const denverGuide: Guide = {
       "id": "ski-season",
       "heading": "Is ski season more expensive for flights to Denver?",
       "paragraphs": [
-        "Not in the last 12 months. December to March averaged $264 round trip across the routes we checked, against $321 in June to August. Summer cost more on 8 of 8 routes.",
+        "Not in the last 12 months. December to March averaged $264 round trip across the major routes analyzed, against $321 in June to August. Summer cost more on 8 of 8 routes.",
         "Ski resort prices are a different story: lift tickets and lodging are usually highest in winter. This guide covers flights only. If you are carrying skis, check each airline's sports-equipment fee before you book."
       ]
     },
@@ -1044,7 +1044,7 @@ export const denverGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Denver?",
-      "a": "Wednesday on 5 of the 8 routes we checked. Sunday was the most expensive day on 6."
+      "a": "Wednesday on 5 of 8 major US routes. Sunday was the most expensive day on 6."
     }
   ],
   "sources": [
@@ -1333,7 +1333,7 @@ export const seattleGuide: Guide = {
       "id": "summer",
       "heading": "Is summer the most expensive time to fly to Seattle?",
       "paragraphs": [
-        "June to August averaged $430 round trip across the routes we checked, against $301 in January to March. Summer cost more on 8 of 8 routes.",
+        "June to August averaged $430 round trip across the major routes analyzed, against $301 in January to March. Summer cost more on 8 of 8 routes.",
         "Summer is Seattle's dry season and also the cruise season, when many Alaska cruises leave from the city, so flights and hotels fill up. The rainy months from about November to March are usually quieter."
       ]
     },
@@ -1412,7 +1412,7 @@ export const seattleGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Seattle?",
-      "a": "Wednesday on 7 of the 8 routes we checked. Sunday was the most expensive day on 8."
+      "a": "Wednesday on 7 of 8 major US routes. Sunday was the most expensive day on 8."
     }
   ],
   "sources": [
@@ -1701,7 +1701,7 @@ export const nashvilleGuide: Guide = {
       "id": "events",
       "heading": "Do big events make flights to Nashville more expensive?",
       "paragraphs": [
-        "June, when CMA Fest is held, was above each route's 12-month average on 7 of 8 routes we checked. Check the event calendar before you pick dates: big concerts and festivals fill flights and hotels fast.",
+        "June, when CMA Fest is held, was above each route's 12-month average on 7 of 8 major US routes. Check the event calendar before you pick dates: big concerts and festivals fill flights and hotels fast.",
         "If your dates are flexible, compare a week before and after a major event; the difference in hotel prices is often bigger than the difference in airfare."
       ]
     },
@@ -1780,7 +1780,7 @@ export const nashvilleGuide: Guide = {
     },
     {
       "q": "What day of the week is cheapest to fly to Nashville?",
-      "a": "Saturday on 6 of the 8 routes we checked. Monday was the most expensive day on 4."
+      "a": "Saturday on 6 of 8 major US routes. Monday was the most expensive day on 4."
     }
   ],
   "sources": [

@@ -29,7 +29,7 @@ export const miamiGuide: Guide = {
   authorBio:
     "The FaresDream Travel Team is the group of travel agents and editors behind FaresDream. We write our guides from public fare data (sources listed on every page), check the numbers by hand, and update each guide when the fares change. Our agents answer calls 24/7, so the questions in our guides are the ones US travellers ask us most.",
   answer:
-    "January is the cheapest time to fly to Miami from most US cities. In 12-month fare data, the cheapest month to fly to Miami (MIA) was January on 5 of the 8 routes we checked, from $105 round trip out of Atlanta. Summer and the fall are the most expensive: June, July, October and November top the list on most routes. Friday is the most expensive day to fly on every route.",
+    "January is the cheapest time to fly to Miami from most US cities. In 12-month fare data, the cheapest month to fly to Miami (MIA) was January on 5 of 8 major US routes, from $105 round trip out of Atlanta. Summer and the fall are the most expensive: June, July, October and November top the list on most routes. Friday is the most expensive day to fly on every route.",
   keyFacts: [
     "Cheapest month: January from New York, Chicago, Washington, Atlanta and Denver; February from Los Angeles; March from Boston; April from Dallas.",
     "Every route was cheapest between January and April.",
@@ -115,7 +115,7 @@ export const miamiGuide: Guide = {
       },
     ],
     note:
-      "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 26, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (our calculation). Fares change daily; check live prices before you book.",
+      "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 26, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (based on 12-month fare data). Fares change daily; check live prices before you book.",
   },
   sections: [
     {
@@ -139,7 +139,7 @@ export const miamiGuide: Guide = {
       id: "hurricane-season",
       heading: "Is hurricane season cheaper for flights to Miami?",
       paragraphs: [
-        "No. In the last 12 months, flights to Miami in September and October cost more than flights in January and February on all 8 routes we checked. From Dallas–Fort Worth they averaged $293 round trip against $156 in January and February.",
+        "No. In the last 12 months, flights to Miami in September and October cost more than flights in January and February on all 8 major routes. From Dallas–Fort Worth they averaged $293 round trip against $156 in January and February.",
         "The Atlantic hurricane season runs from June 1 to November 30, and NOAA's National Hurricane Center puts the peak on September 10, with most activity between mid-August and mid-October. If you fly then, choose a fare you can change.",
       ],
     },
@@ -155,7 +155,7 @@ export const miamiGuide: Guide = {
       id: "book-ahead",
       heading: "How far in advance should you book a flight to Miami?",
       paragraphs: [
-        "Book flights to Miami about 4 to 14 weeks ahead, based on booking-window data. In our calculation, the best booking week cost 25% to 40% less than booking in the last two weeks before departure, so last-minute Miami flights are expensive.",
+        "Book flights to Miami about 4 to 14 weeks ahead, based on booking-window data. In 12-month fare data analysis, the best booking week cost 25% to 40% less than booking in the last two weeks before departure, so last-minute Miami flights are expensive.",
         "Booking early saved the most from Dallas–Fort Worth (about 40%, 5 weeks ahead) and Boston (about 36%, 5 weeks ahead). From Washington, DC the best week was about 14 weeks ahead.",
       ],
     },
@@ -209,7 +209,7 @@ export const miamiGuide: Guide = {
     },
     {
       q: "Is it cheaper to fly to Miami during hurricane season?",
-      a: "No. September and October cost more than January and February on all 8 US routes we checked. Hurricane season runs from June 1 to November 30 and peaks around September 10.",
+      a: "No. September and October cost more than January and February on all 8 major routes. Hurricane season runs from June 1 to November 30 and peaks around September 10.",
     },
     {
       q: "What day of the week is cheapest to fly to Miami?",

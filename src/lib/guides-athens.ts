@@ -120,7 +120,7 @@ export const athensGuide: Guide = {
   faqs: [
     {
       q: "How much more do summer flights to Athens cost?",
-      a: "June was the most expensive month on all 8 routes, 81–163% above the cheapest month: for example $1,631 vs $621 from Dallas (12-month fare data, our calculation).",
+      a: "June was the most expensive month on all 8 routes, 81–163% above the cheapest month: for example $1,631 vs $621 from Dallas (12-month fare data, 12-month fare data analysis).",
     },
     {
       q: "Are there nonstop flights to Athens in winter?",

@@ -129,7 +129,7 @@ export const parisGuide: Guide = {
       id: "method",
       heading: "What the numbers are",
       paragraphs: [
-        `For each of 8 routes (New York, Boston, Washington, Atlanta, Chicago, Dallas, Los Angeles and Miami to Paris) we use the median round-trip economy fare for each departure month, from fare searches over the past 12 months, read on ${checkedLong}. A median is the middle price: half the fares were cheaper and half more expensive, so one unusual fare can't skew it. Every fare figure on this page is a median. The "typical" figure for each city is the middle of its 12 monthly medians (our calculation).`,
+        `For each of 8 routes (New York, Boston, Washington, Atlanta, Chicago, Dallas, Los Angeles and Miami to Paris) we use the median round-trip economy fare for each departure month, from fare searches over the past 12 months, read on ${checkedLong}. A median is the middle price: half the fares were cheaper and half more expensive, so one unusual fare can't skew it. Every fare figure on this page is a median. The "typical" figure for each city is the middle of its 12 monthly medians (based on 12-month fare data).`,
         "The same figures power our Paris page, so the numbers match across the site. Not covered yet: San Francisco, Seattle, Houston and other US cities; Paris Orly; business class; and how far ahead to book. We will add them when we have the data.",
       ],
     },

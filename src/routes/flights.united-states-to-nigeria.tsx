@@ -99,7 +99,7 @@ const faqs = [
   },
   {
     q: "How much more does it cost to fly to Nigeria at Christmas?",
-    a: "December was the most expensive month on 14 of the 15 routes we checked. For example, Houston to Lagos was $2,665 in December vs $1,218 in February, and Dallas to Abuja $2,077 vs $1,064 in March (12-month fare data median round-trip fares, our calculation).",
+    a: "December was the most expensive month on 14 of 15 major US routes. For example, Houston to Lagos was $2,665 in December vs $1,218 in February, and Dallas to Abuja $2,077 vs $1,064 in March (12-month fare data median round-trip fares, 12-month fare data analysis).",
   },
   {
     q: "Are there direct flights from the US to Nigeria?",

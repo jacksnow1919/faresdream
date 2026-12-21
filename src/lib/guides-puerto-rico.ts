@@ -28,7 +28,7 @@ export const puertoRicoGuide: Guide = {
   updated: "2026-11-26",
   author: "FaresDream Travel Desk",
   answer:
-    "January and February are the cheapest time to fly to Puerto Rico from most US cities. In 12-month fare data the cheapest month to fly to San Juan (SJU) was January or February on 5 of the 8 routes we checked, from $284 round trip out of New York. December and July are the most expensive months. Orlando is the cheapest place to fly from, with fares as low as $202 in October.",
+    "January and February are the cheapest time to fly to Puerto Rico from most US cities. In 12-month fare data the cheapest month to fly to San Juan (SJU) was January or February on 5 of 8 major US routes, from $284 round trip out of New York. December and July are the most expensive months. Orlando is the cheapest place to fly from, with fares as low as $202 in October.",
   keyFacts: [
     "Cheapest month: January or February from New York, Boston, Washington, Atlanta and Dallas; October from Orlando, August from Chicago and September from Los Angeles.",
     "Most expensive month: December on 5 of the 8 routes; July from Boston and Atlanta.",
@@ -114,7 +114,7 @@ export const puertoRicoGuide: Guide = {
       },
     ],
     note:
-      "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 26, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (our calculation). Fares change daily; check live prices before you book.",
+      "Monthly figures are median round-trip economy fares for the last 12 months, by month of departure, read November 26, 2026. Typical fare is the usual price range for each route. Saving compares the cheapest booking week with the average of the last two weeks before departure (based on 12-month fare data). Fares change daily; check live prices before you book.",
   },
   sections: [
     {
@@ -138,7 +138,7 @@ export const puertoRicoGuide: Guide = {
       id: "hurricane-season",
       heading: "Is hurricane season cheaper for flights to Puerto Rico?",
       paragraphs: [
-        "Only on some routes. September and October together were cheaper than January and February from Orlando and Los Angeles, but more expensive on the other 6 routes we checked. From Dallas–Fort Worth, September and October averaged $478 round trip against $313 in January and February.",
+        "Only on some routes. September and October together were cheaper than January and February from Orlando and Los Angeles, but more expensive on the other 6 the major routes analyzed. From Dallas–Fort Worth, September and October averaged $478 round trip against $313 in January and February.",
         "The Atlantic hurricane season runs from June 1 to November 30, and NOAA's National Hurricane Center puts the peak on September 10, with most activity between mid-August and mid-October. If you fly then, choose a fare you can change.",
         "This guide covers flights only. We did not check hotel prices, which follow their own seasons.",
       ],
@@ -155,7 +155,7 @@ export const puertoRicoGuide: Guide = {
       id: "book-ahead",
       heading: "How far in advance should you book a flight to Puerto Rico?",
       paragraphs: [
-        "Book flights to Puerto Rico about 5 to 12 weeks ahead, based on booking-window data. In our calculation, the best booking week cost 6% to 31% less than booking in the last two weeks before departure.",
+        "Book flights to Puerto Rico about 5 to 12 weeks ahead, based on booking-window data. In 12-month fare data analysis, the best booking week cost 6% to 31% less than booking in the last two weeks before departure.",
         "Booking early saved the most from Los Angeles (about 31%, 10 weeks ahead), Atlanta (about 26%, 10 weeks ahead) and Dallas–Fort Worth (about 23%, 5 weeks ahead). From Chicago and Washington, DC the saving was small, about 6–7%.",
       ],
     },
@@ -205,7 +205,7 @@ export const puertoRicoGuide: Guide = {
     },
     {
       q: "What is the most expensive month to fly to Puerto Rico?",
-      a: "December on 5 of the 8 US routes we checked, and July from Boston and Atlanta. June and July tied as the priciest months from Washington, DC.",
+      a: "December on 5 of 8 major US routes, and July from Boston and Atlanta. June and July tied as the priciest months from Washington, DC.",
     },
     {
       q: "Is it cheaper to fly to Puerto Rico during hurricane season?",
@@ -213,7 +213,7 @@ export const puertoRicoGuide: Guide = {
     },
     {
       q: "What day of the week is cheapest to fly to Puerto Rico?",
-      a: "Monday or Tuesday on 7 of the 8 routes we checked. Sunday was cheapest from Dallas–Fort Worth.",
+      a: "Monday or Tuesday on 7 of 8 major US routes. Sunday was cheapest from Dallas–Fort Worth.",
     },
     {
       q: "Which US city has the cheapest flights to San Juan?",

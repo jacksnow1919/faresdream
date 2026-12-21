@@ -33,7 +33,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   mumbai: {
     checked: "2026-11-26",
     summary:
-      "February to April is the cheapest time to fly from the US to Mumbai. On all 7 US routes we checked, the cheapest month fell in that window, with median round-trip fares from $707 (Atlanta, April) to $869 (Dallas, April). December is the most expensive month on every route, costing 76–95% more than the cheapest month. Only the New York area has nonstop flights in this data.",
+      "February to April is the cheapest time to fly from the US to Mumbai. On all 7 major routes, the cheapest month fell in that window, with median round-trip fares from $707 (Atlanta, April) to $869 (Dallas, April). December is the most expensive month on every route, costing 76–95% more than the cheapest month. Only the New York area has nonstop flights in this data.",
     keyFacts: [
       "Cheapest months: February–April on all 7 routes",
       "Priciest month: December on all 7 routes ($1,309–$1,629 median round trip)",
@@ -72,7 +72,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   singapore: {
     checked: "2026-11-26",
     summary:
-      "Late summer is the cheapest time to fly from the US to Singapore, and December is the most expensive. In 12-month fare data, August or September was the cheapest month (or within about 11% of it) on 5 of the 6 US routes we checked, with median round-trip fares from $696 (San Francisco). December cost 86–119% more than each route's cheapest month. The West Coast is much cheaper than the East: typical fares were $841–$923 from San Francisco, Seattle and Los Angeles against $1,246–$1,364 from New York, Chicago and Dallas.",
+      "Late summer is the cheapest time to fly from the US to Singapore, and December is the most expensive. In 12-month fare data, August or September was the cheapest month (or within about 11% of it) on 5 of 6 major US routes, with median round-trip fares from $696 (San Francisco). December cost 86–119% more than each route's cheapest month. The West Coast is much cheaper than the East: typical fares were $841–$923 from San Francisco, Seattle and Los Angeles against $1,246–$1,364 from New York, Chicago and Dallas.",
     keyFacts: [
       "Cheapest window: August–September on most routes (lowest median $696, San Francisco)",
       "Priciest month: December on 5 of 6 routes ($1,450–$1,919 median round trip)",
@@ -110,7 +110,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   paris: {
     checked: "2026-11-26",
     summary:
-      "January and February are the cheapest months to fly from the US to Paris. On all 8 US routes we checked, the cheapest month was January or February, with median round-trip fares from $522 (New York, January) to $806 (Atlanta, February). June is the most expensive month on 6 of the 8 routes, costing 72–109% more than the cheapest month. Every city we checked has nonstop flights.",
+      "January and February are the cheapest months to fly from the US to Paris. On all 8 major routes, the cheapest month was January or February, with median round-trip fares from $522 (New York, January) to $806 (Atlanta, February). June is the most expensive month on 6 of the 8 routes, costing 72–109% more than the cheapest month. Every city we checked has nonstop flights.",
     keyFacts: [
       "Cheapest months: January–February on all 8 routes",
       "Lowest monthly median: $522, New York in January",
@@ -131,7 +131,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "What is the cheapest month to fly to Paris from the US?",
-        a: "February, or January from New York and Washington. In 12-month fare data, January or February was the cheapest month on all 8 US routes we checked, with median round-trip fares from $522 (New York) to $806 (Atlanta).",
+        a: "February, or January from New York and Washington. In 12-month fare data, January or February was the cheapest month on all 8 major routes, with median round-trip fares from $522 (New York) to $806 (Atlanta).",
       },
       {
         q: "Is summer an expensive time to fly to Paris?",
@@ -150,7 +150,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   delhi: {
     checked: "2026-11-26",
     summary:
-      "February to April is the cheapest time to fly from the US to Delhi. On all 7 US routes we checked, the cheapest month fell in that window, with median round-trip fares from $777 (Atlanta, April) to $977 (Los Angeles, March). December is the most expensive month from 5 of the 7 cities, and June and July are expensive from all of them. Only the New York area has nonstop flights in this data.",
+      "February to April is the cheapest time to fly from the US to Delhi. On all 7 major routes, the cheapest month fell in that window, with median round-trip fares from $777 (Atlanta, April) to $977 (Los Angeles, March). December is the most expensive month from 5 of the 7 cities, and June and July are expensive from all of them. Only the New York area has nonstop flights in this data.",
     keyFacts: [
       "Cheapest months: February–April on all 7 routes",
       "Priciest month: December from 5 cities ($1,312–$1,586); July from San Francisco and Los Angeles",
@@ -170,7 +170,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is September or October a cheap time to fly to Delhi?",
-        a: "Fairly. On every route, the September–October average was only 2–10% above the January–February average (our calculation from monthly medians). Fares then climb in November and peak in December on most routes.",
+        a: "Fairly. On every route, the September–October average was only 2–10% above the January–February average (12-month fare data analysis from monthly medians). Fares then climb in November and peak in December on most routes.",
       },
       {
         q: "How much more do flights to Delhi cost in December?",
@@ -189,7 +189,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   london: {
     checked: "2026-11-26",
     summary:
-      "January and February are the cheapest time to fly from the US to London. On all 8 US routes we checked, the cheapest month was January or February, with median round-trip fares from $524 (New York, February) to $867 (Dallas, February). June is the most expensive month on every route, at 73–127% above the cheapest month. Every city we checked has nonstop flights.",
+      "January and February are the cheapest time to fly from the US to London. On all 8 major routes, the cheapest month was January or February, with median round-trip fares from $524 (New York, February) to $867 (Dallas, February). June is the most expensive month on every route, at 73–127% above the cheapest month. Every city we checked has nonstop flights.",
     keyFacts: [
       "Cheapest months: January or February on all 8 routes",
       "Priciest month: June on all 8 routes ($914–$1,590 median round trip)",
@@ -210,11 +210,11 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is it cheaper to fly to London in winter or summer?",
-        a: "Winter, by a wide margin. June–July averaged 65% more than January–February from New York ($873 vs $530) and 94% more from Chicago ($1,289 vs $665) (our calculation from monthly medians).",
+        a: "Winter, by a wide margin. June–July averaged 65% more than January–February from New York ($873 vs $530) and 94% more from Chicago ($1,289 vs $665) (12-month fare data analysis from monthly medians).",
       },
       {
         q: "Is fall a cheap time to fly to London?",
-        a: "Not especially. September–October averaged 21–47% more than January–February on the 8 routes we checked. It is cheaper than summer, but winter is the real low season.",
+        a: "Not especially. September–October averaged 21–47% more than January–February on the 8 the major routes analyzed. It is cheaper than summer, but winter is the real low season.",
       },
       {
         q: "Are Christmas flights to London expensive?",
@@ -229,7 +229,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   dubai: {
     checked: "2026-11-26",
     summary:
-      "January–February and September–October are the cheapest times to fly from the US to Dubai. On all 7 US routes we checked, the cheapest month fell in one of those windows, with median round-trip fares from $676 (Atlanta, September) to $906 (Los Angeles, January). December is the most expensive month from 5 of the 7 cities, and summer is not cheap despite the heat. Emirates flies nonstop from every city on our list except Atlanta.",
+      "January–February and September–October are the cheapest times to fly from the US to Dubai. On all 7 major routes, the cheapest month fell in one of those windows, with median round-trip fares from $676 (Atlanta, September) to $906 (Los Angeles, January). December is the most expensive month from 5 of the 7 cities, and summer is not cheap despite the heat. Emirates flies nonstop from every city on our list except Atlanta.",
     keyFacts: [
       "Cheapest months: January–February or September–October on all 7 routes",
       "Priciest month: December from 5 cities ($1,136–$1,327); June from San Francisco and Los Angeles",
@@ -249,7 +249,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is summer a cheap time to fly to Dubai?",
-        a: "No. Dubai is very hot from June to August, but June–July fares from the US averaged 27–55% above each route's cheapest month (our calculation from monthly medians). Hotels may be cheaper then; flights are not.",
+        a: "No. Dubai is very hot from June to August, but June–July fares from the US averaged 27–55% above each route's cheapest month (12-month fare data analysis from monthly medians). Hotels may be cheaper then; flights are not.",
       },
       {
         q: "How much more do flights to Dubai cost in December?",
@@ -268,7 +268,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   tokyo: {
     checked: "2026-11-26",
     summary:
-      "January and February are the cheapest time to fly from the US to Tokyo from most cities. On 6 of the 7 US routes we checked, the cheapest month was January or February, with median round-trip fares from $791 (Seattle, February) to $1,125 (Chicago, February); Los Angeles was cheapest in September ($738). December is the most expensive month on every route, and March and June are also expensive. Every city we checked has nonstop flights.",
+      "January and February are the cheapest time to fly from the US to Tokyo from most cities. On 6 of 7 major US routes, the cheapest month was January or February, with median round-trip fares from $791 (Seattle, February) to $1,125 (Chicago, February); Los Angeles was cheapest in September ($738). December is the most expensive month on every route, and March and June are also expensive. Every city we checked has nonstop flights.",
     keyFacts: [
       "Cheapest months: January or February on 6 of 7 routes; September from Los Angeles",
       "Priciest month: December on all 7 routes ($1,186–$2,085 median round trip)",
@@ -288,7 +288,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is cherry-blossom season an expensive time to fly to Tokyo?",
-        a: "Yes. March medians were 14–44% above the January–February average on every route we checked (our calculation from monthly medians).",
+        a: "Yes. March medians were 14–44% above the January–February average on every route we checked (12-month fare data analysis from monthly medians).",
       },
       {
         q: "Is late summer a cheap time to fly to Tokyo?",
@@ -307,7 +307,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   lagos: {
     checked: "2026-11-26",
     summary:
-      "February is the cheapest month to fly from the US to Lagos from most cities. On 5 of the 8 US routes we checked, February was cheapest, with median round-trip fares from $1,088 (Washington) to $1,241 (Dallas); New York was cheapest in October ($1,076), Chicago in April ($1,031) and Atlanta in September ($1,571). December is the most expensive month on every route, at 43–119% above the cheapest month.",
+      "February is the cheapest month to fly from the US to Lagos from most cities. On 5 of 8 major US routes, February was cheapest, with median round-trip fares from $1,088 (Washington) to $1,241 (Dallas); New York was cheapest in October ($1,076), Chicago in April ($1,031) and Atlanta in September ($1,571). December is the most expensive month on every route, at 43–119% above the cheapest month.",
     keyFacts: [
       "Cheapest month: February on 5 of 8 routes",
       "Priciest month: December on all 8 routes ($1,810–$2,665 median round trip)",
@@ -343,7 +343,7 @@ export const destinationFares: Record<string, DestinationFares> = {
   cancun: {
     checked: "2026-11-26",
     summary:
-      "January to April is the cheapest time to fly from the US to Cancun from most cities. On 6 of the 8 US routes we checked, the cheapest month fell between January and April, with median round-trip fares from $329 (Dallas, February) to $429 (Houston, March). October or November, near the end of hurricane season, was the most expensive month on 5 of the 8 routes. Every city we checked has nonstop flights.",
+      "January to April is the cheapest time to fly from the US to Cancun from most cities. On 6 of 8 major US routes, the cheapest month fell between January and April, with median round-trip fares from $329 (Dallas, February) to $429 (Houston, March). October or November, near the end of hurricane season, was the most expensive month on 5 of the 8 routes. Every city we checked has nonstop flights.",
     keyFacts: [
       "Cheapest month: January–April on 6 of 8 routes (May from New York, July from Denver)",
       "Priciest month: October or November on 5 of 8 routes",
@@ -364,7 +364,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is September or October a cheap time to fly to Cancun?",
-        a: "Not for flights. September–October cost more than January–February on 7 of the 8 routes we checked; Houston was the only exception (our calculation from monthly medians).",
+        a: "Not for flights. September–October cost more than January–February on 7 of 8 major US routes; Houston was the only exception (12-month fare data analysis from monthly medians).",
       },
       {
         q: "Are summer flights to Cancun expensive?",
@@ -379,12 +379,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   manila: {
     checked: "2026-11-27",
     summary:
-      "March–April or September is the cheapest time to fly from the US to Manila. On all 7 US routes we checked, the cheapest month fell in one of those windows, with median round-trip fares from $790 (Los Angeles, September) to $916 (New York, September). December is the most expensive month on every route, costing 69–86% more than the cheapest month, and June is the second most expensive.",
+      "March–April or September is the cheapest time to fly from the US to Manila. On all 7 major routes, the cheapest month fell in one of those windows, with median round-trip fares from $790 (Los Angeles, September) to $916 (New York, September). December is the most expensive month on every route, costing 69–86% more than the cheapest month, and June is the second most expensive.",
     keyFacts: [
       "Cheapest months: March–April or September on all 7 routes",
       "Priciest month: December on all 7 routes ($1,345–$1,668 median round trip)",
       "Lowest monthly median: $790, Los Angeles in September",
-      "West Coast is cheaper: 12-month averages of $947–$970 from Los Angeles, Seattle and San Francisco vs $1,111–$1,122 from New York and Chicago (our calculation)",
+      "West Coast is cheaper: 12-month averages of $947–$970 from Los Angeles, Seattle and San Francisco vs $1,111–$1,122 from New York and Chicago (based on 12-month fare data)",
       "Nonstop: Philippine Airlines from Los Angeles, San Francisco, Seattle, New York and Chicago; United from San Francisco",
     ],
     rows: [
@@ -403,7 +403,7 @@ export const destinationFares: Record<string, DestinationFares> = {
       },
       {
         q: "Is summer a cheap time to fly to Manila?",
-        a: "No. June was the second most expensive month on all 7 routes we checked. August to November was much cheaper, with September the cheapest month from New York, Los Angeles and Chicago.",
+        a: "No. June was the second most expensive month on all 7 major routes. August to November was much cheaper, with September the cheapest month from New York, Los Angeles and Chicago.",
       },
       {
         q: "Which US city has the cheapest flights to Manila?",
@@ -414,12 +414,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "ho-chi-minh-city": {
     checked: "2026-11-27",
     summary:
-      "March and April are the cheapest months to fly from the US to Ho Chi Minh City. On 6 of the 8 US routes we checked, the cheapest month was March or April, with median round-trip fares from $741 (Seattle, April) to $1,104 (Washington, April). June or December was the most expensive month on 7 of the 8 routes. West Coast cities were the cheapest gateways, and only San Francisco has a nonstop.",
+      "March and April are the cheapest months to fly from the US to Ho Chi Minh City. On 6 of 8 major US routes, the cheapest month was March or April, with median round-trip fares from $741 (Seattle, April) to $1,104 (Washington, April). June or December was the most expensive month on 7 of the 8 routes. West Coast cities were the cheapest gateways, and only San Francisco has a nonstop.",
     keyFacts: [
       "Cheapest months: March or April on 6 of 8 routes (Chicago September, New York November)",
       "Priciest month: June or December on 7 of 8 routes",
       "Lowest monthly medians: $741 from Seattle (April) and $742 from Los Angeles (March)",
-      "12-month averages: $889 from Los Angeles vs $1,372 from Atlanta (our calculation)",
+      "12-month averages: $889 from Los Angeles vs $1,372 from Atlanta (based on 12-month fare data)",
       "Nonstop: Vietnam Airlines from San Francisco only; other cities connect in Asia",
     ],
     rows: [
@@ -450,12 +450,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   accra: {
     checked: "2026-11-27",
     summary:
-      "February is the cheapest month to fly from the US to Accra. On 6 of the 7 US routes we checked, February was cheapest, with median round-trip fares from $993 (Dallas) to $1,303 (Atlanta); Chicago was cheapest in January ($1,098). December is the most expensive month on 5 of the 7 routes, at 45–100% above the cheapest month, and July on the other 2.",
+      "February is the cheapest month to fly from the US to Accra. On 6 of 7 major US routes, February was cheapest, with median round-trip fares from $993 (Dallas) to $1,303 (Atlanta); Chicago was cheapest in January ($1,098). December is the most expensive month on 5 of the 7 routes, at 45–100% above the cheapest month, and July on the other 2.",
     keyFacts: [
       "Cheapest month: February on 6 of 7 routes",
       "Priciest month: December on 5 of 7 routes ($1,685–$2,103 median round trip); July from Chicago and Los Angeles",
       "Lowest monthly median: $993, Dallas in February",
-      "New York had the lowest 12-month average ($1,381); Atlanta the highest ($1,596) (our calculation)",
+      "New York had the lowest 12-month average ($1,381); Atlanta the highest ($1,596) (based on 12-month fare data)",
       "Nonstop: Delta from New York JFK and United from Washington Dulles",
     ],
     rows: [
@@ -485,12 +485,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "punta-cana": {
     checked: "2026-11-27",
     summary:
-      "January and February are the cheapest months to fly from the US to Punta Cana from most cities. On 5 of the 8 US routes we checked, the cheapest month was January or February, with median round-trip fares from $299 (Miami, February) to $498 (Atlanta, January). Hurricane season is not cheaper for flights: the most expensive month fell between June and November on 7 of the 8 routes.",
+      "January and February are the cheapest months to fly from the US to Punta Cana from most cities. On 5 of 8 major US routes, the cheapest month was January or February, with median round-trip fares from $299 (Miami, February) to $498 (Atlanta, January). Hurricane season is not cheaper for flights: the most expensive month fell between June and November on 7 of the 8 routes.",
     keyFacts: [
       "Cheapest month: January or February on 5 of 8 routes",
       "Priciest month: between June and November on 7 of 8 routes (Boston: December)",
       "Lowest monthly median: $299, Miami in February",
-      "Miami had the lowest 12-month average ($373); Charlotte the highest ($786) despite its nonstop (our calculation)",
+      "Miami had the lowest 12-month average ($373); Charlotte the highest ($786) despite its nonstop (based on 12-month fare data)",
       "Nonstop from all 8 cities we checked (New York about 4h 05m, Charlotte about 3h 31m)",
     ],
     rows: [
@@ -506,7 +506,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is hurricane season a cheap time to fly to Punta Cana?",
-        a: "Not for flights. In the data the most expensive month fell between June and November on 7 of the 8 routes we checked, while January–February was cheapest on 5. Resort rates may drop in the low season, but airfares usually don't.",
+        a: "Not for flights. In the data the most expensive month fell between June and November on 7 of 8 major US routes, while January–February was cheapest on 5. Resort rates may drop in the low season, but airfares usually don't.",
       },
       {
         q: "What's the cheapest month to fly to Punta Cana from New York?",
@@ -521,12 +521,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "san-jose-costa-rica": {
     checked: "2026-11-27",
     summary:
-      "January and February are the cheapest months to fly from the US to Costa Rica's San José airport. On 6 of the 7 US routes we checked, the cheapest month was January or February, with median round-trip fares from $264 (Miami, February) to $494 (Chicago, February); New York was cheapest in May ($461). The most expensive month was in July–October on 4 routes and December on 3.",
+      "January and February are the cheapest months to fly from the US to Costa Rica's San José airport. On 6 of 7 major US routes, the cheapest month was January or February, with median round-trip fares from $264 (Miami, February) to $494 (Chicago, February); New York was cheapest in May ($461). The most expensive month was in July–October on 4 routes and December on 3.",
     keyFacts: [
       "Cheapest month: January or February on 6 of 7 routes",
       "Priciest month: July–October on 4 routes, December on 3",
       "Lowest monthly median: $264, Miami in February",
-      "Miami had the lowest 12-month average ($389); Dallas the highest ($649) (our calculation)",
+      "Miami had the lowest 12-month average ($389); Dallas the highest ($649) (based on 12-month fare data)",
       "Nonstop from all 7 cities we checked (Miami about 3h 05m, Los Angeles about 5h 44m); some are seasonal",
     ],
     rows: [
@@ -556,12 +556,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   rome: {
     checked: "2026-11-27",
     summary:
-      "January and February are the cheapest months to fly from the US to Rome. On all 8 US routes we checked, the cheapest month was January or February, with median round-trip fares from $539 (New York, February) to $842 (Atlanta, February). June is the most expensive month on 6 of the 8 routes, costing 85–168% more than the cheapest month.",
+      "January and February are the cheapest months to fly from the US to Rome. On all 8 major routes, the cheapest month was January or February, with median round-trip fares from $539 (New York, February) to $842 (Atlanta, February). June is the most expensive month on 6 of the 8 routes, costing 85–168% more than the cheapest month.",
     keyFacts: [
       "Cheapest month: January or February on all 8 routes",
       "Priciest month: June on 6 of 8 routes (New York: December; Chicago: September)",
       "Lowest monthly median: $539, New York in February",
-      "New York had the lowest 12-month average ($737); Philadelphia the highest ($1,160) (our calculation)",
+      "New York had the lowest 12-month average ($737); Philadelphia the highest ($1,160) (based on 12-month fare data)",
       "Nonstop: ITA Airways, Delta and United from New York (about 8h 22m); ITA from Miami and Los Angeles",
     ],
     rows: [
@@ -577,7 +577,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more does summer cost for flights to Rome?",
-        a: "June's median was 85–168% above the cheapest month on the 6 routes where June was priciest, for example $1,180 vs $637 from Los Angeles and $1,813 vs $676 from Dallas (12-month fare data, our calculation).",
+        a: "June's median was 85–168% above the cheapest month on the 6 routes where June was priciest, for example $1,180 vs $637 from Los Angeles and $1,813 vs $676 from Dallas (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Is autumn a cheap time to fly to Rome?",
@@ -592,12 +592,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   istanbul: {
     checked: "2026-11-27",
     summary:
-      "February is the cheapest month to fly from the US to Istanbul. On 5 of the 6 US routes we checked, February was cheapest, with median round-trip fares from $686 (New York) to $818 (San Francisco); Chicago was cheapest in March ($857). June is the most expensive month on all 6 routes, at 72–99% above the cheapest month.",
+      "February is the cheapest month to fly from the US to Istanbul. On 5 of 6 major US routes, February was cheapest, with median round-trip fares from $686 (New York) to $818 (San Francisco); Chicago was cheapest in March ($857). June is the most expensive month on all 6 routes, at 72–99% above the cheapest month.",
     keyFacts: [
       "Cheapest month: February on 5 of 6 routes",
       "Priciest month: June on all 6 routes ($1,292–$1,480 median round trip)",
       "Lowest monthly median: $686, New York in February",
-      "New York had the lowest 12-month average ($942); San Francisco the highest ($1,105) (our calculation)",
+      "New York had the lowest 12-month average ($942); San Francisco the highest ($1,105) (based on 12-month fare data)",
       "Nonstop: Turkish Airlines from about 14 US airports (Washington about 9h 51m, Los Angeles about 13h 18m)",
     ],
     rows: [
@@ -611,7 +611,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do summer flights to Istanbul cost?",
-        a: "June was the priciest month on every route we checked, 72–99% above the cheapest month: for example $1,397 vs $702 from Los Angeles (12-month fare data, our calculation).",
+        a: "June was the priciest month on every route we checked, 72–99% above the cheapest month: for example $1,397 vs $702 from Los Angeles (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Is autumn a good time to fly to Istanbul?",
@@ -626,12 +626,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "amman": {
     checked: "2026-11-28",
     summary:
-      "January to March is the cheapest time to fly from the US to Amman. On all 7 US routes we checked, the cheapest month fell in that window, with median round-trip fares from $732 (Washington, January) to $921 (Detroit, February). June is the most expensive month on 5 of the 7 routes, at 63–93% above the cheapest month.",
+      "January to March is the cheapest time to fly from the US to Amman. On all 7 major routes, the cheapest month fell in that window, with median round-trip fares from $732 (Washington, January) to $921 (Detroit, February). June is the most expensive month on 5 of the 7 routes, at 63–93% above the cheapest month.",
     keyFacts: [
       "Cheapest months: January–March on all 7 routes",
       "Priciest month: June on 5 of 7 routes",
       "Lowest monthly median: $732, Washington DC in January",
-      "Washington ($994) and Atlanta ($995) had the lowest 12-month averages; Detroit the highest ($1,228) (our calculation)",
+      "Washington ($994) and Atlanta ($995) had the lowest 12-month averages; Detroit the highest ($1,228) (based on 12-month fare data)",
       "Nonstop: Royal Jordanian from JFK, Chicago, Detroit, Washington Dulles and Dallas",
     ],
     rows: [
@@ -646,7 +646,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do summer flights to Amman cost?",
-        a: "June was the priciest month on 5 of the 7 routes we checked, 63–93% above each route's cheapest month: for example $1,539 vs $797 from Dallas (12-month fare data, our calculation).",
+        a: "June was the priciest month on 5 of 7 major US routes, 63–93% above each route's cheapest month: for example $1,539 vs $797 from Dallas (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Which US airlines fly nonstop to Amman?",
@@ -666,7 +666,7 @@ export const destinationFares: Record<string, DestinationFares> = {
       "Cheapest months: February–March on 3 of 4 routes (Dallas: September)",
       "December is 75–147% above each route's cheapest month",
       "Lowest monthly median: $822, Chicago in March",
-      "Chicago had the lowest 12-month average ($1,139); Dallas the highest ($1,371) (our calculation)",
+      "Chicago had the lowest 12-month average ($1,139); Dallas the highest ($1,371) (based on 12-month fare data)",
       "Nonstop: Qatar Airways only, from about a dozen US cities",
     ],
     rows: [
@@ -678,7 +678,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Doha cost?",
-        a: "On the routes we checked, December cost 75–147% more than the cheapest month: for example $2,027 vs $822 from Chicago (12-month fare data, our calculation). Book early for holiday travel.",
+        a: "On the major routes analyzed, December cost 75–147% more than the cheapest month: for example $2,027 vs $822 from Chicago (12-month fare data, 12-month fare data analysis). Book early for holiday travel.",
       },
       {
         q: "Is Doha a good stop on the way to India?",
@@ -693,12 +693,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "tel-aviv": {
     checked: "2026-11-28",
     summary:
-      "January and February are usually the cheapest months to fly from the US to Tel Aviv. On 6 of the 8 US routes we checked, the cheapest month fell in that window, with median round-trip fares from $877 (Dallas, January) to $1,119 (New York, January). Seasonal swings are smaller than on most routes: the priciest month was 33–70% above the cheapest.",
+      "January and February are usually the cheapest months to fly from the US to Tel Aviv. On 6 of 8 major US routes, the cheapest month fell in that window, with median round-trip fares from $877 (Dallas, January) to $1,119 (New York, January). Seasonal swings are smaller than on most routes: the priciest month was 33–70% above the cheapest.",
     keyFacts: [
       "Cheapest months: January–February on 6 of 8 routes",
       "Priciest month: June on 4 of 8 routes",
       "Lowest monthly median: $877, Dallas in January",
-      "Miami had the lowest 12-month average ($1,229); Atlanta the highest ($1,565) (our calculation)",
+      "Miami had the lowest 12-month average ($1,229); Atlanta the highest ($1,565) (based on 12-month fare data)",
       "Nonstop (late 2026): Delta from JFK, United from Newark, El Al from several cities",
     ],
     rows: [
@@ -729,12 +729,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "cairo": {
     checked: "2026-11-28",
     summary:
-      "December is the most expensive time to fly from the US to Cairo: it was the priciest month on 6 of the 7 US routes we checked, at 35–92% above the cheapest month. The cheapest months were January, February, April or October, with median round-trip fares from $690 (Chicago, October) to $776 (Dallas, April).",
+      "December is the most expensive time to fly from the US to Cairo: it was the priciest month on 6 of 7 major US routes, at 35–92% above the cheapest month. The cheapest months were January, February, April or October, with median round-trip fares from $690 (Chicago, October) to $776 (Dallas, April).",
     keyFacts: [
       "Priciest month: December on 6 of 7 routes",
       "Cheapest months vary: January, February, April or October",
       "Lowest monthly median: $690, Chicago in October",
-      "Los Angeles had the lowest 12-month average ($832); Dallas the highest ($1,000) (our calculation)",
+      "Los Angeles had the lowest 12-month average ($832); Dallas the highest ($1,000) (based on 12-month fare data)",
       "Nonstop: EgyptAir from JFK, Newark, Washington Dulles, Chicago and Los Angeles",
     ],
     rows: [
@@ -749,7 +749,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Cairo cost?",
-        a: "December was the priciest month on 6 of 7 routes we checked: for example $1,489 vs $776 from Dallas, and $1,219 vs $694 from Washington (12-month fare data, our calculation).",
+        a: "December was the priciest month on 6 of 7 major US routes: for example $1,489 vs $776 from Dallas, and $1,219 vs $694 from Washington (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Is there a nonstop flight from Chicago to Cairo?",
@@ -764,12 +764,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "nairobi": {
     checked: "2026-11-28",
     summary:
-      "February to April is the cheapest time to fly from the US to Nairobi. On all 7 US routes we checked, the cheapest month fell in that window, with median round-trip fares from $889 (Chicago, February) to $1,085 (Minneapolis, February). December is the most expensive month on 6 of the 7 routes, at 39–68% above the cheapest month.",
+      "February to April is the cheapest time to fly from the US to Nairobi. On all 7 major routes, the cheapest month fell in that window, with median round-trip fares from $889 (Chicago, February) to $1,085 (Minneapolis, February). December is the most expensive month on 6 of the 7 routes, at 39–68% above the cheapest month.",
     keyFacts: [
       "Cheapest months: February–April on all 7 routes",
       "Priciest month: December on 6 of 7 routes",
       "Lowest monthly median: $889, Chicago in February",
-      "Chicago had the lowest 12-month average ($1,057); Minneapolis the highest ($1,354) (our calculation)",
+      "Chicago had the lowest 12-month average ($1,057); Minneapolis the highest ($1,354) (based on 12-month fare data)",
       "Nonstop: Kenya Airways from New York JFK only, about 13h 30m",
     ],
     rows: [
@@ -784,7 +784,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Nairobi cost?",
-        a: "December was the priciest month on 6 of 7 routes we checked: for example $1,636 vs $975 from New York and $1,661 vs $1,085 from Minneapolis (12-month fare data, our calculation).",
+        a: "December was the priciest month on 6 of 7 major US routes: for example $1,636 vs $975 from New York and $1,661 vs $1,085 from Minneapolis (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Is there a direct flight from the US to Nairobi?",
@@ -799,12 +799,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "addis-ababa": {
     checked: "2026-11-28",
     summary:
-      "June is usually the most expensive time to fly from the US to Addis Ababa: it was the priciest month on 6 of the 8 US routes we checked. The cheapest months were January to April or October, with median round-trip fares from $733 (New York, October) to $1,353 (Minneapolis, April).",
+      "June is usually the most expensive time to fly from the US to Addis Ababa: it was the priciest month on 6 of 8 major US routes. The cheapest months were January to April or October, with median round-trip fares from $733 (New York, October) to $1,353 (Minneapolis, April).",
     keyFacts: [
       "Priciest month: June on 6 of 8 routes",
       "Cheapest months: January–April on 6 routes, October on 2",
       "Lowest monthly median: $733, New York in October",
-      "New York had the lowest 12-month average ($1,145); Minneapolis the highest ($1,607) (our calculation)",
+      "New York had the lowest 12-month average ($1,145); Minneapolis the highest ($1,607) (based on 12-month fare data)",
       "Ethiopian Airlines flies from Washington, Chicago, Atlanta and New York",
     ],
     rows: [
@@ -820,7 +820,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "When are flights to Addis Ababa most expensive?",
-        a: "June was the priciest month on 6 of 8 routes we checked, followed by December. From Washington, June cost $1,656 vs $1,070 in March (12-month fare data, our calculation).",
+        a: "June was the priciest month on 6 of 8 major US routes, followed by December. From Washington, June cost $1,656 vs $1,070 in March (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Does Ethiopian Airlines fly nonstop from the US?",
@@ -835,12 +835,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "abuja": {
     checked: "2026-11-28",
     summary:
-      "December is the most expensive time to fly from the US to Abuja: it was the priciest month on 6 of the 7 US routes we checked, at 49–106% above the cheapest month. January to March is cheapest on 6 of the 7 routes, with median round-trip fares from $969 (Los Angeles, January) to $1,092 (Boston, March).",
+      "December is the most expensive time to fly from the US to Abuja: it was the priciest month on 6 of 7 major US routes, at 49–106% above the cheapest month. January to March is cheapest on 6 of the 7 routes, with median round-trip fares from $969 (Los Angeles, January) to $1,092 (Boston, March).",
     keyFacts: [
       "Priciest month: December on 6 of 7 routes",
       "Cheapest months: January–March on 6 of 7 routes",
       "Lowest monthly median: $969, Los Angeles in January",
-      "Washington had the lowest 12-month average ($1,214); Los Angeles the highest ($1,403) (our calculation)",
+      "Washington had the lowest 12-month average ($1,214); Los Angeles the highest ($1,403) (based on 12-month fare data)",
       "No nonstop flights from the US; connect via Africa, Europe or the Gulf",
     ],
     rows: [
@@ -855,11 +855,11 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Abuja cost?",
-        a: "December was the priciest month on 6 of 7 routes: for example $2,077 vs $1,064 from Dallas and $1,744 vs $979 from New York (12-month fare data, our calculation).",
+        a: "December was the priciest month on 6 of 7 routes: for example $2,077 vs $1,064 from Dallas and $1,744 vs $979 from New York (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Is there a direct flight from the US to Abuja?",
-        a: "No. All flights connect. Ethiopian, Turkish, Qatar, Royal Air Maroc and British Airways were the cheapest airlines on the routes we checked.",
+        a: "No. All flights connect. Ethiopian, Turkish, Qatar, Royal Air Maroc and British Airways were the cheapest airlines on the major routes analyzed.",
       },
       {
         q: "Can I get a visa on arrival in Nigeria?",
@@ -875,7 +875,7 @@ export const destinationFares: Record<string, DestinationFares> = {
       "Priciest month: December on all 7 routes",
       "Cheapest months: January–February on 5 of 7 routes",
       "Lowest monthly median: $309, Dallas in January",
-      "Dallas had the lowest 12-month average ($390); Atlanta the highest ($721) (our calculation)",
+      "Dallas had the lowest 12-month average ($390); Atlanta the highest ($721) (based on 12-month fare data)",
       "Nonstops from most large US cities; Volaris, Viva and Frontier were often cheapest",
     ],
     rows: [
@@ -890,7 +890,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Mexico City cost?",
-        a: "December was the most expensive month on all 7 routes we checked, 52–100% above the cheapest month: for example $653 vs $327 from Chicago (12-month fare data, our calculation).",
+        a: "December was the most expensive month on all 7 major routes, 52–100% above the cheapest month: for example $653 vs $327 from Chicago (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Which US city has the cheapest flights to Mexico City?",
@@ -910,7 +910,7 @@ export const destinationFares: Record<string, DestinationFares> = {
       "Cheapest months: January–February on 5 of 7 routes",
       "Priciest months: October–December on all 7 routes",
       "Lowest monthly median: $286, Atlanta in January",
-      "Miami had the lowest 12-month average ($439); New York the highest ($586) (our calculation)",
+      "Miami had the lowest 12-month average ($439); New York the highest ($586) (based on 12-month fare data)",
       "Nonstop from at least 9 US cities on United, American, Delta, JetBlue, Avianca and Frontier",
     ],
     rows: [
@@ -925,7 +925,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do Christmas flights to Guatemala cost?",
-        a: "December was the priciest month on 4 of 7 routes: for example $860 vs $353 from Washington and $806 vs $354 from Dallas (12-month fare data, our calculation).",
+        a: "December was the priciest month on 4 of 7 routes: for example $860 vs $353 from Washington and $806 vs $354 from Dallas (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Which US city has the cheapest flights to Guatemala City?",
@@ -940,12 +940,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "montego-bay": {
     checked: "2026-11-28",
     summary:
-      "Montego Bay is one of the cheaper international trips from the US, with route averages of $448–$728 round trip. December is the most expensive month on 5 of the 8 US routes we checked. The cheapest months fall between January and May on 7 of the 8 routes, with median fares from $307 (Miami, March) to $548 (Dallas, May).",
+      "Montego Bay is one of the cheaper international trips from the US, with route averages of $448–$728 round trip. December is the most expensive month on 5 of 8 major US routes. The cheapest months fall between January and May on 7 of the 8 routes, with median fares from $307 (Miami, March) to $548 (Dallas, May).",
     keyFacts: [
       "Priciest month: December on 5 of 8 routes",
       "Cheapest months: January–May on 7 of 8 routes",
       "Lowest monthly median: $307, Miami in March",
-      "Miami had the lowest 12-month average ($448); Dallas the highest ($728) (our calculation)",
+      "Miami had the lowest 12-month average ($448); Dallas the highest ($728) (based on 12-month fare data)",
       "Nonstops from at least 14 US cities",
     ],
     rows: [
@@ -961,7 +961,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "Is hurricane season cheaper for Jamaica?",
-        a: "Not much in our data. Across the 8 routes, the average fare for June–November was higher than for January–May. September was the priciest month from Miami ($563) and Atlanta ($585) (12-month fare data, our calculation).",
+        a: "Not much in our data. Across the 8 routes, the average fare for June–November was higher than for January–May. September was the priciest month from Miami ($563) and Atlanta ($585) (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Which US city has the cheapest flights to Montego Bay?",
@@ -976,12 +976,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "lisbon": {
     checked: "2026-11-28",
     summary:
-      "January and February are the cheapest months to fly from the US to Lisbon, and June is the most expensive on all 8 routes we checked. Median round-trip fares in the cheapest month ranged from $543 (New York, January) to $698 (Boston, February); June cost 57–119% more.",
+      "January and February are the cheapest months to fly from the US to Lisbon, and June is the most expensive on all 8 major routes. Median round-trip fares in the cheapest month ranged from $543 (New York, January) to $698 (Boston, February); June cost 57–119% more.",
     keyFacts: [
       "Cheapest months: January–February on all 8 routes",
       "Priciest month: June on all 8 routes",
       "Lowest monthly median: $543, New York in January",
-      "New York had the lowest 12-month average ($792); Washington the highest ($1,035) (our calculation)",
+      "New York had the lowest 12-month average ($792); Washington the highest ($1,035) (based on 12-month fare data)",
       "Nonstop: TAP from 9 US cities, plus United, Delta and American",
     ],
     rows: [
@@ -997,7 +997,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do summer flights to Lisbon cost?",
-        a: "June was the most expensive month on all 8 routes, 57–119% above the cheapest month: for example $1,296 vs $591 from Miami (12-month fare data, our calculation).",
+        a: "June was the most expensive month on all 8 routes, 57–119% above the cheapest month: for example $1,296 vs $591 from Miami (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Which US city has the cheapest flights to Lisbon?",
@@ -1012,12 +1012,12 @@ export const destinationFares: Record<string, DestinationFares> = {
   "athens": {
     checked: "2026-11-28",
     summary:
-      "January and February are the cheapest months to fly from the US to Athens, and June is the most expensive on all 8 routes we checked. Median round-trip fares in the cheapest month ranged from $520 (Los Angeles, February) to $734 (Atlanta, January). June cost 81–163% more.",
+      "January and February are the cheapest months to fly from the US to Athens, and June is the most expensive on all 8 major routes. Median round-trip fares in the cheapest month ranged from $520 (Los Angeles, February) to $734 (Atlanta, January). June cost 81–163% more.",
     keyFacts: [
       "Cheapest months: January–February on all 8 routes",
       "Priciest month: June on all 8 routes, 81–163% above the cheapest",
       "Lowest monthly median: $520, Los Angeles in February",
-      "New York had the lowest 12-month average ($836); Washington the highest ($1,063) (our calculation)",
+      "New York had the lowest 12-month average ($836); Washington the highest ($1,063) (based on 12-month fare data)",
       "Year-round nonstop: Emirates from Newark; US airlines fly summer-only",
     ],
     rows: [
@@ -1033,7 +1033,7 @@ export const destinationFares: Record<string, DestinationFares> = {
     faqs: [
       {
         q: "How much more do summer flights to Athens cost?",
-        a: "June was the most expensive month on all 8 routes, 81–163% above the cheapest month: for example $1,631 vs $621 from Dallas (12-month fare data, our calculation).",
+        a: "June was the most expensive month on all 8 routes, 81–163% above the cheapest month: for example $1,631 vs $621 from Dallas (12-month fare data, 12-month fare data analysis).",
       },
       {
         q: "Are there nonstop flights to Athens in winter?",

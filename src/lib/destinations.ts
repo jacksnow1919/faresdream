@@ -421,7 +421,7 @@ export const destinations: Destination[] = [
     tips: [
       "US citizens can stay up to 90 days in any 180-day period in the Schengen area; the EU's Entry/Exit System now records fingerprints and a photo at the border.",
       "ETIAS is not yet in operation; check travel-europe.europa.eu for the start date before you travel.",
-      "Compare nonstops with one-stop fares via London, Madrid, Lisbon or Reykjavik; one-stops were the cheapest airlines on most routes we checked.",
+      "Compare nonstops with one-stop fares via London, Madrid, Lisbon or Reykjavik; one-stops were the cheapest airlines on most the major routes analyzed.",
     ],
   },
   {
@@ -449,7 +449,7 @@ export const destinations: Destination[] = [
     tips: [
       "US citizens with ordinary passports don't need a visa for tourist stays of up to 90 days in 180 (Turkish Ministry of Foreign Affairs). Your passport must be valid at least 60 days beyond your stay.",
       "Flying on to Asia, Africa or the Middle East? Turkish Airlines' free Touristanbul city tour is open to international transfer passengers with a 6–24 hour layover.",
-      "Compare the Turkish Airlines nonstop with one-stop fares on Lufthansa, British Airways or Air France; they were among the cheapest airlines on 5 of the 6 routes we checked.",
+      "Compare the Turkish Airlines nonstop with one-stop fares on Lufthansa, British Airways or Air France; they were among the cheapest airlines on 5 of 6 major US routes.",
     ],
   },
   {
@@ -632,7 +632,7 @@ export const destinations: Destination[] = [
     cheapest:
       "In recent fare data, February to April is the cheapest time to fly to Nairobi from all 7 US cities we checked. December is the most expensive month from 6 of the 7.",
     fromUs:
-      "Kenya Airways flies nonstop from New York JFK, taking about 13h 30m to Nairobi. From other US cities you connect: Turkish Airlines, Qatar Airways, Etihad, Delta/Air France and Ethiopian were among the cheapest airlines on the routes we checked.",
+      "Kenya Airways flies nonstop from New York JFK, taking about 13h 30m to Nairobi. From other US cities you connect: Turkish Airlines, Qatar Airways, Etihad, Delta/Air France and Ethiopian were among the cheapest airlines on the major routes analyzed.",
     transfer:
       "Taxis and ride-hailing apps are the usual way into the city. The Nairobi Expressway links the airport area with Westlands and cuts travel time at busy hours.",
     tips: [
@@ -686,7 +686,7 @@ export const destinations: Destination[] = [
     cheapest:
       "In recent fare data, January to March is the cheapest time to fly to Abuja from 6 of the 7 US cities we checked. December is the most expensive month from 6 of the 7.",
     fromUs:
-      "No airline flies nonstop from the US to Abuja. Ethiopian Airlines, Turkish Airlines, Qatar Airways, Royal Air Maroc and British Airways were the cheapest airlines on the routes we checked. You can also fly nonstop to Lagos and connect on a domestic flight.",
+      "No airline flies nonstop from the US to Abuja. Ethiopian Airlines, Turkish Airlines, Qatar Airways, Royal Air Maroc and British Airways were the cheapest airlines on the major routes analyzed. You can also fly nonstop to Lagos and connect on a domestic flight.",
     transfer:
       "Taxis and ride-hailing apps such as Bolt and Uber are the usual way into the city.",
     tips: [
@@ -714,7 +714,7 @@ export const destinations: Destination[] = [
     cheapest:
       "In recent fare data, January or February is the cheapest month to fly to Mexico City from 5 of the 7 US cities we checked. December is the most expensive month from all 7.",
     fromUs:
-      "Nonstop flights leave from most large US cities, including Los Angeles, Chicago, Dallas, Houston, New York, Miami, Atlanta and San Francisco. Dallas–Mexico City takes about 2h 50m and Los Angeles–Mexico City about 3h 45m. Volaris, Viva and Frontier were the cheapest airlines on most routes we checked.",
+      "Nonstop flights leave from most large US cities, including Los Angeles, Chicago, Dallas, Houston, New York, Miami, Atlanta and San Francisco. Dallas–Mexico City takes about 2h 50m and Los Angeles–Mexico City about 3h 45m. Volaris, Viva and Frontier were the cheapest airlines on most the major routes analyzed.",
     transfer:
       "Metrobús Line 4 links both terminals with central Mexico City and Reforma for MXN 30. Use the authorised taxi booths inside the terminal, or a ride-hailing app.",
     tips: [

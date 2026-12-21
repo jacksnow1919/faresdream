@@ -129,7 +129,7 @@ export const tokyoGuide: Guide = {
       id: "method",
       heading: "What the numbers are",
       paragraphs: [
-        `For each of 7 routes (New York, Los Angeles, San Francisco, Seattle, Chicago, Dallas and Atlanta to Tokyo) we use the median round-trip economy fare for each departure month, from fare searches over the past 12 months, read on ${checkedLong}. A median is the middle price: half the fares were cheaper and half more expensive, so one unusual fare can't skew it. Every fare figure on this page is a median. The "typical" figure for each city is the middle of its 12 monthly medians (our calculation).`,
+        `For each of 7 routes (New York, Los Angeles, San Francisco, Seattle, Chicago, Dallas and Atlanta to Tokyo) we use the median round-trip economy fare for each departure month, from fare searches over the past 12 months, read on ${checkedLong}. A median is the middle price: half the fares were cheaper and half more expensive, so one unusual fare can't skew it. Every fare figure on this page is a median. The "typical" figure for each city is the middle of its 12 monthly medians (based on 12-month fare data).`,
         "The same figures power our Tokyo page, so the numbers match across the site. Not covered yet: Houston, Boston, Washington DC, Miami and other US cities; business class; and how far ahead to book. We will add them when we have the data.",
       ],
     },

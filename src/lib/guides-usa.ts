@@ -30,7 +30,7 @@ export const usaGuides: Guide[] = [
       "The cheapest months to fly to Hawaii are January and February, and the most expensive are December and June. Los Angeles–Honolulu averaged $339 round trip in February against $546 in December in 12-month fare data. Booking 5 to 13 weeks ahead saved 17% to 34% compared with booking in the last two weeks.",
     keyFacts: [
       "Cheapest month: February from Los Angeles and New York; January from San Francisco and Seattle.",
-      "Most expensive: December on four of the five routes we checked; June from Seattle.",
+      "Most expensive: December on four of the five the major routes analyzed; June from Seattle.",
       "The priciest month cost 58% to 63% more than the cheapest on every route.",
       "Saturday was the most expensive day to fly on all five routes.",
       "Maui (Kahului) cost about the same as Honolulu from Los Angeles: $353 vs $339 in February.",
@@ -99,7 +99,7 @@ export const usaGuides: Guide[] = [
           "March–May: not among the cheapest or the two priciest months on any route we checked.",
           "June–July: summer peak. June was the priciest month from Seattle and second priciest from LA and San Francisco; July second priciest from New York and LA–Maui.",
           "August–November: not among the two priciest months on any route we checked, though Thanksgiving week is busy.",
-          "December: the most expensive month on four of the five routes we checked.",
+          "December: the most expensive month on four of the five the major routes analyzed.",
         ],
       },
       {
@@ -328,7 +328,7 @@ export const usaGuides: Guide[] = [
       },
       {
         q: "What day is cheapest to fly to Orlando?",
-        a: "Tuesday on four of the five routes we checked. Friday or Sunday was the most expensive.",
+        a: "Tuesday on four of the five the major routes analyzed. Friday or Sunday was the most expensive.",
       },
     ],
     sources: [
@@ -358,7 +358,7 @@ export const usaGuides: Guide[] = [
     updated: "2026-11-18",
     author: "FaresDream Travel Desk",
     answer:
-      "January is the cheapest month to fly to Las Vegas; it was cheapest (or tied) on all five routes we checked. The most expensive months depend on where you start: summer from Los Angeles and Dallas, October from New York and Chicago. Booking 5 to 12 weeks ahead saved 33% to 51% compared with booking in the last two weeks.",
+      "January is the cheapest month to fly to Las Vegas; it was cheapest (or tied) on all five the major routes analyzed. The most expensive months depend on where you start: summer from Los Angeles and Dallas, October from New York and Chicago. Booking 5 to 12 weeks ahead saved 33% to 51% compared with booking in the last two weeks.",
     keyFacts: [
       "Cheapest month: January on all five routes (tied with February from Los Angeles).",
       "Los Angeles–Las Vegas averaged $108 round trip in January against $213 in July.",
@@ -477,7 +477,7 @@ export const usaGuides: Guide[] = [
     faqs: [
       {
         q: "What is the cheapest month to fly to Las Vegas?",
-        a: "January. It was the cheapest month on all five routes we checked, tied with February from Los Angeles ($108 round trip).",
+        a: "January. It was the cheapest month on all five the major routes analyzed, tied with February from Los Angeles ($108 round trip).",
       },
       {
         q: "What is the most expensive month to fly to Las Vegas?",
@@ -519,7 +519,7 @@ export const usaGuides: Guide[] = [
     updated: "2026-11-26",
     author: "FaresDream Travel Desk",
     answer:
-      "January is the cheapest month to fly to New York from most US cities, and February from Atlanta and Miami. Los Angeles–New York averaged $247 round trip in January against $484 in June in 12-month fare data. Wednesday was usually the cheapest day and Sunday the most expensive on all 7 routes we checked. Booking 5 to 24 weeks ahead saved 29% to 43% compared with booking in the last two weeks.",
+      "January is the cheapest month to fly to New York from most US cities, and February from Atlanta and Miami. Los Angeles–New York averaged $247 round trip in January against $484 in June in 12-month fare data. Wednesday was usually the cheapest day and Sunday the most expensive on all 7 major routes. Booking 5 to 24 weeks ahead saved 29% to 43% compared with booking in the last two weeks.",
     keyFacts: [
       "Cheapest month: January from Los Angeles, Chicago, San Francisco, Dallas and Orlando; February from Atlanta and Miami.",
       "Sunday was the most expensive day to fly on all 7 routes, up to 27% above an average day.",

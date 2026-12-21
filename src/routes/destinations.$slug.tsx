@@ -318,7 +318,7 @@ function FareData({ d, fares }: { d: Destination; fares: DestinationFares }) {
           Flights to {d.city} by US city: cheapest month, day and airlines
         </SectionTitle>
         <p className="mt-2 text-sm text-foreground/80">
-          Median round-trip economy fares from the past 12 months, checked {checked}. Fares on your dates will differ.
+          Median round-trip economy fares (per person, incl. taxes & fees) from the past 12 months, checked {checked}. Fares on your dates will differ.
         </p>
         <div className="mt-3 overflow-x-auto">
           <table className="w-full min-w-[640px] text-left text-sm">
@@ -352,7 +352,7 @@ function FareData({ d, fares }: { d: Destination; fares: DestinationFares }) {
       <Card>
         <SectionTitle>Month-by-month fares to {d.city}</SectionTitle>
         <p className="mt-2 text-sm text-foreground/80">
-          Median round-trip fare (USD). Green is cheaper, red is pricier, compared within each row.
+          Median round-trip fare per person (USD, taxes incl.). Green is cheaper, red is pricier, compared within each row.
         </p>
         <div className="mt-3 overflow-x-auto">
           <table className="w-full min-w-[760px] text-center text-xs">

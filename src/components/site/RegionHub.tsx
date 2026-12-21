@@ -133,7 +133,7 @@ export function RegionHubPage({ slug }: { slug: RegionHub["slug"] }) {
             </table>
           </div>
           <p className="mt-2 text-xs text-muted-foreground">
-            Median round-trip economy fares by month from major US cities. "Lowest monthly median" is the cheapest
+            Median round-trip economy fares per person by month (taxes incl.) from major US cities. "Lowest monthly median" is the cheapest
             single month on any one route, not a price you are guaranteed to find.
           </p>
         </section>
@@ -224,7 +224,7 @@ export function RegionHubPage({ slug }: { slug: RegionHub["slug"] }) {
             </table>
           </div>
           <p className="mt-2 text-xs text-muted-foreground">
-            Lowest monthly median round-trip fare on each route, and the month it falls in. "nonstop" means nonstop flights
+            Lowest monthly median round-trip fare per person on each route (taxes incl.), and the month it falls in. "nonstop" means nonstop flights
             operate on that route; no label means our fare data did not list one. The cheapest fares are often one-stop. A dash means we don't track that route yet.
           </p>
         </section>
