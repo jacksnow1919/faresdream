@@ -794,7 +794,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     hub: "Dallas/Fort Worth (DFW), Charlotte, Chicago O'Hare, Los Angeles, Miami, New York JFK, Philadelphia, Phoenix, Washington DCA",
     alliance: "oneworld (founding member)",
     summary:
-      "American Airlines is the world's largest airline by fleet size with 10 US hubs. Flagship Suite with closing doors is available on 777-300ER and 787-9 aircraft on select long-haul routes.",
+      "American Airlines is the world's largest airline by fleet size and revenue passenger miles, operating over 950 aircraft to 350+ destinations worldwide. With 10 US hubs, American offers more domestic departures than any other carrier. The airline's Flagship Suite business class on Boeing 777-300ER aircraft features private suites with closing doors, direct aisle access, and lie-flat beds—the only US carrier with door suites in business class. American is a founding member of the oneworld alliance, giving AAdvantage members access to partners like British Airways, Cathay Pacific, Japan Airlines, and Qantas.",
     usAirports: [
       { code: "DFW", city: "Dallas/Fort Worth", note: "Largest hub" },
       { code: "CLT", city: "Charlotte", note: "East Coast hub" },
@@ -807,7 +807,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "DCA", city: "Washington Reagan", note: "Shuttle hub" },
     ],
     usNote:
-      "American's 777-300ER with Flagship Suite flies from Dallas, Los Angeles, Miami and New York JFK to London, Tokyo and select other destinations.",
+      "American operates 10 US hubs—more than any other carrier. Dallas/Fort Worth is the largest hub globally; Charlotte handles East Coast connections; Miami is the Latin America gateway; Los Angeles and JFK serve long-haul premium routes; Chicago and Philadelphia cover the Midwest and Northeast. American's Boeing 777-300ER aircraft with Flagship Suite (door suites) fly from Dallas, Los Angeles, Miami, and JFK to London Heathrow, São Paulo, Hong Kong, and Tokyo. The 787-9 fleet has updated Flagship seats without doors.",
     baggage: [
       { fare: "Flagship First/Business", checked: "3 bags, 32 kg (70 lb) each", cabin: "2 bags" },
       { fare: "Premium Economy", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 carry-on + personal item" },
@@ -817,15 +817,23 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     baggageNote:
       "AAdvantage credit card holders get first checked bag free on domestic American flights. Elite status includes additional bags.",
     tips: [
-      { title: "Flagship Suite", text: "Only on 777-300ER and select 787-9 aircraft. Check the aircraft type before booking if you want the suite with door." },
-      { title: "Flagship Lounge", text: "Flagship Lounges are at JFK, LAX, Miami, Chicago, Dallas and Philadelphia. Access is for Flagship First/Business international travelers." },
-      { title: "oneworld status", text: "AAdvantage status earns oneworld status—Sapphire at Platinum, Emerald at Executive Platinum." },
+      { title: "Flagship Suite vs Flagship seat", text: "The 777-300ER has Flagship Suite with closing doors. The 787-9 has Flagship seats without doors. Check the aircraft type before booking if you want the door." },
+      { title: "Flagship Lounge", text: "Flagship Lounges at JFK, LAX, Miami, Chicago, Dallas, and Philadelphia have à la carte dining, premium bars, and spa showers. Access for Flagship First/Business international travelers." },
+      { title: "oneworld sweet spots", text: "AAdvantage miles can book British Airways Club Suite (door suite) for 57,500 miles, Cathay Pacific business for 70,000, or Qantas first for 115,000 one-way." },
+      { title: "Upgrade priority", text: "Systemwide upgrades (SWUs) can upgrade any fare to business class. Executive Platinum gets 8 SWUs per year, Platinum Pro gets 4." },
+      { title: "Credit card shortcut", text: "Spending $40,000/year on the Citi AAdvantage Executive card earns 10,000 Loyalty Points—a shortcut to status qualification." },
+      { title: "Web Special fares", text: "Look for discounted business class 'Web Special' fares that are 30-50% cheaper than full Flagship fares but still include lounge access and lie-flat seats." },
     ],
     destinations: ["london", "tokyo", "paris"],
     extraFaqs: [
-      { q: "What is American Airlines Flagship Suite?", a: "A private business class suite with a closing door, direct aisle access and a fully flat bed on the Boeing 777-300ER." },
-      { q: "Which American Airlines planes have Flagship Suite?", a: "Boeing 777-300ER has the full suite with door. Some 787-9 aircraft have an updated Flagship seat without the door." },
-      { q: "Is a checked bag free on American Airlines?", a: "Main Cabin includes 1 free checked bag on international flights. Basic Economy does not include any free checked bag." },
+      { q: "What is American Airlines Flagship Suite?", a: "A private business class suite with a closing door, direct aisle access, lie-flat bed, and 18.5-inch screen. Only available on Boeing 777-300ER aircraft flying from Dallas, LA, Miami, and JFK." },
+      { q: "Which American Airlines planes have Flagship Suite?", a: "Only the Boeing 777-300ER has Flagship Suite with closing doors. The 787-9 and 787-8 have updated Flagship business seats without doors. The 777-200 has an older reverse-herringbone seat." },
+      { q: "Is a checked bag free on American Airlines?", a: "Main Cabin includes 1 free checked bag on international flights. Domestic Main Cabin does not include a free bag. Basic Economy never includes free checked bags." },
+      { q: "What is AAdvantage Executive Platinum?", a: "American's top elite status tier requiring $200,000 spent or 200,000 Loyalty Points. Benefits include 8 systemwide upgrades, unlimited domestic upgrades, and bonus miles." },
+      { q: "Can I get upgraded on American Airlines?", a: "Elite members get complimentary upgrades when available. Executive Platinum and Platinum Pro members also get Systemwide Upgrades that work on any fare to any cabin." },
+      { q: "What oneworld airlines can I book with AAdvantage miles?", a: "All oneworld partners including British Airways, Cathay Pacific, Japan Airlines, Qantas, Qatar Airways, Finnair, Iberia, and Royal Air Maroc." },
+      { q: "Where are American Airlines Flagship Lounges?", a: "New York JFK, Los Angeles, Miami, Chicago O'Hare, Dallas/Fort Worth, and Philadelphia. Access for Flagship First and Business passengers on international flights." },
+      { q: "What is American Airlines Premium Economy?", a: "A cabin between economy and business with extra legroom, wider seats, enhanced meals, and 2 free checked bags. Called 'Premium Economy' on widebody international flights." },
     ],
     sources: [
       { label: "American: baggage", url: "https://www.aa.com/i18n/travel-info/baggage/baggage.jsp" },
@@ -837,7 +845,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     hub: "Newark, Chicago O'Hare, Denver, Houston, Los Angeles, San Francisco, Washington Dulles",
     alliance: "Star Alliance (founding member)",
     summary:
-      "United Airlines has the largest international route network of any US carrier with 7 hubs. United Polaris business class features lie-flat seats and dedicated lounges with pre-flight dining.",
+      "United Airlines is the third-largest airline in the world by fleet size and has the largest international route network of any US carrier, flying to over 340 destinations from 7 hubs. United Polaris business class features lie-flat seats with direct aisle access and dedicated Polaris Lounges with pre-flight à la carte dining at six major US airports. The airline is a founding member of Star Alliance, giving MileagePlus members access to 26 partner airlines worldwide. United operates the most Boeing 777s and 787 Dreamliners of any US carrier, with Premium Plus (premium economy) available on most long-haul flights.",
     usAirports: [
       { code: "EWR", city: "Newark", note: "Transatlantic hub" },
       { code: "ORD", city: "Chicago O'Hare", note: "Global hub" },
@@ -848,7 +856,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "IAD", city: "Washington Dulles", note: "East Coast international" },
     ],
     usNote:
-      "United Polaris Lounges are at Newark, Chicago, Houston, Los Angeles, San Francisco and Washington Dulles.",
+      "United operates from 7 hubs across the US. Newark is the primary transatlantic gateway; San Francisco and Los Angeles serve Asia-Pacific; Houston handles Latin America; Chicago O'Hare is the global connector; Denver covers the Mountain West; and Washington Dulles serves government and diplomatic travelers. United Polaris Lounges with pre-flight dining are at Newark, Chicago, Houston, Los Angeles, San Francisco, and Washington Dulles. The airline flies the most widebody aircraft of any US carrier.",
     baggage: [
       { fare: "United Polaris (Business)", checked: "2 bags, 32 kg (70 lb) each", cabin: "2 bags" },
       { fare: "United Premium Plus", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 carry-on + personal item" },
@@ -858,15 +866,23 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     baggageNote:
       "United credit card holders get first checked bag free. MileagePlus Premier members get additional bags.",
     tips: [
-      { title: "Polaris Lounge dining", text: "Polaris Lounges have à la carte dining—a full meal before your flight so you can sleep on board." },
-      { title: "Star Alliance partners", text: "United miles can be redeemed on Lufthansa, ANA, Singapore Airlines and other Star Alliance carriers." },
-      { title: "No change fees", text: "United eliminated change fees on most tickets (not Basic Economy) for flights starting in the US." },
+      { title: "Polaris Lounge dining", text: "Polaris Lounges have à la carte dining—a full meal before your flight so you can skip the onboard meal and maximize sleep time." },
+      { title: "Star Alliance sweet spots", text: "United miles can book ANA first class Japan–US for 110,000 miles, Lufthansa first for 132,000, or Singapore Suites for 220,000—often with no fuel surcharges." },
+      { title: "No change fees", text: "United eliminated change fees on most tickets (not Basic Economy) for flights starting in the US. Changes to Basic Economy require a $99 fee." },
+      { title: "Premium Plus worth it?", text: "United's premium economy cabin with 38-inch pitch, free alcohol, and 2 free checked bags. Worth the upgrade on 10+ hour flights if business is too expensive." },
+      { title: "PQP earning", text: "United status is based on Premier Qualifying Points (PQP) from spending, not just miles flown. Credit card spending can count toward status." },
+      { title: "Upgrade priority", text: "Complimentary upgrades go to elite status members. 1K > Platinum > Gold > Silver. Book full-fare economy for best upgrade chances." },
     ],
     destinations: ["london", "tokyo", "singapore"],
     extraFaqs: [
-      { q: "What is United Polaris?", a: "United's international business class with lie-flat seats and dedicated Polaris Lounges with pre-flight dining." },
-      { q: "Where are United Polaris Lounges?", a: "Newark, Chicago O'Hare, Houston, Los Angeles, San Francisco, and Washington Dulles." },
-      { q: "Can I use United miles on partner airlines?", a: "Yes. United MileagePlus miles can be redeemed on all Star Alliance airlines." },
+      { q: "What is United Polaris?", a: "United's international business class with lie-flat seats featuring direct aisle access, premium bedding, and dedicated Polaris Lounges with pre-flight à la carte dining." },
+      { q: "Where are United Polaris Lounges?", a: "Newark, Chicago O'Hare, Houston, Los Angeles, San Francisco, and Washington Dulles. Access is for Polaris business class passengers on departure day." },
+      { q: "Can I use United miles on partner airlines?", a: "Yes. United MileagePlus miles can be redeemed on all 26 Star Alliance airlines including Lufthansa, ANA, Singapore Airlines, Air Canada, Swiss, and Turkish Airlines." },
+      { q: "What is United Premium Plus?", a: "United's premium economy cabin with extra legroom (38 inches), wider seats, free alcohol, enhanced meals, and 2 free checked bags. Available on most long-haul international flights." },
+      { q: "Does United have a first class?", a: "United has domestic first class on 2-cabin aircraft, but no international first class. The highest cabin on international widebody flights is Polaris business class." },
+      { q: "How do I earn United status?", a: "Earn Premier Qualifying Points (PQP) from flights and credit card spending. Silver requires 4,000 PQP, Gold 8,000, Platinum 12,000, and 1K requires 18,000 PQP." },
+      { q: "What planes does United fly internationally?", a: "Boeing 777-200/300ER, Boeing 787-8/9/10 Dreamliner, and Boeing 767-300ER. The 777-300ER and 787-10 have the newest Polaris seats." },
+      { q: "Is Wi-Fi free on United?", a: "United offers free Wi-Fi for MileagePlus members on domestic flights (started 2024). International flights have paid Wi-Fi." },
     ],
     sources: [
       { label: "United: baggage", url: "https://www.united.com/en/us/baggage" },
@@ -878,7 +894,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     hub: "No traditional hubs—focus cities: Dallas Love, Denver, Las Vegas, Chicago Midway, Phoenix, Baltimore",
     alliance: "No alliance",
     summary:
-      "Southwest Airlines is the only major US carrier that includes two free checked bags on every fare. Domestic-only network with no assigned seating and no first/business class.",
+      "Southwest Airlines is the largest domestic carrier in the United States by passengers boarded and the only major US airline that includes two free checked bags on every fare. Founded in 1971 and headquartered in Dallas, Southwest operates an all-Boeing 737 fleet to over 120 destinations across the US, Mexico, the Caribbean, and Central America. Unlike traditional carriers, Southwest uses a point-to-point network with no traditional hubs—instead relying on focus cities like Denver, Las Vegas, and Phoenix. The airline is known for no change fees, no assigned seating, and a customer-friendly cancellation policy that gives you a full travel credit instead of a voucher.",
     usAirports: [
       { code: "DAL", city: "Dallas Love Field", note: "Headquarters" },
       { code: "DEN", city: "Denver", note: "Largest focus city" },
@@ -888,22 +904,31 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "BWI", city: "Baltimore", note: "East Coast focus city" },
     ],
     usNote:
-      "Southwest does not fly internationally except to Mexico, Caribbean and Central America.",
+      "Southwest operates from over 120 airports in the US but uses a point-to-point model rather than traditional hub-and-spoke. Focus cities with the most flights include Denver (largest), Dallas Love Field (headquarters), Las Vegas, Phoenix, Chicago Midway, and Baltimore/Washington. Southwest is the only major carrier at Dallas Love Field due to the Wright Amendment legacy. International flights go only to Mexico, the Caribbean, and Central America—no transatlantic or transpacific service.",
     baggage: [
       { fare: "All fares", checked: "2 bags, 23 kg (50 lb) each FREE", cabin: "1 carry-on + 1 personal item" },
     ],
     baggageNote:
       "Two free checked bags on every fare—no other major US airline offers this.",
     tips: [
-      { title: "No assigned seats", text: "Southwest uses open seating. Check in exactly 24 hours before departure for the best boarding position." },
-      { title: "Companion Pass", text: "Earn 135,000 qualifying points in a year and a designated companion flies free for the rest of that year plus the next full year." },
-      { title: "No change fees", text: "All Southwest fares can be changed without a fee." },
+      { title: "No assigned seats", text: "Southwest uses open seating. Check in exactly 24 hours before departure for the best boarding position (A1 is first to board, C60 is last)." },
+      { title: "Companion Pass", text: "Earn 135,000 qualifying points in a calendar year and a designated companion flies free (just pay taxes) for the rest of that year plus the entire next year. Points from credit card sign-up bonuses count toward the total." },
+      { title: "No change fees", text: "All Southwest fares can be changed without a fee. If the new fare is cheaper, you get the difference as travel credit that never expires." },
+      { title: "Early Bird Check-In", text: "Pay $15–$25 per person per flight and Southwest automatically checks you in before the 24-hour window opens. Worth it for peak travel when good boarding positions fill fast." },
+      { title: "Credit card perks", text: "The Southwest Rapid Rewards Priority Card gives 4 upgraded boardings per year, 7,500 anniversary points, and spending counts toward Companion Pass." },
+      { title: "Wanna Get Away Plus vs Wanna Get Away", text: "Plus fares cost more but are transferable if you can't use the flight. Regular Wanna Get Away is non-transferable but cheapest." },
+      { title: "Hawaii flights", text: "Southwest flies to all four main Hawaiian islands from several California airports. These are their longest routes at about 5–6 hours on Boeing 737 MAX aircraft." },
     ],
     destinations: [],
     extraFaqs: [
-      { q: "Does Southwest have business class?", a: "No. Southwest has an all-economy cabin with no first or business class." },
-      { q: "How many bags are free on Southwest?", a: "Two checked bags up to 50 lb each are free on every Southwest fare." },
-      { q: "Does Southwest fly internationally?", a: "Southwest flies to Mexico, the Caribbean and Central America, but not to Europe, Asia or Africa." },
+      { q: "Does Southwest have business class?", a: "No. Southwest has an all-economy cabin with no first or business class. All seats are the same, though seats in the front rows and exit rows have slightly more legroom." },
+      { q: "How many bags are free on Southwest?", a: "Two checked bags up to 50 lb (23 kg) each are free on every Southwest fare. This is unique among major US airlines." },
+      { q: "Does Southwest fly internationally?", a: "Southwest flies to Mexico, the Caribbean, and Central America, but not to Europe, Asia, or Africa. All flights are on Boeing 737 aircraft." },
+      { q: "What is Southwest Companion Pass?", a: "Earn 135,000 qualifying points in a calendar year and a designated companion flies free (just pay taxes) for the rest of that year plus the entire next year. Points from credit card sign-up bonuses count." },
+      { q: "Can I choose my seat on Southwest?", a: "No. Southwest uses open seating. You choose when you board based on your boarding position (A1-A60, B1-B60, C1-C60). Check in exactly 24 hours before departure for the best position." },
+      { q: "What is Early Bird Check-In?", a: "A paid add-on ($15–$25) where Southwest automatically checks you in before the 24-hour window opens. You still board in the A or B group, just not at the very front." },
+      { q: "Does Southwest fly to Hawaii?", a: "Yes. Southwest flies to all four main Hawaiian islands (Honolulu, Maui, Kona, Lihue) from several California airports including Oakland, San Jose, Sacramento, San Diego, and Los Angeles." },
+      { q: "What planes does Southwest fly?", a: "Southwest operates an all-Boeing 737 fleet including 737-700, 737-800, and 737 MAX 8. All aircraft have the same cabin layout with no first or business class." },
     ],
     sources: [
       { label: "Southwest: baggage", url: "https://www.southwest.com/help/baggage" },
@@ -914,7 +939,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     hub: "New York JFK (focus city), Boston, Fort Lauderdale, Los Angeles, Orlando",
     alliance: "No alliance",
     summary:
-      "JetBlue Mint is one of the best transcontinental business class products in the US, featuring private suites with closing doors on A321LR aircraft. JetBlue also flies transatlantic to London and Paris.",
+      "JetBlue Airways is the sixth-largest US carrier and operates one of the best domestic business class products in the country: JetBlue Mint. The airline is based in New York with focus cities at JFK, Boston, Fort Lauderdale, Los Angeles, and Orlando. In 2021, JetBlue began transatlantic service to London Gatwick and Paris, bringing Mint business class with private suites and closing doors to routes previously dominated by legacy carriers. JetBlue is known for free Wi-Fi on all flights, the most legroom in coach of any US airline (32–33 inches standard, up to 41 inches in Even More Space seats), and a modern fleet of Airbus A220s, A320s, and A321LRs. The airline has no first class but positions Mint as a premium alternative at competitive prices.",
     usAirports: [
       { code: "JFK", city: "New York JFK", note: "Largest focus city" },
       { code: "BOS", city: "Boston", note: "Major focus city" },
@@ -923,7 +948,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "MCO", city: "Orlando", note: "Florida focus city" },
     ],
     usNote:
-      "JetBlue Mint transatlantic flies from JFK and Boston to London Gatwick and Paris.",
+      "JetBlue operates from over 100 destinations with its largest presence at New York JFK, which serves as its primary focus city. Boston is the second-largest base and also offers transatlantic Mint service. Fort Lauderdale and Orlando anchor the Florida network, while Los Angeles serves West Coast transcontinental Mint routes. JetBlue doesn't use traditional hubs—it flies a point-to-point model with connecting options. The airline flies to the Caribbean, Latin America, and (since 2021) London Gatwick and Paris CDG with Mint business class.",
     baggage: [
       { fare: "Mint", checked: "2 bags, 32 kg (70 lb) each", cabin: "1 carry-on + 1 personal item" },
       { fare: "Blue Extra", checked: "1 bag, 23 kg (50 lb)", cabin: "1 carry-on + 1 personal item" },
@@ -932,15 +957,23 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     baggageNote:
       "JetBlue credit card holders get first checked bag free. Mosaic members get 2 free checked bags.",
     tips: [
-      { title: "Mint Suite vs Mint Studio", text: "Mint Suite has a closing door. Mint Studio (front row) is larger but no door." },
-      { title: "Transatlantic Mint", text: "JetBlue flies Mint to London Gatwick and Paris from JFK and Boston—often cheaper than legacy carrier business class." },
-      { title: "Free Wi-Fi", text: "JetBlue includes free high-speed Wi-Fi on all flights." },
+      { title: "Mint Suite vs Mint Studio", text: "Mint Suite seats have a closing door for privacy. Mint Studio (front row, seats 1A/1F) is larger with more storage but has no door. Both are lie-flat beds." },
+      { title: "Transatlantic Mint deals", text: "JetBlue Mint to London or Paris often costs $1,500–$2,500 round trip—significantly less than legacy carrier business class on the same routes. Book early for the best prices." },
+      { title: "Free Wi-Fi", text: "JetBlue includes free Fly-Fi (high-speed Wi-Fi) on all flights with no purchase required. Stream movies, work, or browse at no extra cost." },
+      { title: "Even More Space seats", text: "JetBlue's extra-legroom economy seats at the front of the cabin and exit rows have up to 41 inches of pitch. These get early boarding and faster deplaning." },
+      { title: "TrueBlue points never expire", text: "Unlike most airline programs, JetBlue TrueBlue points don't expire as long as your account is open—no need to worry about activity requirements." },
+      { title: "Mosaic status perks", text: "JetBlue's elite status (Mosaic) gets 2 free checked bags, free Even More Space when available, priority boarding, and waived same-day change fees. Earn it at 15,000 tiles or 30 flights plus $5,000 spent." },
     ],
     destinations: ["london", "paris"],
     extraFaqs: [
-      { q: "What is JetBlue Mint?", a: "JetBlue's business class with lie-flat seats and private suites with closing doors on A321LR aircraft." },
-      { q: "Does JetBlue fly to Europe?", a: "Yes. JetBlue Mint flies from New York JFK and Boston to London Gatwick and Paris CDG." },
-      { q: "Is Wi-Fi free on JetBlue?", a: "Yes. JetBlue includes free high-speed Wi-Fi on all flights." },
+      { q: "What is JetBlue Mint?", a: "JetBlue's business class product featuring lie-flat seats in a 1-1 or 2-2 configuration. On A321LR aircraft flying transatlantic, Mint Suites have closing doors for complete privacy." },
+      { q: "Does JetBlue Mint have closing doors?", a: "Yes, on A321LR aircraft (used on London and Paris routes). Mint Suite seats have closing doors. The Mint Studio seats in row 1 are larger but don't have doors." },
+      { q: "Does JetBlue fly to Europe?", a: "Yes. JetBlue flies from JFK and Boston to London Gatwick (LGW) and Paris CDG with Mint business class available on all flights." },
+      { q: "Is Wi-Fi free on JetBlue?", a: "Yes. JetBlue includes free Fly-Fi (high-speed Wi-Fi) on all flights with no purchase required—stream, browse, or work at no extra cost." },
+      { q: "What is the JetBlue legroom like?", a: "JetBlue has the most legroom in coach of any US airline: 32–33 inches in core seats, up to 41 inches in Even More Space seats at the front and exit rows." },
+      { q: "How do I earn JetBlue Mosaic status?", a: "Earn 15,000 tiles in a calendar year, or complete 30 flights plus spend $5,000. Mosaic gets 2 free checked bags, free Even More Space, and priority boarding." },
+      { q: "What planes does JetBlue fly?", a: "JetBlue operates Airbus A220-300, A320, A321neo, and A321LR aircraft. The A321LR flies transatlantic routes with Mint Suites." },
+      { q: "Does JetBlue have a first class?", a: "No traditional first class. JetBlue Mint is their premium product—a lie-flat business class available on transcontinental and transatlantic routes." },
     ],
     sources: [
       { label: "JetBlue: Mint", url: "https://www.jetblue.com/flying-with-us/mint" },
@@ -951,7 +984,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     hub: "Seattle, Los Angeles, San Francisco, Portland, Anchorage",
     alliance: "oneworld (joined 2021)",
     summary:
-      "Alaska Airlines has the best mileage program for redeeming on partner airlines like Cathay Pacific, JAL, and Emirates. Strong West Coast network.",
+      "Alaska Airlines is the fifth-largest US carrier and the dominant airline on the West Coast, with hubs in Seattle, Los Angeles, San Francisco, and Portland. In 2021, Alaska joined the oneworld alliance, giving Mileage Plan members access to redeem miles on partners like Cathay Pacific, JAL, British Airways, and Qantas—often at better rates than those airlines' own programs. Alaska operates an all-Boeing fleet (737s and MAX) plus Embraer 175s on regional routes. The airline is consistently ranked highest in customer satisfaction among traditional carriers and is known for its generous mileage program, annual companion fare benefit for credit card holders, and free texting on all flights.",
     usAirports: [
       { code: "SEA", city: "Seattle", note: "Primary hub" },
       { code: "LAX", city: "Los Angeles", note: "Major hub" },
@@ -960,7 +993,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "ANC", city: "Anchorage", note: "Alaska hub" },
     ],
     usNote:
-      "Alaska doesn't fly long-haul international, but oneworld partnership means you can book partner flights with Alaska miles.",
+      "Alaska Airlines operates from over 120 destinations but concentrates on the West Coast. Seattle is the primary hub with over 300 daily departures. Los Angeles and San Francisco serve as major focus cities for transcontinental traffic. Portland and Anchorage round out the core network. Alaska acquired Virgin America in 2016 and integrated it fully by 2019. The airline doesn't fly long-haul international (only Mexico and Costa Rica), but its oneworld partnership (joined 2021) lets you book partner flights worldwide—including lie-flat business class to Asia and Europe—with Alaska miles.",
     baggage: [
       { fare: "First Class", checked: "2 bags, 23 kg (50 lb) each", cabin: "1 carry-on + 1 personal item" },
       { fare: "Main/Saver", checked: "1 bag, 23 kg (50 lb)", cabin: "1 carry-on + 1 personal item" },
@@ -968,15 +1001,23 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     baggageNote:
       "Alaska credit card holders get first checked bag free plus a companion fare.",
     tips: [
-      { title: "Mileage Plan partners", text: "Alaska miles can book Cathay Pacific business class to Asia, Emirates to Dubai, JAL to Japan—often better value than those airlines' own programs." },
-      { title: "Companion fare", text: "Alaska credit card gives an annual companion fare from $99 (plus taxes)." },
-      { title: "No lie-flat on Alaska", text: "Alaska First Class is recliner seats, not lie-flat beds. For lie-flat, book partner airlines with Alaska miles." },
+      { title: "Best oneworld sweet spots", text: "Alaska miles can book Cathay Pacific business class Hong Kong–US for 50,000 miles one-way, JAL business Japan–US for 60,000, or Emirates first class for 100,000—often better than transferring points elsewhere." },
+      { title: "Companion fare", text: "Alaska Visa cardholders get one companion fare per year: buy one ticket on Alaska and a companion pays just $99 plus taxes. Valid on most Alaska-operated flights." },
+      { title: "No lie-flat on Alaska", text: "Alaska First Class has recliner seats with more legroom, free meals and drinks, but no lie-flat beds. For lie-flat, use Alaska miles to book partner airlines like Cathay Pacific or British Airways." },
+      { title: "Free texting", text: "Alaska includes free iMessage, WhatsApp, and Facebook Messenger on all Wi-Fi-equipped flights. Full internet requires payment." },
+      { title: "Lounge access", text: "Alaska Lounges are in Seattle, Anchorage, Los Angeles, San Francisco, Portland, and New York JFK. First Class passengers and MVP Gold 75K members get free access." },
+      { title: "No award charts for some partners", text: "Alaska moved to dynamic pricing for some partner awards in 2023 but still publishes fixed rates for most oneworld partners. Check the partner award chart on Alaska's website before booking." },
     ],
     destinations: [],
     extraFaqs: [
-      { q: "Does Alaska Airlines have lie-flat seats?", a: "No. Alaska First Class has recliner seats. For lie-flat, use Alaska miles to book partner airlines." },
-      { q: "Can I use Alaska miles on other airlines?", a: "Yes. Alaska Mileage Plan partners include all oneworld airlines plus Emirates." },
-      { q: "Does Alaska fly to Asia or Europe?", a: "Alaska doesn't fly long-haul. Use Alaska miles to book partners like Cathay Pacific or British Airways." },
+      { q: "Does Alaska Airlines have lie-flat seats?", a: "No. Alaska First Class has recliner seats with more legroom. For lie-flat business class, use Alaska miles to book partner airlines like Cathay Pacific, JAL, or British Airways." },
+      { q: "Can I use Alaska miles on other airlines?", a: "Yes. Alaska Mileage Plan partners include all oneworld airlines (American, British Airways, Cathay Pacific, JAL, Qantas, Qatar Airways, etc.) plus non-oneworld partners like Emirates, Icelandair, and Singapore Airlines." },
+      { q: "Does Alaska fly to Asia or Europe?", a: "No. Alaska's only international routes are to Mexico and Costa Rica. For Asia and Europe, use Alaska miles to book oneworld partners like JAL, Cathay Pacific, or British Airways." },
+      { q: "What is the Alaska companion fare?", a: "Alaska Visa cardholders get one companion fare per year: buy one ticket on Alaska and a companion pays just $99 plus taxes. Valid on most Alaska-operated flights within the US." },
+      { q: "What oneworld airlines can I book with Alaska miles?", a: "All oneworld airlines including American, British Airways, Cathay Pacific, Japan Airlines, Qantas, Qatar Airways, Finnair, Iberia, Royal Air Maroc, and others. Alaska also partners with Emirates and Singapore Airlines." },
+      { q: "Can I upgrade on Alaska with miles?", a: "Yes. MVP Gold and Gold 75K members get complimentary upgrades to First Class when available. Others can use miles or cash to upgrade at check-in or online." },
+      { q: "What planes does Alaska fly?", a: "Alaska operates Boeing 737-700, 737-800, 737-900ER, and 737 MAX 9 aircraft, plus Embraer 175s operated by regional partners. All mainline aircraft have First Class and Premium Class cabins." },
+      { q: "Does Alaska have free Wi-Fi?", a: "Alaska offers free texting (iMessage, WhatsApp, Facebook Messenger) on all Wi-Fi-equipped flights. Full internet access requires payment." },
     ],
     sources: [
       { label: "Alaska: baggage", url: "https://www.alaskaair.com/content/travel-info/baggage/checked-bags" },
@@ -987,7 +1028,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     hub: "Fort Lauderdale (FLL), Orlando (MCO), Las Vegas (LAS), Detroit (DTW)",
     alliance: "No alliance",
     summary:
-      "Spirit Airlines is an ultra-low-cost carrier with the lowest base fares in the US—but everything else costs extra. No free checked bags, carry-ons, or seat selection. Best for travelers who pack light and want rock-bottom prices.",
+      "Spirit Airlines is an ultra-low-cost carrier (ULCC) with the lowest base fares in the US. The airline operates an all-Airbus fleet to over 90 destinations across the Americas. Spirit pioneered the unbundled pricing model in the US—the base fare includes only a seat and small personal item (18x14x8 inches), while checked bags, carry-ons, seat selection, drinks, and snacks all cost extra. This model works best for travelers who pack light in a backpack and want rock-bottom prices. Spirit's Big Front Seat offers extra legroom without paying for first class, and the airline's $9 Fare Club (now called Discount Den) offers members-only discounts.",
     usAirports: [
       { code: "FLL", city: "Fort Lauderdale", note: "Largest hub" },
       { code: "MCO", city: "Orlando", note: "Major hub" },
@@ -999,7 +1040,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "ORD", city: "Chicago", note: "O'Hare focus city" },
     ],
     usNote:
-      "Spirit flies to 90+ US cities, Latin America and the Caribbean. No transatlantic or transpacific flights.",
+      "Spirit operates from 90+ US cities with focus on leisure routes. Fort Lauderdale is the largest hub serving Florida and Caribbean destinations; Orlando handles theme park traffic; Las Vegas covers Western leisure travel; Detroit serves the Midwest. Spirit flies throughout Latin America and the Caribbean but has no transatlantic or transpacific routes. In 2024, Spirit filed for Chapter 11 bankruptcy but continues normal operations while restructuring.",
     baggage: [
       { fare: "Bare Fare", checked: "No free bag ($35-$65)", cabin: "1 personal item (18x14x8 in)" },
       { fare: "Big Front Seat", checked: "No free bag", cabin: "1 personal item" },
@@ -1008,17 +1049,23 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     baggageNote:
       "Personal item must fit under seat (18x14x8 in). Carry-ons and checked bags cost extra unless you buy a bundle. Prices are lower if added during booking.",
     tips: [
-      { title: "Personal item size", text: "Spirit's free personal item is small (18x14x8 in). Measure your bag—if it doesn't fit, you'll pay $65+ at the gate." },
-      { title: "Big Front Seat", text: "Spirit's Big Front Seat has more legroom (36 in) and width, but no extra baggage. Worth it on 3+ hour flights." },
-      { title: "Book bags in advance", text: "Checked bags are $35-$45 during booking, $55 at check-in, $65+ at the gate. Add bags when you book." },
-      { title: "No seat selection", text: "Bare Fare assigns seats at check-in. Pay $5-$50 to choose your seat, or risk a middle seat in back." },
+      { title: "Personal item size", text: "Spirit's free personal item is small (18x14x8 in)—about the size of a backpack that fits under the seat. Measure your bag—if it doesn't fit the sizer, you'll pay $65+ at the gate for a carry-on." },
+      { title: "Big Front Seat", text: "Spirit's Big Front Seat has 36 inches of legroom and extra width for about $25-$75 more. No extra baggage included, but worth it on 3+ hour flights." },
+      { title: "Book bags in advance", text: "Checked bags are $35-$45 during booking, $55 at check-in, $65+ at the gate. The price only goes up, so add bags when you book." },
+      { title: "Discount Den membership", text: "Pay $69.95/year for the Spirit Discount Den (formerly $9 Fare Club) to access members-only fares. Worth it if you fly Spirit 2+ times a year." },
+      { title: "Bundle vs à la carte", text: "Spirit's bundles (Go, Shortcut) include bags and seats at a discount vs buying separately. Compare total cost before choosing Bare Fare." },
+      { title: "Seat assignment", text: "Bare Fare assigns seats at check-in. Pay $5-$50 to choose your seat, or check in exactly 24 hours early to get the best remaining free seat." },
     ],
     destinations: ["cancun", "punta-cana", "san-jose-costa-rica"],
     extraFaqs: [
-      { q: "Does Spirit include a checked bag?", a: "No. Spirit's base fare includes only a small personal item (18x14x8 in). Checked bags cost $35-$65 depending on when you add them." },
-      { q: "Is Spirit Airlines safe?", a: "Yes. Spirit is a certified US airline regulated by the FAA with the same safety standards as other US carriers." },
-      { q: "Why is Spirit so cheap?", a: "Spirit unbundles everything. The base fare is just a seat—bags, seat selection, drinks, and snacks all cost extra." },
-      { q: "Does Spirit fly internationally?", a: "Spirit flies to Mexico, Central America, South America, and the Caribbean, but not to Europe or Asia." },
+      { q: "Does Spirit include a checked bag?", a: "No. Spirit's base fare includes only a small personal item (18x14x8 in). Checked bags cost $35-$65 depending on when you add them—cheapest during booking, most expensive at the gate." },
+      { q: "Is Spirit Airlines safe?", a: "Yes. Spirit is a certified US airline regulated by the FAA with the same safety standards as Delta, United, and American. All US airlines meet strict FAA safety requirements." },
+      { q: "Why is Spirit so cheap?", a: "Spirit unbundles everything. The base fare is just a seat and personal item—bags, seat selection, drinks, and snacks all cost extra. This lets passengers who pack light pay less." },
+      { q: "Does Spirit fly internationally?", a: "Spirit flies to Mexico, Central America, South America, and the Caribbean (including Cancun, Puerto Rico, Jamaica, Dominican Republic, and Colombia), but not to Europe or Asia." },
+      { q: "What is Spirit's Big Front Seat?", a: "Extra-legroom seats (36 inches) at the front of the plane with wider width. No extra baggage included, but more comfort than standard seats for $25-$75 more." },
+      { q: "What is Spirit Discount Den?", a: "A $69.95/year membership that gives access to members-only fares and discounts. Worth it if you fly Spirit twice a year or more." },
+      { q: "Can I bring a carry-on on Spirit?", a: "Only if you pay for it. Spirit's base fare includes only a personal item (18x14x8 in). Carry-on bags cost $35-$65 extra." },
+      { q: "What planes does Spirit fly?", a: "Spirit operates an all-Airbus fleet including A319, A320, and A320neo aircraft. All have a single-class economy cabin." },
     ],
     sources: [
       { label: "Spirit: bag prices", url: "https://www.spirit.com/optional-services" },
@@ -1030,7 +1077,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     hub: "Denver (DEN), Orlando (MCO), Las Vegas (LAS), Miami (MIA)",
     alliance: "No alliance",
     summary:
-      "Frontier Airlines is an ultra-low-cost carrier similar to Spirit. Base fares are rock-bottom, but bags, seats, and carry-ons cost extra. The Discount Den membership and bundled fares can save money if you fly Frontier often.",
+      "Frontier Airlines is an ultra-low-cost carrier (ULCC) headquartered in Denver, operating an all-Airbus fleet to 100+ destinations across North America and the Caribbean. Like Spirit, Frontier uses unbundled pricing—the base fare includes only a seat and small personal item, while bags, seat selection, and refreshments cost extra. Frontier's animal-themed aircraft (each plane features a different wildlife painting on the tail) and green initiatives (most fuel-efficient US airline) set it apart. The Discount Den membership offers members-only fares, and the GoWild pass provides unlimited flights for a monthly fee.",
     usAirports: [
       { code: "DEN", city: "Denver", note: "Primary hub" },
       { code: "MCO", city: "Orlando", note: "Florida hub" },
