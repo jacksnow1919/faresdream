@@ -981,7 +981,7 @@ export const destinations: Destination[] = [
       { code: "CTG", name: "Rafael Núñez International", note: "Close to the city centre, about 3 km from the old town." },
     ],
     intro:
-      "Cartagena is Colombia's Caribbean jewel, with a UNESCO-listed old town and beaches nearby. JetBlue, Spirit, American and United fly nonstop from the US.",
+      "Cartagena is Colombia's Caribbean jewel, featuring a UNESCO World Heritage walled Old Town with colorful colonial architecture, bougainvillea-draped balconies, vibrant plazas, and cobblestone streets that evoke centuries of history. Founded in 1533, Cartagena was a major Spanish colonial port and its massive stone fortifications, built to defend against pirate attacks, still stand today. Beyond the historic center, the city offers Caribbean beaches on the Bocagrande peninsula, the Rosario Islands for snorkeling, and world-class Colombian cuisine. JetBlue, Spirit, American, and United fly nonstop from the US.",
     bestTime:
       "December to April is the driest season. October and November are the wettest months.",
     cheapest:
@@ -1200,7 +1200,7 @@ export const destinations: Destination[] = [
       { code: "VIE", name: "Vienna International", note: "About 18 km from the city centre, with direct rail links." },
     ],
     intro:
-      "Vienna is a city of palaces, coffee houses and classical music. Austrian Airlines and United fly nonstop from the US, and it's a good gateway to Central Europe.",
+      "Vienna is a city of imperial palaces, ornate coffee houses, world-class museums, and classical music heritage—the city of Mozart, Beethoven, and Strauss. Austrian Airlines and United fly nonstop from multiple US cities, making Vienna an excellent gateway to Central Europe. The historic center is a UNESCO World Heritage Site, and the city consistently ranks among the world's most livable. From the grandeur of Schönbrunn Palace to the contemporary art scene of the MuseumsQuartier, Vienna blends Habsburg history with modern sophistication.",
     bestTime:
       "April to June and September to October are ideal. December has famous Christmas markets. July and August can be hot.",
     cheapest:
@@ -1210,9 +1210,12 @@ export const destinations: Destination[] = [
     transfer:
       "The City Airport Train (CAT) runs to Wien Mitte in 16 minutes (€14.90). S-Bahn trains are cheaper (€4.40) but slower. Taxis cost about €40.",
     tips: [
-      "US citizens can stay up to 90 days in any 180-day period in the Schengen area.",
-      "Buy a Vienna Pass for free entry to many attractions and unlimited public transport.",
-      "Day trips to Salzburg, Bratislava and the Wachau Valley are easy by train.",
+      "US citizens can stay up to 90 days in any 180-day period in the Schengen area without a visa—this applies to all Schengen countries combined.",
+      "Buy a Vienna Pass (€89 for 1 day, €127 for 2 days) for free entry to 90+ attractions including Schönbrunn Palace, the Hofburg, and unlimited public transport.",
+      "Day trips to Salzburg (2.5 hours by train), Bratislava (1 hour), and the Wachau Valley wine region are easy and affordable by Austrian rail.",
+      "Book opera and concert tickets months in advance, especially for the Vienna State Opera and Musikverein. Standing room tickets go on sale the day of performance for €10–15.",
+      "Try the traditional coffee houses—Café Central, Café Sperl, and Café Schwarzenberg serve coffee with Viennese cakes in historic settings.",
+      "The Vienna Card (€17 for 24 hours) includes public transport and discounts at restaurants and attractions—compare it to the Vienna Pass.",
     ],
   },
   {
@@ -1227,7 +1230,7 @@ export const destinations: Destination[] = [
       { code: "PRG", name: "Václav Havel Prague Airport", note: "About 17 km from the city centre." },
     ],
     intro:
-      "Prague is one of Europe's most beautiful cities, with a medieval old town and affordable prices. Delta and United fly nonstop from the US in summer.",
+      "Prague is one of Europe's most beautiful and best-preserved medieval cities, with Gothic spires, Baroque palaces, and cobblestone streets that survived World War II largely intact. The Charles Bridge (dating to 1357), Prague Castle (the world's largest ancient castle complex), and the Old Town Square with its famous Astronomical Clock draw millions of visitors. Beyond history, Prague offers world-class beer culture—Czechs drink more beer per capita than any nation—affordable dining, and a thriving arts scene at prices significantly lower than Western Europe. Delta and United fly nonstop from the US in summer.",
     bestTime:
       "April to June and September to October are ideal. December has Christmas markets. July and August can be crowded.",
     cheapest:
