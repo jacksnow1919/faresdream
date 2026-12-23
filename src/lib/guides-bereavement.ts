@@ -9,7 +9,7 @@ import type { Guide } from "@/lib/guides";
 export const bereavementFlightsGuide: Guide = {
   slug: "bereavement-flights",
   searchTo: "",
-  region: "General",
+  region: "International",
   photo: "https://images.pexels.com/photos/4439425/pexels-photo-4439425.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Airport terminal with travelers",
   title: "Bereavement Flights: What Airlines Actually Offer in 2027",

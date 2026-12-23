@@ -9,7 +9,7 @@ import type { Guide } from "@/lib/guides";
 export const consolidatorFaresGuide: Guide = {
   slug: "consolidator-fares-explained",
   searchTo: "",
-  region: "General",
+  region: "International",
   photo: "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Business meeting discussing travel arrangements",
   title: "Consolidator Fares Explained: Are Wholesale Airfares Legit?",

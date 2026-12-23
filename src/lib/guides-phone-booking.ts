@@ -11,7 +11,7 @@ import type { Guide } from "@/lib/guides";
 export const bookFlightsByPhoneGuide: Guide = {
   slug: "book-flights-by-phone",
   searchTo: "",
-  region: "General",
+  region: "International",
   photo: "https://images.pexels.com/photos/4049876/pexels-photo-4049876.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Person making a phone call while looking at travel documents",
   title: "How to Book Flights by Phone: A Complete Guide",
@@ -190,7 +190,7 @@ export const bookFlightsByPhoneGuide: Guide = {
 export const areFlightsCheaperByPhoneGuide: Guide = {
   slug: "are-flights-cheaper-by-phone",
   searchTo: "",
-  region: "General",
+  region: "International",
   photo: "https://images.pexels.com/photos/5668859/pexels-photo-5668859.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Person comparing prices on phone and laptop",
   title: "Are Flights Cheaper by Phone? The Honest Answer",
