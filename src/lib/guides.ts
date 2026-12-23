@@ -35,6 +35,7 @@ import { guatemalaGuide } from "@/lib/guides-guatemala";
 import { qatarGuide } from "@/lib/guides-qatar";
 import { ethiopiaGuide } from "@/lib/guides-ethiopia";
 import { batch7Guides } from "@/lib/guides-batch7";
+import { emergencyIndiaGuide } from "@/lib/guides-emergency-india";
 
 export type GuideSource = { label: string; url: string; checked: string };
 export type GuideRouteRow = {
@@ -107,6 +108,7 @@ const internationalGuides: Guide[] = [
   guatemalaGuide,
   qatarGuide,
   ethiopiaGuide,
+  emergencyIndiaGuide,
 ];
 
 /** USA guides first: the US is the main market. */
