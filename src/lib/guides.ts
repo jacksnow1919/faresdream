@@ -36,6 +36,9 @@ import { qatarGuide } from "@/lib/guides-qatar";
 import { ethiopiaGuide } from "@/lib/guides-ethiopia";
 import { batch7Guides } from "@/lib/guides-batch7";
 import { emergencyIndiaGuide } from "@/lib/guides-emergency-india";
+import { bookFlightsByPhoneGuide, areFlightsCheaperByPhoneGuide } from "@/lib/guides-phone-booking";
+import { bereavementFlightsGuide } from "@/lib/guides-bereavement";
+import { consolidatorFaresGuide } from "@/lib/guides-consolidator";
 
 export type GuideSource = { label: string; url: string; checked: string };
 export type GuideRouteRow = {
@@ -109,6 +112,11 @@ const internationalGuides: Guide[] = [
   qatarGuide,
   ethiopiaGuide,
   emergencyIndiaGuide,
+  // General guides (not destination-specific)
+  bookFlightsByPhoneGuide,
+  areFlightsCheaperByPhoneGuide,
+  bereavementFlightsGuide,
+  consolidatorFaresGuide,
 ];
 
 /** USA guides first: the US is the main market. */
