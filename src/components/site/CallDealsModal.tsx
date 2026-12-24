@@ -21,15 +21,18 @@ const PERKS = [
 
 /**
  * Phone-deals popup: once per visitor (desktop only), 45 seconds in or when the pointer heads for the
- * browser's tabs (leaving). Never in the admin console.
+ * browser's tabs (leaving). Never in the admin console or on sensitive pages (emergency, bereavement).
  */
 export function CallDealsModal() {
   const [open, setOpen] = useState(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const inAdmin = pathname.startsWith("/admin");
+  // Skip popup on sensitive pages (emergency travel, bereavement) - inappropriate tone
+  const isSensitivePage =
+    pathname.includes("emergency") || pathname.includes("bereavement");
 
   useEffect(() => {
-    if (typeof window === "undefined" || inAdmin) return;
+    if (typeof window === "undefined" || inAdmin || isSensitivePage) return;
     if (window.localStorage.getItem(SEEN_KEY)) return;
     // Phones: no pop-up at all (Google penalises intrusive mobile interstitials); the sticky call bar covers it.
     if (window.matchMedia("(max-width: 1023px)").matches) return;
@@ -49,7 +52,7 @@ export function CallDealsModal() {
       window.clearTimeout(timer);
       document.removeEventListener("mouseleave", onLeave);
     };
-  }, [inAdmin]);
+  }, [inAdmin, isSensitivePage]);
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
