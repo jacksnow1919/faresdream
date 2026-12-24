@@ -207,7 +207,7 @@ function GuidePage() {
 
           <section className="flex flex-col items-start gap-4 rounded-2xl bg-linear-to-r from-gold/15 via-gold/5 to-transparent p-5 ring-1 ring-gold/30 sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <div>
-              <p className="font-display text-lg font-bold text-navy">Found your month? Check today's fares.</p>
+              <p className="font-display text-lg font-bold text-navy">{g.table ? "Found your month? Check today's fares." : "Ready to book? Search flights or call now."}</p>
               <p className="mt-0.5 text-sm text-muted-foreground">
                 Compare airlines in seconds, or call for fares that aren't shown online.
               </p>
