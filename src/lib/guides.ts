@@ -40,6 +40,8 @@ import { bookFlightsByPhoneGuide, areFlightsCheaperByPhoneGuide } from "@/lib/gu
 import { bereavementFlightsGuide } from "@/lib/guides-bereavement";
 import { consolidatorFaresGuide } from "@/lib/guides-consolidator";
 import { studentGuides } from "@/lib/guides-student";
+import { businessClassGuides } from "@/lib/guides-business-class";
+import { multiCityGuides } from "@/lib/guides-multi-city";
 
 export type GuideSource = { label: string; url: string; checked: string };
 export type GuideRouteRow = {
@@ -121,6 +123,6 @@ const internationalGuides: Guide[] = [
 ];
 
 /** USA guides first: the US is the main market. */
-export const guides: Guide[] = [...usaGuides, miamiGuide, puertoRicoGuide, cancunGuide, ...batch4Guides, ...batch5Guides, ...batch6Guides, ...internationalGuides, ...batch7Guides, ...studentGuides];
+export const guides: Guide[] = [...usaGuides, miamiGuide, puertoRicoGuide, cancunGuide, ...batch4Guides, ...batch5Guides, ...batch6Guides, ...internationalGuides, ...batch7Guides, ...studentGuides, ...businessClassGuides, ...multiCityGuides];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);
