@@ -24,9 +24,9 @@ export const bookFlightsByPhoneGuide: Guide = {
   authorBio:
     "The FaresDream Travel Team has helped thousands of travelers book flights by phone. Our agents are available 24/7 at +1-888-596-7882.",
   answer:
-    "To book a flight by phone, call the airline directly or use a travel agency like FaresDream (+1-888-596-7882). Have your travel dates, passport info, and payment ready. Most airlines charge $25–$35 per ticket for phone bookings, though some waive fees for complex itineraries or accessibility needs.",
+    "To book a flight by phone, call the airline directly or use a travel agency like FaresDream (+1-888-596-7882). Have your travel dates, passport info, and payment ready. Most airlines charge $25 to $35 per ticket for phone bookings, though some waive fees for complex itineraries or accessibility needs.",
   keyFacts: [
-    "Most US airlines charge $25–$35 per ticket for phone bookings",
+    "Most US airlines charge $25 to $35 per ticket for phone bookings",
     "Southwest has no phone booking fee",
     "Airlines often waive fees for accessibility needs or complex itineraries",
     "Travel agencies like FaresDream don't charge extra for phone bookings",
@@ -87,7 +87,7 @@ export const bookFlightsByPhoneGuide: Guide = {
       id: "tips-for-phone-booking",
       heading: "Tips for a smooth phone booking",
       paragraphs: [
-        "Phone bookings can take 15–45 minutes depending on complexity. Here's how to make it smoother:",
+        "Phone bookings can take 15 to 45 minutes depending on complexity. Here's how to make it smoother:",
       ],
       bullets: [
         "Call early morning or late evening for shorter wait times",
@@ -118,7 +118,7 @@ export const bookFlightsByPhoneGuide: Guide = {
       id: "fee-waivers",
       heading: "How to avoid phone booking fees",
       paragraphs: [
-        "Most airlines charge $25–$35 to book by phone, but you can often avoid the fee:",
+        "Most airlines charge $25 to $35 to book by phone, but you can often avoid the fee:",
       ],
       bullets: [
         "Book through a travel agency like FaresDream (no phone fee)",
@@ -132,7 +132,7 @@ export const bookFlightsByPhoneGuide: Guide = {
   faqs: [
     {
       q: "Is there a fee to book a flight over the phone?",
-      a: "Most US airlines charge $25–$35 per ticket for phone bookings. Southwest charges no fee. Travel agencies like FaresDream don't charge extra for phone bookings.",
+      a: "Most US airlines charge $25 to $35 per ticket for phone bookings. Southwest charges no fee. Travel agencies like FaresDream don't charge extra for phone bookings.",
     },
     {
       q: "Can I book any flight by phone?",
@@ -140,7 +140,7 @@ export const bookFlightsByPhoneGuide: Guide = {
     },
     {
       q: "How long does it take to book a flight by phone?",
-      a: "A simple booking takes 15–20 minutes. Complex itineraries or busy periods can take 30–45 minutes. Have your info ready to speed things up.",
+      a: "A simple booking takes 15 to 20 minutes. Complex itineraries or busy periods can take 30 to 45 minutes. Have your info ready to speed things up.",
     },
     {
       q: "Can I pay for a flight over the phone?",
@@ -206,7 +206,7 @@ export const areFlightsCheaperByPhoneGuide: Guide = {
     "Usually, no—the same fare appears online and by phone. But sometimes phone agents can find unpublished fares, waive fees, or build multi-city itineraries the website can't price. The savings depend on your specific trip, not on the booking method itself.",
   keyFacts: [
     "Same fares: airlines typically show the same prices online and by phone",
-    "Phone booking fees: most airlines add $25–$35 per ticket when you call",
+    "Phone booking fees: most airlines add $25 to $35 per ticket when you call",
     "Exception: Southwest has no phone booking fee",
     "Hidden wins: agents may find unadvertised fares or waive change fees",
     "Best for savings: complex trips, error fares, group bookings, using credits",
@@ -218,7 +218,7 @@ export const areFlightsCheaperByPhoneGuide: Guide = {
       heading: "The honest answer",
       paragraphs: [
         "Let's be direct: airlines don't have a secret \"phone price\" that's cheaper than the website. The fare inventory is the same whether you book online or by phone.",
-        "In fact, most airlines charge $25–$35 extra per ticket when you book by phone. So for a simple round-trip on one airline, booking online is usually cheaper.",
+        "In fact, most airlines charge $25 to $35 extra per ticket when you book by phone. So for a simple round-trip on one airline, booking online is usually cheaper.",
         "That said, there are real situations where calling can save money—just not for the reasons people expect.",
       ],
     },
@@ -245,7 +245,7 @@ export const areFlightsCheaperByPhoneGuide: Guide = {
         "For most travelers on most trips, online booking wins:",
       ],
       bullets: [
-        "Simple round-trips: no advantage to calling, plus you avoid the $25–$35 phone fee",
+        "Simple round-trips: no advantage to calling, plus you avoid the $25 to $35 phone fee",
         "Basic economy fares: often only available online",
         "Sales and promos: flash sales are designed for online booking",
         "Seat selection: easier to see the seat map online",
@@ -302,7 +302,7 @@ export const areFlightsCheaperByPhoneGuide: Guide = {
     },
     {
       q: "How much is the phone booking fee?",
-      a: "Most US airlines charge $25–$35 per ticket. Southwest charges nothing. Travel agencies like FaresDream don't add a phone booking fee.",
+      a: "Most US airlines charge $25 to $35 per ticket. Southwest charges nothing. Travel agencies like FaresDream don't add a phone booking fee.",
     },
     {
       q: "Can I negotiate a lower price by phone?",

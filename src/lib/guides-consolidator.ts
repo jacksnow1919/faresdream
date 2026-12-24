@@ -26,7 +26,7 @@ export const consolidatorFaresGuide: Guide = {
   keyFacts: [
     "Consolidator fares = wholesale prices negotiated with airlines",
     "Completely legitimate: you get a real airline ticket",
-    "Often 10-40% cheaper than published international fares",
+    "Often often cheaper than published international fares",
     "Best for: international flights, business class, complex itineraries",
     "Trade-offs: may have stricter rules, reduced miles",
     "Only through travel agencies—not on airline websites",

@@ -31,7 +31,7 @@ export const businessClassIndiaGuide: Guide = {
       heading: "What are consolidator business class fares?",
       paragraphs: [
         "Airlines sell discounted business class seats to consolidators — wholesale travel agencies that buy in bulk. These fares are not advertised on airline websites or most booking sites, but they are real tickets on the same flights.",
-        "Consolidator business class to India can be 30-50% cheaper than published fares. The catch: you usually need to call to book, availability is limited, and fare rules may be stricter (fewer changes, specific routing).",
+        "Consolidator business class to India can be can be 30 to 50 percent cheaper than published fares. The catch: you usually need to call to book, availability is limited, and fare rules may be stricter (fewer changes, specific routing).",
         "For India specifically, consolidators often have excellent inventory on Air India, Emirates, Qatar Airways, and Etihad. These airlines work with consolidators to fill premium cabins.",
         "FaresDream has access to consolidator business class inventory. Call to compare what is available for your dates — it takes 10 minutes and can save thousands."
       ]

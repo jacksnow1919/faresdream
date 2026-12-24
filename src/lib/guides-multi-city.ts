@@ -13,7 +13,9 @@ export const multiCityGuide: Guide = {
   title: "How to Book Multi-City Flights: Complete Guide for 2027",
   meta: "How to book multi-city flights for the best price: when to use multi-city search, when to book separate tickets, and when to call an agent.",
   updated: "2026-12-24",
-  sources: [],
+  sources: [
+    { name: "DOT - Air Travel Consumer Rights", url: "https://www.transportation.gov/individuals/aviation-consumer-protection/fly-rights", date: "2026-12-24" },
+  ],
   sections: [
     {
       id: "intro",
@@ -114,7 +116,9 @@ export const groupTravelGuide: Guide = {
   title: "How to Book Group Flights: Guide for 10+ Travelers in 2027",
   meta: "How to book flights for groups of 10 or more: group desk rates, deposit policies, name changes, and when to call an agent instead of booking online.",
   updated: "2026-12-24",
-  sources: [],
+  sources: [
+    { name: "DOT - Air Travel Consumer Rights", url: "https://www.transportation.gov/individuals/aviation-consumer-protection/fly-rights", date: "2026-12-24" },
+  ],
   sections: [
     {
       id: "intro",
