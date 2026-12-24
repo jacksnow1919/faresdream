@@ -134,7 +134,7 @@ export const groupTravelGuide: Guide = {
       paragraphs: [
         "Groups of 10+ passengers can request special group rates from airlines. Here is how it typically works:",
         "Request a quote: Contact the airline's group desk or a travel agent with your group size, travel dates, and routing. The airline responds with a custom quote.",
-        "Deposit holds the fare: Unlike individual tickets, group fares are held with a deposit (often 10-25% of total) rather than full payment. The fare is locked for all seats.",
+        "Deposit holds the fare: Unlike individual tickets, group fares are held with a deposit (often a percentage of the total) rather than full payment. The fare is locked for all seats.",
         "Name changes allowed: Group tickets typically allow name changes up until a deadline (often 7-30 days before departure). Useful when you do not have all travelers confirmed yet.",
         "Payment deadline: Full payment is due by a specified date, usually 30-60 days before departure. After that, unsold seats in your block are released."
       ]
@@ -167,7 +167,7 @@ export const groupTravelGuide: Guide = {
         "Consider a contract. For large groups, written agreements about cancellation policies, payment schedules, and refund rules protect everyone.",
         "Collect passport info early. International travel requires exact passenger names matching passports. Misspellings cause problems.",
         "Assign a group coordinator. One person should manage communication with the airline/agent, collect payments, and distribute information. This saves confusion.",
-        "Build in flexibility. If some travelers are uncertain, ask about policies for reducing the group size. Some airlines allow dropping 10-20% of seats without penalty.",
+        "Build in flexibility. If some travelers are uncertain, ask about policies for reducing the group size. Some airlines allow dropping a portion of seats without penalty.",
         "Ask about seating. Groups can often request seats together. Confirm this when booking, especially on airlines with assigned seating."
       ]
     },

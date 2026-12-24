@@ -46,7 +46,7 @@ export const consolidatorFaresGuide: Guide = {
       heading: "How consolidator pricing works",
       paragraphs: [
         "Airlines have an inventory problem: empty seats have zero value once the plane takes off. So they'd rather sell a seat at a discount than have it fly empty.",
-        "Airlines contract with consolidators to sell seats at net rates—often 20-50% below published fares. The consolidator sells those seats to travelers at a markup, but still below published prices.",
+        "Airlines contract with consolidators to sell seats at net rates—often well below published fares. The consolidator sells those seats to travelers at a markup, but still below published prices.",
         "Example: An airline publishes a business class fare at $5,000. The consolidator's net rate is $3,500. The consolidator sells the ticket for $4,200. Everyone wins: the airline fills the seat, the consolidator makes $700, and you save $800.",
       ],
     },
@@ -86,7 +86,7 @@ export const consolidatorFaresGuide: Guide = {
       ],
       bullets: [
         "Change/cancellation rules: often stricter than published fares; some are non-refundable, non-changeable",
-        "Frequent flyer miles: you'll usually earn reduced miles (50-100% of published fare miles, not 100%+)",
+        "Frequent flyer miles: you'll usually earn reduced miles (fewer miles than the published fare would earn)",
         "Elite benefits: may not earn elite qualifying miles/segments",
         "Seat selection: sometimes no advance seat selection; assigned at check-in",
         "Upgrades: may not be eligible for paid or complimentary upgrades",
@@ -157,7 +157,7 @@ export const consolidatorFaresGuide: Guide = {
     },
     {
       q: "Will I earn frequent flyer miles on a consolidator ticket?",
-      a: "Usually yes, but often at a reduced rate (50-100% of regular miles instead of 100%+). Elite qualifying miles may not apply. Check before booking if miles matter to you.",
+      a: "Usually yes, but often at a reduced rate (a reduced rate compared to published fare tickets). Elite qualifying miles may not apply. Check before booking if miles matter to you.",
     },
     {
       q: "Can I choose my seat with a consolidator fare?",
@@ -173,7 +173,7 @@ export const consolidatorFaresGuide: Guide = {
     },
     {
       q: "How much can I save with a consolidator fare?",
-      a: "Savings vary by route and class. International business class often saves $500-$2,000+. Economy savings are smaller, typically 5-15% when available.",
+      a: "Savings vary by route and class. International business class often saves $500-$2,000+. Economy savings are smaller, typically modest when available.",
     },
     {
       q: "Is FaresDream a consolidator?",

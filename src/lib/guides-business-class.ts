@@ -31,7 +31,7 @@ export const businessClassIndiaGuide: Guide = {
       heading: "What are consolidator business class fares?",
       paragraphs: [
         "Airlines sell discounted business class seats to consolidators — wholesale travel agencies that buy in bulk. These fares are not advertised on airline websites or most booking sites, but they are real tickets on the same flights.",
-        "Consolidator business class to India can be can be 30 to 50 percent cheaper than published fares. The catch: you usually need to call to book, availability is limited, and fare rules may be stricter (fewer changes, specific routing).",
+        "Consolidator business class to India can be significantly cheaper than published fares. The catch: you usually need to call to book, availability is limited, and fare rules may be stricter (fewer changes, specific routing).",
         "For India specifically, consolidators often have excellent inventory on Air India, Emirates, Qatar Airways, and Etihad. These airlines work with consolidators to fill premium cabins.",
         "FaresDream has access to consolidator business class inventory. Call to compare what is available for your dates — it takes 10 minutes and can save thousands."
       ]
@@ -77,7 +77,7 @@ export const businessClassIndiaGuide: Guide = {
       heading: "Frequently asked questions",
       paragraphs: [
         "Are consolidator business class tickets real? Yes. They are issued on the same airline, same flight, same seat. The booking class may differ, affecting miles earned, but the product is identical.",
-        "Can I earn frequent flyer miles on consolidator tickets? Usually yes, but sometimes at a reduced rate (50-100% instead of 150%+). Ask before booking if this matters to you.",
+        "Can I earn frequent flyer miles on consolidator tickets? Usually yes, but sometimes at a reduced rate (a reduced rate instead of full earning). Ask before booking if this matters to you.",
         "What about using miles for business class? Award availability to India is limited, especially on preferred carriers. If you have flexible dates and a large miles balance, it can work. Otherwise, a consolidator fare may be more practical.",
         "Is premium economy a good alternative? For some travelers, yes. Premium economy costs $1,500-2,500 — more legroom and better service than economy, but not lie-flat. It is a middle ground."
       ]
@@ -135,7 +135,7 @@ export const businessClassLondonGuide: Guide = {
       heading: "Consolidator fares to London",
       paragraphs: [
         "The London route has strong consolidator inventory because of the competition. Airlines need to fill premium cabins on the many daily flights.",
-        "Consolidator business class to London can be 25-40% below published fares. Best availability is typically on:",
+        "Consolidator business class to London can be significantly below published fares. Best availability is typically on:",
         "British Airways: Good consolidator inventory year-round.",
         "Virgin Atlantic: Often has discounted premium fares through consolidators.",
         "American and United: Occasionally available at discount.",
