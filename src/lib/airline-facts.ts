@@ -935,11 +935,11 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     ],
   },
   jetblue: {
-    checked: "2026-12-18",
+    checked: "2026-12-25",
     hub: "New York JFK (focus city), Boston, Fort Lauderdale, Los Angeles, Orlando",
     alliance: "No alliance",
     summary:
-      "JetBlue Airways is the sixth-largest US carrier and operates one of the best domestic business class products in the country: JetBlue Mint. The airline is based in New York with focus cities at JFK, Boston, Fort Lauderdale, Los Angeles, and Orlando. In 2021, JetBlue began transatlantic service to London Gatwick and Paris, bringing Mint business class with private suites and closing doors to routes previously dominated by legacy carriers. JetBlue is known for free Wi-Fi on all flights, the most legroom in coach of any US airline (32–33 inches standard, up to 41 inches in Even More Space seats), and a modern fleet of Airbus A220s, A320s, and A321LRs. The airline has no first class but positions Mint as a premium alternative at competitive prices.",
+      "JetBlue Airways is the sixth-largest US carrier and operates one of the best domestic business class products in the country: JetBlue Mint. The airline is based in New York with focus cities at JFK, Boston, Fort Lauderdale, Los Angeles, and Orlando. In 2021, JetBlue began transatlantic service to Europe, now serving 7 destinations: London Gatwick, London Heathrow, Paris, Amsterdam, Dublin (seasonal), Milan (seasonal), and Barcelona (from 2026). JetBlue Mint business class featuring private suites and closing doors to routes previously dominated by legacy carriers. JetBlue is known for free Wi-Fi on all flights, the most legroom in coach of any US airline (32–33 inches standard, up to 41 inches in Even More Space seats), and a modern fleet of Airbus A220s, A320s, and A321LRs. The airline has no first class but positions Mint as a premium alternative at competitive prices.",
     usAirports: [
       { code: "JFK", city: "New York JFK", note: "Largest focus city" },
       { code: "BOS", city: "Boston", note: "Major focus city" },
@@ -948,7 +948,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "MCO", city: "Orlando", note: "Florida focus city" },
     ],
     usNote:
-      "JetBlue operates from over 100 destinations with its largest presence at New York JFK, which serves as its primary focus city. Boston is the second-largest base and also offers transatlantic Mint service. Fort Lauderdale and Orlando anchor the Florida network, while Los Angeles serves West Coast transcontinental Mint routes. JetBlue doesn't use traditional hubs—it flies a point-to-point model with connecting options. The airline flies to the Caribbean, Latin America, and (since 2021) London Gatwick and Paris CDG with Mint business class.",
+      "JetBlue operates from over 100 destinations with its largest presence at New York JFK, which serves as its primary focus city. Boston is the second-largest base and also offers transatlantic Mint service. Fort Lauderdale and Orlando anchor the Florida network, while Los Angeles serves West Coast transcontinental Mint routes. JetBlue doesn't use traditional hubs—it flies a point-to-point model with connecting options. The airline flies to the Caribbean, Latin America, and Europe (London LGW/LHR, Paris, Amsterdam, Dublin, Milan, Barcelona) with Mint business class.",
     baggage: [
       { fare: "Mint", checked: "2 bags, 32 kg (70 lb) each", cabin: "1 carry-on + 1 personal item" },
       { fare: "Blue Extra", checked: "1 bag, 23 kg (50 lb)", cabin: "1 carry-on + 1 personal item" },
@@ -964,11 +964,11 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { title: "TrueBlue points never expire", text: "Unlike most airline programs, JetBlue TrueBlue points don't expire as long as your account is open—no need to worry about activity requirements." },
       { title: "Mosaic status perks", text: "JetBlue's elite status (Mosaic) gets 2 free checked bags, free Even More Space when available, priority boarding, and waived same-day change fees. Earn it at 15,000 tiles or 30 flights plus $5,000 spent." },
     ],
-    destinations: ["london", "paris"],
+    destinations: ["london", "paris", "amsterdam", "dublin"],
     extraFaqs: [
       { q: "What is JetBlue Mint?", a: "JetBlue's business class product featuring lie-flat seats in a 1-1 or 2-2 configuration. On A321LR aircraft flying transatlantic, Mint Suites have closing doors for complete privacy." },
       { q: "Does JetBlue Mint have closing doors?", a: "Yes, on A321LR aircraft (used on London and Paris routes). Mint Suite seats have closing doors. The Mint Studio seats in row 1 are larger but don't have doors." },
-      { q: "Does JetBlue fly to Europe?", a: "Yes. JetBlue flies from JFK and Boston to London Gatwick (LGW) and Paris CDG with Mint business class available on all flights." },
+      { q: "Does JetBlue fly to Europe?", a: "Yes. JetBlue flies from JFK and Boston to 7 European cities: London Gatwick, London Heathrow, Paris CDG, Amsterdam, Dublin (seasonal), Milan Malpensa (seasonal), and Barcelona (from 2026)." },
       { q: "Is Wi-Fi free on JetBlue?", a: "Yes. JetBlue includes free Fly-Fi (high-speed Wi-Fi) on all flights with no purchase required—stream, browse, or work at no extra cost." },
       { q: "What is the JetBlue legroom like?", a: "JetBlue has the most legroom in coach of any US airline: 32–33 inches in core seats, up to 41 inches in Even More Space seats at the front and exit rows." },
       { q: "How do I earn JetBlue Mosaic status?", a: "Earn 15,000 tiles in a calendar year, or complete 30 flights plus spend $5,000. Mosaic gets 2 free checked bags, free Even More Space, and priority boarding." },
@@ -1116,7 +1116,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     ],
   },
   "hawaiian-airlines": {
-    checked: "2026-12-19",
+    checked: "2026-12-25",
     hub: "Honolulu (HNL), Maui (OGG)",
     alliance: "No alliance (Alaska Airlines merger pending)",
     summary:
@@ -1127,16 +1127,17 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "SEA", city: "Seattle", note: "Daily" },
       { code: "PDX", city: "Portland", note: "Daily" },
       { code: "SJC", city: "San Jose", note: "Daily" },
+      { code: "LGB", city: "Long Beach", note: "Daily" },
+      { code: "SMF", city: "Sacramento", note: "Daily" },
       { code: "OAK", city: "Oakland", note: "Daily" },
       { code: "SAN", city: "San Diego", note: "Daily" },
       { code: "PHX", city: "Phoenix", note: "Daily" },
       { code: "LAS", city: "Las Vegas", note: "Daily" },
       { code: "JFK", city: "New York", note: "5x weekly nonstop" },
-      { code: "BOS", city: "Boston", note: "5x weekly nonstop" },
-      { code: "AUS", city: "Austin", note: "Seasonal" },
+      { code: "BOS", city: "Boston", note: "SUSPENDED Aug 2025" },
     ],
     usNote:
-      "Hawaiian flies from West Coast, Phoenix, Las Vegas, Austin, New York JFK, and Boston to Hawaii. Inter-island flights connect all major islands.",
+      "Hawaiian flies from West Coast, Phoenix, Las Vegas, and New York JFK to Hawaii. Boston is currently suspended (Aug 2025). Austin service ended March 2025. Inter-island flights connect all major islands.",
     baggage: [
       { fare: "Main Cabin", checked: "1 bag, 23 kg (50 lb)", cabin: "1 carry-on + 1 personal item" },
       { fare: "Main Cabin Basic", checked: "No free bag", cabin: "1 personal item only" },
@@ -1183,6 +1184,11 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "DTW", city: "Detroit", note: "Daily" },
       { code: "SEA", city: "Seattle", note: "Seasonal" },
       { code: "DEN", city: "Denver", note: "Seasonal" },
+      { code: "LAS", city: "Las Vegas", note: "Daily" },
+      { code: "PDX", city: "Portland", note: "Daily" },
+      { code: "AUS", city: "Austin", note: "Daily" },
+      { code: "SLC", city: "Salt Lake City", note: "Daily" },
+      { code: "SAN", city: "San Diego", note: "Daily" },
     ],
     usNote:
       "Air France's own flights only (not Delta codeshares). Some routes are seasonal. Partner KLM adds Amsterdam connections from more US cities.",
@@ -1215,11 +1221,11 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     ],
   },
   "klm": {
-    checked: "2026-12-19",
+    checked: "2026-12-25",
     hub: "Amsterdam Schiphol (AMS)",
     alliance: "SkyTeam",
     summary:
-      "KLM flies from 12 US cities to Amsterdam, with connections throughout Europe and beyond. Amsterdam Schiphol is a compact, efficient hub—connections are easier than Paris CDG. KLM and Air France share Flying Blue miles.",
+      "KLM flies from 15 US cities to Amsterdam, with connections throughout Europe and beyond. Amsterdam Schiphol is a compact, efficient hub—connections are easier than Paris CDG. KLM and Air France share Flying Blue miles.",
     usAirports: [
       { code: "JFK", city: "New York", note: "Multiple daily" },
       { code: "LAX", city: "Los Angeles", note: "Daily" },
@@ -1232,7 +1238,11 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "IAD", city: "Washington, DC", note: "Daily" },
       { code: "MIA", city: "Miami", note: "Seasonal" },
       { code: "DEN", city: "Denver", note: "Seasonal" },
-      { code: "MSP", city: "Minneapolis", note: "Daily" },
+      { code: "LAS", city: "Las Vegas", note: "Daily" },
+      { code: "PDX", city: "Portland", note: "Daily" },
+      { code: "AUS", city: "Austin", note: "Daily" },
+      { code: "SLC", city: "Salt Lake City", note: "Daily" },
+      { code: "SAN", city: "San Diego", note: "Daily" },
     ],
     usNote:
       "KLM's own flights only. Combined with Air France, the group covers most major US airports to Europe.",
@@ -1254,7 +1264,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     destinations: ["amsterdam", "paris", "london", "barcelona"],
     extraFaqs: [
       { q: "Does KLM Economy include a checked bag?", a: "Economy Standard and Flex include bags. Economy Light does not include a free checked bag." },
-      { q: "Which US cities does KLM fly from?", a: "New York, Los Angeles, San Francisco, Houston, Atlanta, Chicago, Boston, Detroit, Washington DC, Minneapolis, plus seasonal Miami and Denver." },
+      { q: "Which US cities does KLM fly from?", a: "New York, Los Angeles, San Francisco, Houston, Atlanta, Chicago, Boston, Detroit, Washington DC, Las Vegas, Portland, Austin, Salt Lake City, San Diego, plus seasonal Miami and Denver." },
       { q: "Is KLM part of Air France?", a: "KLM and Air France merged in 2004. They share Flying Blue miles but operate as separate airlines." },
       { q: "What are the Delft Blue houses?", a: "Miniature ceramic houses filled with Dutch gin, given to business class passengers. KLM adds a new design each year." },
     ],
@@ -1264,11 +1274,12 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     ],
   },
   "japan-airlines": {
-    checked: "2026-12-19",
+
+    checked: "2026-12-25",
     hub: "Tokyo Narita (NRT) and Tokyo Haneda (HND)",
     alliance: "oneworld",
     summary:
-      "Japan Airlines (JAL) flies from 7 US cities to Tokyo, with connections throughout Asia. Known for exceptional service, good food in all classes, and competitive business class fares. JAL miles are easy to earn through Alaska Airlines.",
+      "Japan Airlines (JAL) flies from 9 US cities to Tokyo, with connections throughout Asia. Known for exceptional service, good food in all classes, and competitive business class fares. JAL miles are easy to earn through Alaska Airlines.",
     usAirports: [
       { code: "JFK", city: "New York", note: "Daily to Haneda" },
       { code: "LAX", city: "Los Angeles", note: "Multiple daily to Narita and Haneda" },
@@ -1277,6 +1288,8 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "DFW", city: "Dallas", note: "Daily to Narita" },
       { code: "SEA", city: "Seattle", note: "Daily to Narita" },
       { code: "BOS", city: "Boston", note: "Daily to Narita" },
+      { code: "HNL", city: "Honolulu", note: "Daily" },
+      { code: "SAN", city: "San Diego", note: "Daily" },
     ],
     usNote:
       "Haneda (HND) is closer to central Tokyo than Narita (NRT). Check which airport your flight uses.",
@@ -1298,7 +1311,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     destinations: ["tokyo", "singapore"],
     extraFaqs: [
       { q: "Does JAL include checked bags?", a: "Yes. JAL includes 2 checked bags (23 kg each) on all economy fares from the US." },
-      { q: "Which US cities does JAL fly from?", a: "New York JFK, Los Angeles, San Francisco, Chicago, Dallas, Seattle, and Boston." },
+      { q: "Which US cities does JAL fly from?", a: "New York JFK, Los Angeles, San Francisco, Chicago, Dallas, Seattle, Boston, Honolulu, and San Diego." },
       { q: "What's the difference between Haneda and Narita?", a: "Haneda (HND) is 30 minutes to central Tokyo. Narita (NRT) is 60-90 minutes away." },
       { q: "Can I use Alaska miles on JAL?", a: "Yes. Alaska Mileage Plan is one of the best programs for JAL redemptions, especially business class." },
     ],
