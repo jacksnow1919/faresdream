@@ -1623,5 +1623,663 @@ export const routeFareData: Record<string, RouteFareData> = {
    "airlines": "Air India",
    "duration": "14h 46m"
   }
+ },
+ "ORD-DEL": {
+  "key": "ORD-DEL",
+  "source": "https://www.kayak.com/flight-routes/Chicago-ORD/New-Delhi-DEL",
+  "checked": "2026-12-25",
+  "monthly": [
+   965,
+   878,
+   864,
+   782,
+   1037,
+   1228,
+   1209,
+   963,
+   880,
+   982,
+   1206,
+   1524
+  ],
+  "weekday": [
+   977,
+   1057,
+   984,
+   1031,
+   1072,
+   1093,
+   995
+  ],
+  "range": [
+   855,
+   1284,
+   1029
+  ],
+  "bookWeeks": [
+   960.9,
+   1115.8,
+   997.5,
+   993.5,
+   1086.7,
+   999.3,
+   1011.6,
+   996.3,
+   973.3,
+   958.3,
+   1013.6,
+   988.8,
+   981.2,
+   1026.8,
+   977.6,
+   1063.0,
+   1018.3,
+   1010.0,
+   1003.5,
+   1018.9,
+   945.7,
+   1042.9,
+   1007.3,
+   1039.2,
+   1121.7,
+   1267.0
+  ],
+  "cheapestAirlines": [
+   {
+    "name": "Qatar Airways",
+    "price": 995
+   },
+   {
+    "name": "LOT",
+    "price": 995
+   },
+   {
+    "name": "Delta",
+    "price": 995
+   },
+   {
+    "name": "Etihad Airways",
+    "price": 996
+   },
+   {
+    "name": "American Airlines",
+    "price": 998
+   }
+  ],
+  "onTime": [],
+  "directPerDay": null,
+  "departTimes": null,
+  "delayByMonth": null,
+  "direct": null
+ },
+ "SFO-DEL": {
+  "key": "SFO-DEL",
+  "source": "https://www.kayak.com/flight-routes/San-Francisco-SFO/New-Delhi-DEL",
+  "checked": "2026-12-25",
+  "monthly": [
+   987,
+   937,
+   901,
+   988,
+   1034,
+   1369,
+   1393,
+   1011,
+   962,
+   1070,
+   1232,
+   1453
+  ],
+  "weekday": [
+   1057,
+   1045,
+   1091,
+   1108,
+   1154,
+   1138,
+   1075
+  ],
+  "range": [
+   923,
+   1345,
+   1093
+  ],
+  "bookWeeks": [
+   994.5,
+   1025.5,
+   1049.5,
+   1012.3,
+   1000.3,
+   1030.9,
+   1009.0,
+   1018.2,
+   1064.1,
+   1054.9,
+   1048.9,
+   1070.4,
+   1100.1,
+   1134.1,
+   1105.4,
+   1117.6,
+   1083.7,
+   1091.1,
+   1095.1,
+   1116.2,
+   1117.6,
+   1075.5,
+   1084.3,
+   1107.0,
+   1150.4,
+   1276.0
+  ],
+  "cheapestAirlines": [
+   {
+    "name": "American Airlines",
+    "price": 994
+   },
+   {
+    "name": "Air France",
+    "price": 994
+   },
+   {
+    "name": "Singapore Airlines",
+    "price": 994
+   },
+   {
+    "name": "Delta",
+    "price": 995
+   },
+   {
+    "name": "EVA Air",
+    "price": 996
+   }
+  ],
+  "onTime": [
+   {
+    "name": "Air India",
+    "pct": 53
+   }
+  ],
+  "directPerDay": null,
+  "departTimes": null,
+  "delayByMonth": null,
+  "direct": null
+ },
+ "LAX-MNL": {
+  "key": "LAX-MNL",
+  "source": "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Manila-MNL",
+  "checked": "2026-12-25",
+  "monthly": [
+   874,
+   836,
+   890,
+   833,
+   978,
+   1238,
+   1121,
+   835,
+   793,
+   812,
+   853,
+   1432
+  ],
+  "weekday": [
+   930,
+   891,
+   933,
+   983,
+   1072,
+   1040,
+   952
+  ],
+  "range": [
+   783,
+   1238,
+   968
+  ],
+  "bookWeeks": [
+   1013.9,
+   1058.5,
+   887.5,
+   932.6,
+   946.5,
+   940.0,
+   914.2,
+   898.8,
+   916.4,
+   911.1,
+   867.2,
+   920.1,
+   920.9,
+   948.7,
+   927.1,
+   958.8,
+   984.6,
+   995.1,
+   940.1,
+   962.8,
+   915.5,
+   965.0,
+   990.5,
+   1032.4,
+   1155.5,
+   1237.0
+  ],
+  "cheapestAirlines": [
+   {
+    "name": "China Eastern",
+    "price": 737
+   },
+   {
+    "name": "Singapore Airlines",
+    "price": 739
+   },
+   {
+    "name": "Korean Air",
+    "price": 741
+   },
+   {
+    "name": "Philippine Airlines",
+    "price": 761
+   },
+   {
+    "name": "United Airlines",
+    "price": 782
+   }
+  ],
+  "onTime": [
+   {
+    "name": "Philippine Airlines",
+    "pct": 84
+   }
+  ],
+  "directPerDay": null,
+  "departTimes": null,
+  "delayByMonth": [
+   8,
+   27,
+   10,
+   34,
+   23,
+   12,
+   13,
+   15,
+   2,
+   6,
+   12,
+   31
+  ],
+  "direct": {
+   "airlines": "Philippine Airlines",
+   "duration": "15h 34m"
+  }
+ },
+ "SFO-MNL": {
+  "key": "SFO-MNL",
+  "source": "https://www.kayak.com/flight-routes/San-Francisco-SFO/Manila-MNL",
+  "checked": "2026-12-25",
+  "monthly": [
+   885,
+   884,
+   854,
+   811,
+   961,
+   1313,
+   1114,
+   857,
+   885,
+   873,
+   930,
+   1391
+  ],
+  "weekday": [
+   951,
+   943,
+   939,
+   974,
+   1060,
+   1079,
+   953
+  ],
+  "range": [
+   804,
+   1211,
+   979
+  ],
+  "bookWeeks": [
+   946.3,
+   902.9,
+   963.0,
+   936.6,
+   972.3,
+   923.2,
+   971.7,
+   957.7,
+   934.6,
+   966.1,
+   996.3,
+   928.4,
+   1023.4,
+   1032.5,
+   1004.6,
+   1022.0,
+   999.8,
+   943.9,
+   886.1,
+   929.5,
+   976.4,
+   988.6,
+   1035.0,
+   994.9,
+   1038.8,
+   1179.6
+  ],
+  "cheapestAirlines": [
+   {
+    "name": "United Airlines",
+    "price": 803
+   },
+   {
+    "name": "ANA",
+    "price": 803
+   },
+   {
+    "name": "China Airlines",
+    "price": 804
+   },
+   {
+    "name": "Korean Air",
+    "price": 804
+   },
+   {
+    "name": "Singapore Airlines",
+    "price": 804
+   }
+  ],
+  "onTime": [
+   {
+    "name": "United Airlines",
+    "pct": 85
+   },
+   {
+    "name": "Philippine Airlines",
+    "pct": 72
+   }
+  ],
+  "directPerDay": null,
+  "departTimes": null,
+  "delayByMonth": [
+   8,
+   14,
+   19,
+   25,
+   23,
+   21,
+   19,
+   33,
+   15,
+   6,
+   16,
+   28
+  ],
+  "direct": {
+   "airlines": "United Airlines and Philippine Airlines",
+   "duration": "15h 01m"
+  }
+ },
+ "IAH-LOS": {
+  "key": "IAH-LOS",
+  "source": "https://www.kayak.com/flight-routes/Houston-George-Bush-Intcntl-IAH/Lagos-LOS",
+  "checked": "2026-12-25",
+  "monthly": [
+   1380,
+   1227,
+   1196,
+   1285,
+   1560,
+   1605,
+   1575,
+   1498,
+   1412,
+   1398,
+   1533,
+   2000
+  ],
+  "weekday": [
+   1466,
+   1529,
+   1555,
+   1554,
+   1584,
+   1586,
+   1579
+  ],
+  "range": [
+   1354,
+   1804,
+   1548
+  ],
+  "bookWeeks": [
+   1482.3,
+   1395.5,
+   1633.9,
+   1709.2,
+   1499.0,
+   1499.4,
+   1638.5,
+   1977.1,
+   1629.3,
+   1705.0,
+   1562,
+   1484.8,
+   1515.9,
+   1452.7,
+   1541.6,
+   1566.0,
+   1476.4,
+   1481.3,
+   1552.0,
+   1549.7,
+   1502.4,
+   1500.8,
+   1501.9,
+   1544.6,
+   1693.4,
+   1761.7
+  ],
+  "cheapestAirlines": [
+   {
+    "name": "Emirates",
+    "price": 1413
+   },
+   {
+    "name": "Turkish Airlines",
+    "price": 1416
+   },
+   {
+    "name": "Qatar Airways",
+    "price": 1440
+   },
+   {
+    "name": "United Airlines",
+    "price": 1443
+   }
+  ],
+  "onTime": [],
+  "directPerDay": null,
+  "departTimes": null,
+  "delayByMonth": null,
+  "direct": null
+ },
+ "JFK-LOS": {
+  "key": "JFK-LOS",
+  "source": "https://www.kayak.com/flight-routes/New-York-John-F-Kennedy-Intl-JFK/Lagos-LOS",
+  "checked": "2026-12-25",
+  "monthly": [
+   1288,
+   1063,
+   1109,
+   1096,
+   1303,
+   1293,
+   1293,
+   1307,
+   1076,
+   1028,
+   1068,
+   1882
+  ],
+  "weekday": [
+   1356,
+   1240,
+   1318,
+   1296,
+   1269,
+   1352,
+   1348
+  ],
+  "range": [
+   1106,
+   1624,
+   1317
+  ],
+  "bookWeeks": [
+   1617.6,
+   1451.3,
+   1613.3,
+   1359.3,
+   1400.0,
+   1239.3,
+   1386.2,
+   1569.8,
+   1465.3,
+   1368.3,
+   1333.0,
+   1349.4,
+   1368.9,
+   1475.5,
+   1307.8,
+   1330.8,
+   1406.1,
+   1379.1,
+   1276.3,
+   1348.6,
+   1278.0,
+   1238.2,
+   1211.7,
+   1260.3,
+   1277.8,
+   1282.7
+  ],
+  "cheapestAirlines": [
+   {
+    "name": "Ethiopian Air",
+    "price": 985
+   },
+   {
+    "name": "Royal Air Maroc",
+    "price": 988
+   },
+   {
+    "name": "Kenya Airways",
+    "price": 1022
+   },
+   {
+    "name": "Egyptair",
+    "price": 1115
+   }
+  ],
+  "onTime": [],
+  "directPerDay": null,
+  "departTimes": null,
+  "delayByMonth": null,
+  "direct": null
+ },
+ "ATL-LOS": {
+  "key": "ATL-LOS",
+  "source": "https://www.kayak.com/flight-routes/Atlanta-ATL/Lagos-LOS",
+  "checked": "2026-12-25",
+  "monthly": [
+   1996,
+   1761,
+   1692,
+   1610,
+   2174,
+   1909,
+   1757,
+   1768,
+   1573,
+   1703,
+   1888,
+   2267
+  ],
+  "weekday": [
+   1790,
+   1925,
+   1870,
+   1966,
+   1889,
+   1996,
+   1868
+  ],
+  "range": [
+   1488,
+   2255,
+   1900
+  ],
+  "bookWeeks": [
+   2509.1,
+   1671.9,
+   2094.9,
+   1964,
+   1834.7,
+   1839.4,
+   1923.5,
+   1930.5,
+   2035.7,
+   2193.9,
+   1703.1,
+   1730.5,
+   1940.4,
+   1779.8,
+   1868.2,
+   1998.5,
+   2053.3,
+   1981.4,
+   2091.1,
+   1822.1,
+   2175.5,
+   1771.8,
+   1923.5,
+   1813.3,
+   1923.4,
+   2162.6
+  ],
+  "cheapestAirlines": [
+   {
+    "name": "Ethiopian Air",
+    "price": 1334
+   },
+   {
+    "name": "Qatar Airways",
+    "price": 1342
+   },
+   {
+    "name": "Turkish Airlines",
+    "price": 1385
+   },
+   {
+    "name": "Virgin Atlantic",
+    "price": 1802
+   }
+  ],
+  "onTime": [],
+  "directPerDay": null,
+  "departTimes": null,
+  "delayByMonth": null,
+  "direct": {
+   "airlines": "Delta",
+   "duration": "10h 41m"
+  }
  }
 };
