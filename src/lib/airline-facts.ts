@@ -935,11 +935,11 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     ],
   },
   jetblue: {
-    checked: "2026-12-18",
+    checked: "2026-12-25",
     hub: "New York JFK (focus city), Boston, Fort Lauderdale, Los Angeles, Orlando",
     alliance: "No alliance",
     summary:
-      "JetBlue Airways is the sixth-largest US carrier and operates one of the best domestic business class products in the country: JetBlue Mint. The airline is based in New York with focus cities at JFK, Boston, Fort Lauderdale, Los Angeles, and Orlando. In 2021, JetBlue began transatlantic service to London Gatwick and Paris, bringing Mint business class with private suites and closing doors to routes previously dominated by legacy carriers. JetBlue is known for free Wi-Fi on all flights, the most legroom in coach of any US airline (32–33 inches standard, up to 41 inches in Even More Space seats), and a modern fleet of Airbus A220s, A320s, and A321LRs. The airline has no first class but positions Mint as a premium alternative at competitive prices.",
+      "JetBlue Airways is the sixth-largest US carrier and operates one of the best domestic business class products in the country: JetBlue Mint. The airline is based in New York with focus cities at JFK, Boston, Fort Lauderdale, Los Angeles, and Orlando. Since 2021, JetBlue has rapidly expanded to Europe with Mint business class, now serving 9 destinations: London (Gatwick and Heathrow), Paris, Amsterdam, Dublin, Edinburgh, Milan, Barcelona, and Madrid. JetBlue is known for free Wi-Fi on all flights, the most legroom in coach of any US airline (32–33 inches standard, up to 41 inches in Even More Space seats), and a modern fleet of Airbus A220s, A320s, and A321LRs. The airline has no first class but positions Mint as a premium alternative at competitive prices.",
     usAirports: [
       { code: "JFK", city: "New York JFK", note: "Largest focus city" },
       { code: "BOS", city: "Boston", note: "Major focus city" },
@@ -948,7 +948,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "MCO", city: "Orlando", note: "Florida focus city" },
     ],
     usNote:
-      "JetBlue operates from over 100 destinations with its largest presence at New York JFK, which serves as its primary focus city. Boston is the second-largest base and also offers transatlantic Mint service. Fort Lauderdale and Orlando anchor the Florida network, while Los Angeles serves West Coast transcontinental Mint routes. JetBlue doesn't use traditional hubs—it flies a point-to-point model with connecting options. The airline flies to the Caribbean, Latin America, and (since 2021) London Gatwick and Paris CDG with Mint business class.",
+      "JetBlue operates from over 100 destinations with its largest presence at New York JFK, which serves as its primary focus city. Boston is the second-largest base and also offers transatlantic Mint service to London and Paris. Fort Lauderdale and Orlando anchor the Florida network, while Los Angeles serves West Coast transcontinental Mint routes. JetBlue doesn't use traditional hubs—it flies a point-to-point model with connecting options. The airline flies to the Caribbean, Latin America, and 9 European destinations (London LGW/LHR, Paris, Amsterdam, Dublin, Edinburgh, Milan, Barcelona, Madrid) with Mint business class.",
     baggage: [
       { fare: "Mint", checked: "2 bags, 32 kg (70 lb) each", cabin: "1 carry-on + 1 personal item" },
       { fare: "Blue Extra", checked: "1 bag, 23 kg (50 lb)", cabin: "1 carry-on + 1 personal item" },
@@ -958,17 +958,17 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       "JetBlue credit card holders get first checked bag free. Mosaic members get 2 free checked bags.",
     tips: [
       { title: "Mint Suite vs Mint Studio", text: "Mint Suite seats have a closing door for privacy. Mint Studio (front row, seats 1A/1F) is larger with more storage but has no door. Both are lie-flat beds." },
-      { title: "Transatlantic Mint deals", text: "JetBlue Mint to London or Paris often costs $1,500–$2,500 round trip—significantly less than legacy carrier business class on the same routes. Book early for the best prices." },
+      { title: "Transatlantic Mint deals", text: "JetBlue Mint to Europe (London, Paris, Amsterdam, Dublin, Edinburgh, Milan, Barcelona, Madrid) often costs $1,500–$2,500 round trip—significantly less than legacy carrier business class on the same routes. Book early for the best prices." },
       { title: "Free Wi-Fi", text: "JetBlue includes free Fly-Fi (high-speed Wi-Fi) on all flights with no purchase required. Stream movies, work, or browse at no extra cost." },
       { title: "Even More Space seats", text: "JetBlue's extra-legroom economy seats at the front of the cabin and exit rows have up to 41 inches of pitch. These get early boarding and faster deplaning." },
       { title: "TrueBlue points never expire", text: "Unlike most airline programs, JetBlue TrueBlue points don't expire as long as your account is open—no need to worry about activity requirements." },
       { title: "Mosaic status perks", text: "JetBlue's elite status (Mosaic) gets 2 free checked bags, free Even More Space when available, priority boarding, and waived same-day change fees. Earn it at 15,000 tiles or 30 flights plus $5,000 spent." },
     ],
-    destinations: ["london", "paris"],
+    destinations: ["london", "paris", "amsterdam", "barcelona"],
     extraFaqs: [
       { q: "What is JetBlue Mint?", a: "JetBlue's business class product featuring lie-flat seats in a 1-1 or 2-2 configuration. On A321LR aircraft flying transatlantic, Mint Suites have closing doors for complete privacy." },
       { q: "Does JetBlue Mint have closing doors?", a: "Yes, on A321LR aircraft (used on London and Paris routes). Mint Suite seats have closing doors. The Mint Studio seats in row 1 are larger but don't have doors." },
-      { q: "Does JetBlue fly to Europe?", a: "Yes. JetBlue flies from JFK and Boston to London Gatwick (LGW) and Paris CDG with Mint business class available on all flights." },
+      { q: "Does JetBlue fly to Europe?", a: "Yes. JetBlue flies from JFK and Boston to 9 European destinations: London Gatwick, London Heathrow, Paris CDG, Amsterdam, Dublin, Edinburgh, Milan, Barcelona, and Madrid. Mint business class is available on all transatlantic flights. Some routes are seasonal." },
       { q: "Is Wi-Fi free on JetBlue?", a: "Yes. JetBlue includes free Fly-Fi (high-speed Wi-Fi) on all flights with no purchase required—stream, browse, or work at no extra cost." },
       { q: "What is the JetBlue legroom like?", a: "JetBlue has the most legroom in coach of any US airline: 32–33 inches in core seats, up to 41 inches in Even More Space seats at the front and exit rows." },
       { q: "How do I earn JetBlue Mosaic status?", a: "Earn 15,000 tiles in a calendar year, or complete 30 flights plus spend $5,000. Mosaic gets 2 free checked bags, free Even More Space, and priority boarding." },
@@ -1215,11 +1215,11 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     ],
   },
   "klm": {
-    checked: "2026-12-19",
+    checked: "2026-12-25",
     hub: "Amsterdam Schiphol (AMS)",
     alliance: "SkyTeam",
     summary:
-      "KLM flies from 12 US cities to Amsterdam, with connections throughout Europe and beyond. Amsterdam Schiphol is a compact, efficient hub—connections are easier than Paris CDG. KLM and Air France share Flying Blue miles.",
+      "KLM flies from 15 US cities to Amsterdam, with connections throughout Europe and beyond. Amsterdam Schiphol is a compact, efficient hub—connections are easier than Paris CDG. KLM and Air France share Flying Blue miles.",
     usAirports: [
       { code: "JFK", city: "New York", note: "Multiple daily" },
       { code: "LAX", city: "Los Angeles", note: "Daily" },
@@ -1230,9 +1230,12 @@ export const airlineFacts: Record<string, AirlineFacts> = {
       { code: "BOS", city: "Boston", note: "Daily" },
       { code: "DTW", city: "Detroit", note: "Daily" },
       { code: "IAD", city: "Washington, DC", note: "Daily" },
+      { code: "AUS", city: "Austin", note: "Daily" },
+      { code: "LAS", city: "Las Vegas", note: "Seasonal" },
+      { code: "PDX", city: "Portland", note: "Daily" },
+      { code: "SLC", city: "Salt Lake City", note: "Seasonal" },
+      { code: "SAN", city: "San Diego", note: "Seasonal" },
       { code: "MIA", city: "Miami", note: "Seasonal" },
-      { code: "DEN", city: "Denver", note: "Seasonal" },
-      { code: "MSP", city: "Minneapolis", note: "Daily" },
     ],
     usNote:
       "KLM's own flights only. Combined with Air France, the group covers most major US airports to Europe.",
@@ -1254,7 +1257,7 @@ export const airlineFacts: Record<string, AirlineFacts> = {
     destinations: ["amsterdam", "paris", "london", "barcelona"],
     extraFaqs: [
       { q: "Does KLM Economy include a checked bag?", a: "Economy Standard and Flex include bags. Economy Light does not include a free checked bag." },
-      { q: "Which US cities does KLM fly from?", a: "New York, Los Angeles, San Francisco, Houston, Atlanta, Chicago, Boston, Detroit, Washington DC, Minneapolis, plus seasonal Miami and Denver." },
+      { q: "Which US cities does KLM fly from?", a: "New York, Los Angeles, San Francisco, Houston, Atlanta, Chicago, Boston, Detroit, Washington DC, Austin, Portland, plus seasonal Las Vegas, Salt Lake City, San Diego, and Miami. Minneapolis service ended in 2024." },
       { q: "Is KLM part of Air France?", a: "KLM and Air France merged in 2004. They share Flying Blue miles but operate as separate airlines." },
       { q: "What are the Delft Blue houses?", a: "Miniature ceramic houses filled with Dutch gin, given to business class passengers. KLM adds a new design each year." },
     ],
