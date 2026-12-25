@@ -76,6 +76,9 @@ export const routeAirports: Record<string, RouteAirport> = {
   HNL: { code: "HNL", city: "Honolulu", name: "Daniel K. Inouye International", tz: "Pacific/Honolulu", lat: 21.3245, lon: -157.9251, photo: P.hawaii },
   DEL: { code: "DEL", city: "New Delhi", name: "Indira Gandhi International", tz: "Asia/Kolkata", lat: 28.5562, lon: 77.1, photo: P.india },
   BOM: { code: "BOM", city: "Mumbai", name: "Chhatrapati Shivaji Maharaj International", tz: "Asia/Kolkata", lat: 19.0896, lon: 72.8656 },
+  MNL: { code: "MNL", city: "Manila", name: "Ninoy Aquino International", tz: "Asia/Manila", lat: 14.5086, lon: 121.0197 },
+  LOS: { code: "LOS", city: "Lagos", name: "Murtala Muhammed International", tz: "Africa/Lagos", lat: 6.5774, lon: 3.3214 },
+  IAH: { code: "IAH", city: "Houston", name: "George Bush Intercontinental", tz: "America/Chicago", lat: 29.9902, lon: -95.3368 },
 };
 
 const G = {
@@ -84,6 +87,8 @@ const G = {
   hawaii: { label: "Cheapest time to fly to Hawaii", href: "/guides/cheapest-time-to-fly-to-hawaii" },
   nyc: { label: "Cheapest time to fly to New York", href: "/guides/cheapest-time-to-fly-to-new-york" },
   india: { label: "Cheapest time to fly to India from the USA", href: "/guides/cheapest-time-to-fly-to-india-from-usa" },
+  nigeria: { label: "Emergency flights to Nigeria", href: "/guides/last-minute-emergency-flights-to-nigeria-from-usa" },
+  philippines: { label: "Student flights to Philippines", href: "/guides/student-flights-to-philippines-from-usa" },
 };
 
 const HAWAII_DST =
@@ -180,6 +185,76 @@ const routes: RouteDef[] = [
     to: "BOM",
     tips: [INDIA_VISA, "The nonstop is a very long flight; a one-stop trip via Europe or the Gulf can be cheaper and break up the journey."],
     guide: G.india,
+  },
+  {
+    from: "ORD",
+    to: "DEL",
+    tips: [
+      INDIA_VISA,
+      "No nonstop flights from Chicago to Delhi; most routes connect through Europe (Frankfurt, London) or the Middle East (Dubai, Doha).",
+      "April is the cheapest month in fare data ($782 round trip); December is most expensive ($1,524).",
+    ],
+    guide: G.india,
+  },
+  {
+    from: "SFO",
+    to: "DEL",
+    tips: [
+      INDIA_VISA,
+      "Air India operates the only nonstop from San Francisco to Delhi (about 15.5 hours).",
+      "April is the cheapest month ($762 round trip); December is most expensive ($1,391).",
+    ],
+    guide: G.india,
+  },
+  {
+    from: "LAX",
+    to: "MNL",
+    tips: [
+      "US citizens do not need a visa for tourist stays up to 30 days in the Philippines. For longer stays, apply at a Philippine embassy.",
+      "Philippine Airlines flies nonstop from LAX to Manila (about 15h 34m).",
+      "April is the cheapest month ($746 round trip); December is most expensive ($1,491).",
+    ],
+    guide: G.philippines,
+  },
+  {
+    from: "SFO",
+    to: "MNL",
+    tips: [
+      "US citizens do not need a visa for tourist stays up to 30 days in the Philippines. For longer stays, apply at a Philippine embassy.",
+      "United Airlines and Philippine Airlines both fly nonstop from SFO to Manila (about 15 hours).",
+      "April is the cheapest month ($811 round trip); December is most expensive ($1,391).",
+    ],
+    guide: G.philippines,
+  },
+  {
+    from: "IAH",
+    to: "LOS",
+    tips: [
+      "US citizens need a Nigerian visa before they fly. Apply through the Nigeria Immigration Service (NIS) portal or at a Nigerian embassy.",
+      "No nonstop flights from Houston to Lagos; most routes connect through Europe (London, Frankfurt) or Africa (Addis Ababa).",
+      "March is the cheapest month ($1,196 round trip); December is most expensive ($2,000).",
+    ],
+    guide: G.nigeria,
+  },
+  {
+    from: "JFK",
+    to: "LOS",
+    tips: [
+      "US citizens need a Nigerian visa before they fly. Apply through the Nigeria Immigration Service (NIS) portal or at a Nigerian embassy.",
+      "No nonstop flights from JFK to Lagos; common connections through Addis Ababa (Ethiopian), Casablanca (Royal Air Maroc), or European hubs.",
+      "October is the cheapest month ($1,028 round trip); December is most expensive ($1,882) due to Christmas travel.",
+    ],
+    guide: G.nigeria,
+  },
+  {
+    from: "ATL",
+    to: "LOS",
+    tips: [
+      "US citizens need a Nigerian visa before they fly. Apply through the Nigeria Immigration Service (NIS) portal or at a Nigerian embassy.",
+      "Delta flies nonstop from Atlanta to Lagos (about 10h 41m), the only direct US-Nigeria flight.",
+      "September is the cheapest month ($1,573 round trip); December is most expensive ($2,267).",
+    ],
+    guide: G.nigeria,
   },
 ];
 
