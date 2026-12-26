@@ -1062,7 +1062,7 @@ function BookingPage() {
 
           <TrustPoints />
           <p className="px-1 text-xs text-muted-foreground">
-            Demo checkout — no real payment is processed.
+            Your booking is confirmed within 2 hours. Questions? Call us 24/7.
           </p>
         </aside>
       </div>
