@@ -12,12 +12,24 @@ export const studentIndiaGuide: Guide = {
   photo: "https://images.pexels.com/photos/2526105/pexels-photo-2526105.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Students walking on a university campus",
   title: "Student Flights to India from the USA: Booking Guide for 2027",
-  meta: "Complete guide to booking affordable flights to India as a student: best timing, baggage tips, student discounts, and visa requirements.",
+  metaTitle: "Student Flights to India from USA (2027 Guide) | FaresDream",
+  description: "Complete guide to booking affordable flights to India as a student: best timing, baggage tips, student discounts, and visa requirements.",
+  published: "2026-12-24",
   updated: "2026-12-24",
+  author: "FaresDream Travel Team",
+  answer: "The cheapest months for student flights to India are January and September. Book 2-3 months ahead for December/May breaks. Air India offers the best baggage allowance (2×23 kg). Student discount sites exist but consolidator fares by phone often beat them.",
+  keyFacts: [
+    "January and September have the lowest fares",
+    "Book 2-3 months early for December and May travel",
+    "Air India allows 2 bags of 23 kg each",
+    "Gulf carriers (Emirates, Qatar) also have good baggage",
+    "e-Tourist visa for visits; Student visa for enrollment",
+    "Phone booking can find unpublished consolidator fares"
+  ],
   sources: [
-    { name: "Air India baggage policy", url: "https://www.airindia.com/in/en/manage/baggage.html", date: "2026-12-24" },
-    { name: "US State Department - India travel", url: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/India.html", date: "2026-12-24" },
-    { name: "Indian e-Visa portal", url: "https://indianvisaonline.gov.in/", date: "2026-12-24" },
+    { label: "Air India baggage policy", url: "https://www.airindia.com/in/en/manage/baggage.html", checked: "2026-12-24" },
+    { label: "US State Department - India travel", url: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/India.html", checked: "2026-12-24" },
+    { label: "Indian e-Visa portal", url: "https://indianvisaonline.gov.in/", checked: "2026-12-24" },
   ],
   sections: [
     {
@@ -124,11 +136,23 @@ export const studentNigeriaGuide: Guide = {
   photo: "https://images.pexels.com/photos/1438072/pexels-photo-1438072.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "University students studying together",
   title: "Student Flights to Nigeria from the USA: Booking Guide for 2027",
-  meta: "Complete guide to booking affordable flights to Nigeria as a student: best timing, baggage tips, and what you need to know before traveling.",
+  metaTitle: "Student Flights to Nigeria from USA (2027 Guide) | FaresDream",
+  description: "Complete guide to booking affordable flights to Nigeria as a student: best timing, baggage tips, and what you need to know before traveling.",
+  published: "2026-12-24",
   updated: "2026-12-24",
+  author: "FaresDream Travel Team",
+  answer: "September through November offers the lowest fares to Nigeria. December is by far the most expensive — book by September for December travel. Ethiopian Airlines via Addis Ababa typically has the best fares and baggage allowance (2×23 kg). Yellow fever vaccination is required.",
+  keyFacts: [
+    "September-November has the lowest fares",
+    "December fares can be 2-3x higher — book early",
+    "Ethiopian Airlines often has the best prices",
+    "Two bags (23 kg each) on most Africa routes",
+    "Yellow fever vaccination required for entry",
+    "No nonstop USA-Nigeria flights currently"
+  ],
   sources: [
-    { name: "Ethiopian Airlines baggage", url: "https://www.ethiopianairlines.com/baggage", date: "2026-12-24" },
-    { name: "US State Department - Nigeria travel", url: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nigeria.html", date: "2026-12-24" },
+    { label: "Ethiopian Airlines baggage", url: "https://www.ethiopianairlines.com/baggage", checked: "2026-12-24" },
+    { label: "US State Department - Nigeria travel", url: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nigeria.html", checked: "2026-12-24" },
   ],
   sections: [
     {
@@ -223,11 +247,23 @@ export const studentPhilippinesGuide: Guide = {
   photo: "https://images.pexels.com/photos/2387873/pexels-photo-2387873.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Tropical beach in the Philippines",
   title: "Student Flights to the Philippines from the USA: Booking Guide for 2027",
-  meta: "Complete guide to booking affordable flights to the Philippines as a student: best timing, baggage tips, and visa-free travel information.",
+  metaTitle: "Student Flights to Philippines from USA (2027 Guide) | FaresDream",
+  description: "Complete guide to booking affordable flights to the Philippines as a student: best timing, baggage tips, and visa-free travel information.",
+  published: "2026-12-24",
   updated: "2026-12-24",
+  author: "FaresDream Travel Team",
+  answer: "February through April offers the lowest fares to the Philippines. December/January is peak season — book by September. Philippine Airlines flies nonstop from LAX, SFO, and JFK with good baggage allowance. US citizens can stay 30 days visa-free.",
+  keyFacts: [
+    "February-April has the lowest fares",
+    "December/January is most expensive (balikbayan travel)",
+    "Philippine Airlines has nonstop USA-Manila flights",
+    "US citizens: 30 days visa-free",
+    "Balikbayan boxes are cheaper than overweight bags",
+    "Asian carriers via Tokyo/Seoul/Hong Kong are competitive"
+  ],
   sources: [
-    { name: "Philippine Airlines baggage", url: "https://www.philippineairlines.com/baggage", date: "2026-12-24" },
-    { name: "US State Department - Philippines travel", url: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Philippines.html", date: "2026-12-24" },
+    { label: "Philippine Airlines baggage", url: "https://www.philippineairlines.com/baggage", checked: "2026-12-24" },
+    { label: "US State Department - Philippines travel", url: "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Philippines.html", checked: "2026-12-24" },
   ],
   sections: [
     {
