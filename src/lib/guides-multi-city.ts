@@ -11,8 +11,19 @@ export const multiCityGuide: Guide = {
   photo: "https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "World map with travel routes",
   title: "How to Book Multi-City Flights: Complete Guide for 2027",
+  metaTitle: "How to Book Multi-City Flights | Complete Guide 2027",
   description: "How to book multi-city flights for the best price: when to use multi-city search, when to book separate tickets, and when to call an agent.",
+  published: "2026-12-24",
   updated: "2026-12-24",
+  author: "FaresDream Travel Desk",
+  answer: "Multi-city booking on one ticket makes sense for same-alliance flights and open-jaw itineraries. For 4+ cities or complex routings, calling a travel agent often finds cheaper fares than online search tools.",
+  keyFacts: [
+    "Multi-city is usually cheaper for open-jaw (fly into one city, out of another)",
+    "Same airline alliance = one ticket usually cheaper",
+    "Separate tickets may be better when budget airlines cover a leg",
+    "4+ city itineraries: call an agent for better routing options",
+    "Build in 3-4 hour buffer between separate-ticket flights"
+  ],
   sources: [
     { label: "DOT - Air Travel Consumer Rights", url: "https://www.transportation.gov/individuals/aviation-consumer-protection/fly-rights", checked: "2026-12-24" },
   ],
@@ -114,8 +125,19 @@ export const groupTravelGuide: Guide = {
   photo: "https://images.pexels.com/photos/1004409/pexels-photo-1004409.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Group of travelers at airport",
   title: "How to Book Group Flights: Guide for 10+ Travelers in 2027",
+  metaTitle: "How to Book Group Flights | Guide for 10+ Travelers 2027",
   description: "How to book flights for groups of 10 or more: group desk rates, deposit policies, name changes, and when to call an agent instead of booking online.",
+  published: "2026-12-24",
   updated: "2026-12-24",
+  author: "FaresDream Travel Desk",
+  answer: "Groups of 10+ passengers can get special airline group rates with deposits (instead of full payment), locked fares, and name-change flexibility. Contact airline group desks or a travel agent 3-6 months ahead for best rates.",
+  keyFacts: [
+    "Minimum group size: usually 10 passengers",
+    "Deposit holds fare; full payment due 30-60 days before departure",
+    "Name changes allowed until 7-30 days before departure",
+    "Book 3-6 months ahead; 6+ months for large groups",
+    "Travel agents can compare quotes from multiple airlines"
+  ],
   sources: [
     { label: "DOT - Air Travel Consumer Rights", url: "https://www.transportation.gov/individuals/aviation-consumer-protection/fly-rights", checked: "2026-12-24" },
   ],
