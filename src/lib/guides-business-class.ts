@@ -12,10 +12,10 @@ export const businessClassIndiaGuide: Guide = {
   photo: "https://images.pexels.com/photos/62623/wing-plane-flying-airplane-62623.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Airplane wing at sunset",
   title: "Business Class Flights to India from the USA: How to Find Deals in 2027",
-  meta: "How to find discounted business class flights to India from the USA: consolidator fares, timing tips, airline comparisons, and when to book.",
+  description: "How to find discounted business class flights to India from the USA: consolidator fares, timing tips, airline comparisons, and when to book.",
   updated: "2026-12-24",
   sources: [
-    { name: "Air India business class", url: "https://www.airindia.com/in/en/fly-with-us/cabin-features/business-class.html", date: "2026-12-24" },
+    { label: "Air India business class", url: "https://www.airindia.com/in/en/fly-with-us/cabin-features/business-class.html", checked: "2026-12-24" },
   ],
   sections: [
     {
@@ -104,10 +104,10 @@ export const businessClassLondonGuide: Guide = {
   photo: "https://images.pexels.com/photos/672532/pexels-photo-672532.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Big Ben and London skyline",
   title: "Business Class Flights to London from the USA: Deals and Tips for 2027",
-  meta: "How to find discounted business class flights to London from the USA: airline comparisons, consolidator fares, timing tips, and booking strategies.",
+  description: "How to find discounted business class flights to London from the USA: airline comparisons, consolidator fares, timing tips, and booking strategies.",
   updated: "2026-12-24",
   sources: [
-    { name: "British Airways Club World", url: "https://www.britishairways.com/en-us/information/travel-classes/business", date: "2026-12-24" },
+    { label: "British Airways Club World", url: "https://www.britishairways.com/en-us/information/travel-classes/business", checked: "2026-12-24" },
   ],
   sections: [
     {
