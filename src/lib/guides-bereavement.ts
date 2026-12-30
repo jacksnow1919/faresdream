@@ -10,8 +10,8 @@ export const bereavementFlightsGuide: Guide = {
   slug: "bereavement-flights",
   searchTo: "",
   region: "International",
-  photo: "https://images.pexels.com/photos/4439425/pexels-photo-4439425.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
-  photoAlt: "Airport terminal with travelers",
+  photo: "https://images.pexels.com/photos/3140204/pexels-photo-3140204.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
+  photoAlt: "Airport terminal at sunset with planes",
   title: "Bereavement Flights: What Airlines Actually Offer in 2027",
   metaTitle: "Bereavement Flights & Fares (Honest 2027 Guide) | FaresDream",
   description:
