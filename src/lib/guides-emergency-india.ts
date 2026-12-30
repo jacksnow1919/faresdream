@@ -15,8 +15,11 @@ export const emergencyIndiaGuide: Guide = {
   photo: "https://images.pexels.com/photos/1603650/pexels-photo-1603650.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "The Taj Mahal in Agra, India",
   title: "Last-Minute & Emergency Flights to India from the USA",
+  metaTitle: "Last-Minute & Emergency Flights to India from USA | FaresDream",
   description: "How to get to India fast from the USA: nonstop gateways, one-way vs round trip, emergency visas, bereavement policies and getting help booking by phone.",
+  published: "2026-12-05",
   updated: "2026-12-24",
+  author: "FaresDream Travel Desk",
   sources: [
     {
       label: "US State Dept Travel Advisory - India (Level 2)",
