@@ -11,10 +11,10 @@ export const multiCityGuide: Guide = {
   photo: "https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "World map with travel routes",
   title: "How to Book Multi-City Flights: Complete Guide for 2027",
-  meta: "How to book multi-city flights for the best price: when to use multi-city search, when to book separate tickets, and when to call an agent.",
+  description: "How to book multi-city flights for the best price: when to use multi-city search, when to book separate tickets, and when to call an agent.",
   updated: "2026-12-24",
   sources: [
-    { name: "DOT - Air Travel Consumer Rights", url: "https://www.transportation.gov/individuals/aviation-consumer-protection/fly-rights", date: "2026-12-24" },
+    { label: "DOT - Air Travel Consumer Rights", url: "https://www.transportation.gov/individuals/aviation-consumer-protection/fly-rights", checked: "2026-12-24" },
   ],
   sections: [
     {
@@ -114,10 +114,10 @@ export const groupTravelGuide: Guide = {
   photo: "https://images.pexels.com/photos/1004409/pexels-photo-1004409.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Group of travelers at airport",
   title: "How to Book Group Flights: Guide for 10+ Travelers in 2027",
-  meta: "How to book flights for groups of 10 or more: group desk rates, deposit policies, name changes, and when to call an agent instead of booking online.",
+  description: "How to book flights for groups of 10 or more: group desk rates, deposit policies, name changes, and when to call an agent instead of booking online.",
   updated: "2026-12-24",
   sources: [
-    { name: "DOT - Air Travel Consumer Rights", url: "https://www.transportation.gov/individuals/aviation-consumer-protection/fly-rights", date: "2026-12-24" },
+    { label: "DOT - Air Travel Consumer Rights", url: "https://www.transportation.gov/individuals/aviation-consumer-protection/fly-rights", checked: "2026-12-24" },
   ],
   sections: [
     {
