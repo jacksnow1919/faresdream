@@ -12,8 +12,19 @@ export const businessClassIndiaGuide: Guide = {
   photo: "https://images.pexels.com/photos/62623/wing-plane-flying-airplane-62623.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Airplane wing at sunset",
   title: "Business Class Flights to India from the USA: How to Find Deals in 2027",
+  metaTitle: "Business Class Flights to India from USA | Deals & Tips 2027",
   description: "How to find discounted business class flights to India from the USA: consolidator fares, timing tips, airline comparisons, and when to book.",
+  published: "2026-12-24",
   updated: "2026-12-24",
+  author: "FaresDream Travel Desk",
+  answer: "Business class to India costs $4,000-8,000 published, but consolidator fares through travel agencies like FaresDream can bring this to $2,500-4,000. Best time to book: January-February or September, 2-4 months ahead.",
+  keyFacts: [
+    "Published business class fares: $4,000-8,000 round trip",
+    "Consolidator fares: $2,500-4,000 (call to access)",
+    "Best airlines: Air India (nonstop), Emirates, Qatar Airways",
+    "Best booking time: January-February, September",
+    "Book 2-4 months ahead for best selection"
+  ],
   sources: [
     { label: "Air India business class", url: "https://www.airindia.com/in/en/fly-with-us/cabin-features/business-class.html", checked: "2026-12-24" },
   ],
@@ -104,8 +115,19 @@ export const businessClassLondonGuide: Guide = {
   photo: "https://images.pexels.com/photos/672532/pexels-photo-672532.jpeg?auto=compress&cs=tinysrgb&w=1600&h=640&fit=crop",
   photoAlt: "Big Ben and London skyline",
   title: "Business Class Flights to London from the USA: Deals and Tips for 2027",
+  metaTitle: "Business Class Flights to London from USA | Deals 2027",
   description: "How to find discounted business class flights to London from the USA: airline comparisons, consolidator fares, timing tips, and booking strategies.",
+  published: "2026-12-24",
   updated: "2026-12-24",
+  author: "FaresDream Travel Desk",
+  answer: "Business class to London costs $3,000-6,000 published, but consolidator fares and sales can bring this to $2,000-3,500. JetBlue Mint from East Coast cities offers excellent value at $1,500-2,500.",
+  keyFacts: [
+    "Published business class fares: $3,000-6,000 round trip",
+    "Consolidator/sale fares: $2,000-3,500",
+    "JetBlue Mint (East Coast): $1,500-2,500",
+    "Best airlines: BA Club World, Virgin Upper Class, JetBlue Mint",
+    "Off-peak: January-March, November"
+  ],
   sources: [
     { label: "British Airways Club World", url: "https://www.britishairways.com/en-us/information/travel-classes/business", checked: "2026-12-24" },
   ],
